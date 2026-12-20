@@ -1,0 +1,1550 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:english-reactivation:content:1.1.0",
+  "title": "English Reactivation content contracts v1.0",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/Course"
+    },
+    {
+      "$ref": "#/$defs/Module"
+    },
+    {
+      "$ref": "#/$defs/Lesson"
+    },
+    {
+      "$ref": "#/$defs/Lexicon"
+    },
+    {
+      "$ref": "#/$defs/Assets"
+    },
+    {
+      "$ref": "#/$defs/Prompt"
+    }
+  ],
+  "$defs": {
+    "Stimulus": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "text"
+            },
+            "text": {
+              "$ref": "#/$defs/DisplayText"
+            }
+          },
+          "required": [
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "audio"
+            },
+            "assetId": {
+              "type": "string",
+              "pattern": "^AU-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+            }
+          },
+          "required": [
+            "kind",
+            "assetId"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "image"
+            },
+            "assetId": {
+              "type": "string",
+              "pattern": "^IM-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+            }
+          },
+          "required": [
+            "kind",
+            "assetId"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "Hint": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "semantic",
+            "lexical",
+            "partial"
+          ]
+        },
+        "text": {
+          "$ref": "#/$defs/DisplayText"
+        }
+      },
+      "required": [
+        "kind",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "Answer": {
+      "type": "object",
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "note": {
+          "$ref": "#/$defs/DisplayText"
+        }
+      },
+      "required": [
+        "model",
+        "alternatives"
+      ],
+      "additionalProperties": false
+    },
+    "Criterion": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "text": {
+          "$ref": "#/$defs/DisplayText"
+        }
+      },
+      "required": [
+        "id",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "Rubric": {
+      "type": "object",
+      "properties": {
+        "criteria": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Criterion"
+          },
+          "minItems": 1
+        },
+        "scale": {
+          "enum": [
+            "checklist",
+            "0-4"
+          ]
+        }
+      },
+      "required": [
+        "criteria",
+        "scale"
+      ],
+      "additionalProperties": false
+    },
+    "RecallItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "stimulus": {
+          "$ref": "#/$defs/Stimulus"
+        },
+        "targetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^LEX-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "hints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Hint"
+          },
+          "minItems": 0
+        },
+        "answer": {
+          "$ref": "#/$defs/Answer"
+        },
+        "retry": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "transfer": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "reviewable": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "stimulus",
+        "targetIds",
+        "hints",
+        "answer",
+        "reviewable"
+      ],
+      "additionalProperties": false
+    },
+    "Route": {
+      "type": "object",
+      "properties": {
+        "instruction": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "goal": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "itemIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "rounds": {
+          "type": "array",
+          "items": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "minItems": 1
+        },
+        "maxHints": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        }
+      },
+      "required": [
+        "instruction",
+        "goal"
+      ],
+      "additionalProperties": false
+    },
+    "AudioResponseItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "audioId": {
+          "type": "string",
+          "pattern": "^AU-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "answer": {
+          "$ref": "#/$defs/Answer"
+        },
+        "rubric": {
+          "$ref": "#/$defs/Rubric"
+        },
+        "targetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^LEX-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "audioId",
+        "targetIds"
+      ],
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "answer"
+          ]
+        },
+        {
+          "required": [
+            "rubric"
+          ]
+        }
+      ]
+    },
+    "DialogueNode": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "audioId": {
+          "type": "string",
+          "pattern": "^AU-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "task": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "nextId": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "$ref": "#/$defs/DisplayText"
+              },
+              "nextId": {
+                "type": "string",
+                "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+              }
+            },
+            "required": [
+              "label",
+              "nextId"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 2
+        },
+        "terminal": {
+          "const": true
+        }
+      },
+      "required": [
+        "id",
+        "audioId",
+        "task"
+      ],
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "required": [
+            "nextId"
+          ]
+        },
+        {
+          "required": [
+            "choices"
+          ]
+        },
+        {
+          "required": [
+            "terminal"
+          ]
+        }
+      ]
+    },
+    "InterferenceItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "problematicForm": {
+          "type": "string",
+          "minLength": 1
+        },
+        "answer": {
+          "$ref": "#/$defs/Answer"
+        },
+        "explanation": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "transfer": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "targetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^LEX-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "problematicForm",
+        "answer",
+        "explanation",
+        "transfer",
+        "targetIds"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX01": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RecallItem"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX02": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/RecallItem"
+              },
+              {
+                "properties": {
+                  "hints": {
+                    "minItems": 1
+                  },
+                  "retry": {
+                    "$ref": "#/$defs/DisplayText"
+                  },
+                  "transfer": {
+                    "$ref": "#/$defs/DisplayText"
+                  }
+                },
+                "required": [
+                  "retry",
+                  "transfer"
+                ]
+              }
+            ]
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX03": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AudioResponseItem"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX04": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RecallItem"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX05": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RecallItem"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX06": {
+      "type": "object",
+      "properties": {
+        "imageId": {
+          "type": "string",
+          "pattern": "^IM-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "task": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "rubric": {
+          "$ref": "#/$defs/Rubric"
+        },
+        "model": {
+          "$ref": "#/$defs/Answer"
+        }
+      },
+      "required": [
+        "imageId",
+        "task",
+        "rubric"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX07": {
+      "type": "object",
+      "properties": {
+        "audioId": {
+          "type": "string",
+          "pattern": "^AU-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RecallItem"
+          },
+          "minItems": 1
+        },
+        "retellTask": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "rubric": {
+          "$ref": "#/$defs/Rubric"
+        },
+        "transfer": {
+          "$ref": "#/$defs/DisplayText"
+        }
+      },
+      "required": [
+        "audioId",
+        "questions",
+        "retellTask",
+        "rubric",
+        "transfer"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX08": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "rounds": {
+          "type": "array",
+          "items": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "minItems": 2
+        },
+        "rubric": {
+          "$ref": "#/$defs/Rubric"
+        }
+      },
+      "required": [
+        "task",
+        "rounds",
+        "rubric"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX09": {
+      "type": "object",
+      "properties": {
+        "startNodeId": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DialogueNode"
+          },
+          "minItems": 1
+        },
+        "rubric": {
+          "$ref": "#/$defs/Rubric"
+        }
+      },
+      "required": [
+        "startNodeId",
+        "nodes",
+        "rubric"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX10": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "rubric": {
+          "$ref": "#/$defs/Rubric"
+        },
+        "model": {
+          "$ref": "#/$defs/Answer"
+        }
+      },
+      "required": [
+        "task",
+        "rubric"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX11": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/InterferenceItem"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX12": {
+      "type": "object",
+      "properties": {
+        "rubric": {
+          "$ref": "#/$defs/Rubric"
+        },
+        "assessedExerciseIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ER-M[0-9]{2}-L[0-9]{2}-S[0-9]{2}-E[0-9]{2}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "rubric",
+        "assessedExerciseIds"
+      ],
+      "additionalProperties": false
+    },
+    "PayloadEX13": {
+      "type": "object",
+      "properties": {
+        "promptId": {
+          "type": "string",
+          "pattern": "^P[0-9]{2}-[A-Z]+$"
+        }
+      },
+      "required": [
+        "promptId"
+      ],
+      "additionalProperties": false
+    },
+    "Exercise": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^ER-M[0-9]{2}-L[0-9]{2}-S[0-9]{2}-E[0-9]{2}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "component": {
+          "enum": [
+            "EX01",
+            "EX02",
+            "EX03",
+            "EX04",
+            "EX05",
+            "EX06",
+            "EX07",
+            "EX08",
+            "EX09",
+            "EX10",
+            "EX11",
+            "EX12",
+            "EX13"
+          ]
+        },
+        "title": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "instruction": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "competencies": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6",
+              "C7",
+              "C8"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "targetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^LEX-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "mode": {
+          "enum": [
+            "training",
+            "assessment"
+          ]
+        },
+        "recording": {
+          "enum": [
+            "none",
+            "optional",
+            "recommended"
+          ]
+        },
+        "routes": {
+          "type": "object",
+          "properties": {
+            "R1": {
+              "$ref": "#/$defs/Route"
+            },
+            "R2": {
+              "$ref": "#/$defs/Route"
+            },
+            "R3": {
+              "$ref": "#/$defs/Route"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "payload": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "component",
+        "title",
+        "instruction",
+        "competencies",
+        "targetIds",
+        "mode",
+        "recording",
+        "payload"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX01"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX01"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX02"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX02"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX03"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX03"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX04"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX04"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX05"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX05"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX06"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX06"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX07"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX07"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX08"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX08"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX09"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX09"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX10"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX10"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX11"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX11"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX12"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX12"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component": {
+                "const": "EX13"
+              }
+            },
+            "required": [
+              "component"
+            ]
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/PayloadEX13"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Section": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^ER-M[0-9]{2}-L[0-9]{2}-S[0-9]{2}$"
+        },
+        "role": {
+          "enum": [
+            "cold_recall",
+            "spaced_review",
+            "language_exposure",
+            "active_reactivation",
+            "guided_speaking",
+            "fluency_practice",
+            "communicative_task",
+            "feedback",
+            "exit_check",
+            "diagnostic"
+          ]
+        },
+        "title": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "exercises": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Exercise"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "role",
+        "title",
+        "durationMinutes",
+        "exercises"
+      ],
+      "additionalProperties": false
+    },
+    "Course": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "course"
+        },
+        "schemaVersion": {
+          "const": "1.1.0"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "id": {
+          "const": "ER"
+        },
+        "title": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "moduleIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ER-M[0-9]{2}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "defaultRoute": {
+          "enum": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        },
+        "instructionLocale": {
+          "enum": [
+            "ru",
+            "en",
+            "de"
+          ]
+        },
+        "contentVersion": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "schemaVersion",
+        "revision",
+        "id",
+        "title",
+        "moduleIds",
+        "defaultRoute",
+        "instructionLocale",
+        "contentVersion"
+      ],
+      "additionalProperties": false
+    },
+    "Module": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "module"
+        },
+        "schemaVersion": {
+          "const": "1.1.0"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^ER-M[0-9]{2}$"
+        },
+        "title": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "outcomes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DisplayText"
+          },
+          "minItems": 1
+        },
+        "lessonIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ER-M[0-9]{2}-L[0-9]{2}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "kind",
+        "schemaVersion",
+        "revision",
+        "id",
+        "title",
+        "outcomes",
+        "lessonIds"
+      ],
+      "additionalProperties": false
+    },
+    "Lesson": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "lesson"
+        },
+        "schemaVersion": {
+          "const": "1.1.0"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^ER-M[0-9]{2}-L[0-9]{2}$"
+        },
+        "moduleId": {
+          "type": "string",
+          "pattern": "^ER-M[0-9]{2}$"
+        },
+        "title": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "outcomes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DisplayText"
+          },
+          "minItems": 1
+        },
+        "targetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^LEX-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Section"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "kind",
+        "schemaVersion",
+        "revision",
+        "id",
+        "moduleId",
+        "title",
+        "durationMinutes",
+        "outcomes",
+        "targetIds",
+        "sections"
+      ],
+      "additionalProperties": false
+    },
+    "LexiconEntry": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^LEX-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        "canonical": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sense": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "category": {
+          "enum": [
+            "word",
+            "chunk",
+            "grammar",
+            "function"
+          ]
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "reviewCues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RecallItem"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "canonical",
+        "sense",
+        "category",
+        "examples",
+        "reviewCues"
+      ],
+      "additionalProperties": false
+    },
+    "Lexicon": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "lexicon"
+        },
+        "schemaVersion": {
+          "const": "1.1.0"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LexiconEntry"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "kind",
+        "schemaVersion",
+        "revision",
+        "entries"
+      ],
+      "additionalProperties": false
+    },
+    "Asset": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^AU-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+            },
+            "kind": {
+              "const": "audio"
+            },
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "transcript": {
+              "type": "string",
+              "minLength": 1
+            },
+            "locale": {
+              "type": "string",
+              "minLength": 1
+            },
+            "rights": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "path",
+            "transcript",
+            "locale",
+            "rights"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^IM-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+            },
+            "kind": {
+              "const": "image"
+            },
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "alt": {
+              "$ref": "#/$defs/DisplayText"
+            },
+            "rights": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "path",
+            "alt",
+            "rights"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "Assets": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "assets"
+        },
+        "schemaVersion": {
+          "const": "1.1.0"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Asset"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "kind",
+        "schemaVersion",
+        "revision",
+        "entries"
+      ],
+      "additionalProperties": false
+    },
+    "Prompt": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "prompt"
+        },
+        "schemaVersion": {
+          "const": "1.1.0"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^P[0-9]{2}-[A-Z]+$"
+        },
+        "title": {
+          "$ref": "#/$defs/DisplayText"
+        },
+        "coversExerciseIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ER-M[0-9]{2}-L[0-9]{2}-S[0-9]{2}-E[0-9]{2}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "fallbackExerciseIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ER-M[0-9]{2}-L[0-9]{2}-S[0-9]{2}-E[0-9]{2}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "returnExerciseIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ER-M[0-9]{2}-L[0-9]{2}-S[0-9]{2}-E[0-9]{2}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "kind",
+        "schemaVersion",
+        "revision",
+        "id",
+        "title",
+        "coversExerciseIds",
+        "fallbackExerciseIds",
+        "returnExerciseIds",
+        "text",
+        "durationMinutes"
+      ],
+      "additionalProperties": false
+    },
+    "LocalizedText": {
+      "type": "object",
+      "properties": {
+        "ru": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "uk": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "ru"
+      ],
+      "additionalProperties": false
+    },
+    "DisplayText": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "$ref": "#/$defs/LocalizedText"
+        }
+      ]
+    }
+  }
+}

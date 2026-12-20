@@ -1,0 +1,2222 @@
+{
+  "kind": "lesson",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M07-L34",
+  "moduleId": "ER-M07",
+  "title": "Phone and Video Communication",
+  "durationMinutes": 40,
+  "outcomes": [
+    "Manage audio problems, turn-taking, call logistics and confirmations in remote communication.",
+    {
+      "ru": "Объяснил проблему со связью или услугой.",
+      "en": "Explained a connection or service problem.",
+      "uk": "Пояснив проблему зі зв’язком або послугою."
+    },
+    {
+      "ru": "Уточнил нужную деталь.",
+      "en": "Clarified the detail needed.",
+      "uk": "Уточнив потрібну подробицю."
+    },
+    {
+      "ru": "Подтвердил договорённость.",
+      "en": "Confirmed the arrangement.",
+      "uk": "Підтвердив домовленість."
+    }
+  ],
+  "targetIds": [
+    "LEX-YOU-RE-BREAKING-UP",
+    "LEX-CAN-YOU-HEAR-ME",
+    "LEX-SWITCH-OFF",
+    "LEX-GET-DISCONNECTED",
+    "LEX-CALL-BACK",
+    "LEX-HOLD-THE-LINE",
+    "LEX-JUST-TO-CONFIRM",
+    "LEX-SEND-A-SUMMARY"
+  ],
+  "sections": [
+    {
+      "id": "ER-M07-L34-S01",
+      "role": "cold_recall",
+      "title": "Cold recall",
+      "durationMinutes": 3,
+      "exercises": [
+        {
+          "id": "ER-M07-L34-S01-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "First speaking attempt",
+          "instruction": {
+            "ru": "Выполните задание вслух. Не пишите монолог заранее. После ответа отметьте выполненные критерии.",
+            "en": "Complete the task aloud. Do not write a monologue beforehand. After speaking, assess the criteria you met.",
+            "uk": "Виконайте завдання вголос. Не пишіть монолог заздалегідь. Після відповіді позначте виконані критерії."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "recommended",
+          "payload": {
+            "task": "What would you say if you could not hear someone clearly during an important call?",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Попробовал выразить мысль самостоятельно.",
+                    "en": "Tried to express an idea independently.",
+                    "uk": "Спробував висловити думку самостійно."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Не читал готовый ответ.",
+                    "en": "Did not read a prepared answer.",
+                    "uk": "Не читав готової відповіді."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Отметил, где возникло затруднение.",
+                    "en": "Noted where I got stuck.",
+                    "uk": "Позначив, де виникла трудність."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M07-L34-S02",
+      "role": "spaced_review",
+      "title": "Spaced review",
+      "durationMinutes": 5,
+      "exercises": [
+        {
+          "id": "ER-M07-L34-S02-E01",
+          "revision": 1,
+          "component": "EX01",
+          "title": "Planned recall",
+          "instruction": {
+            "ru": "Вспоминайте вслух до открытия ответа. Сначала фиксированный набор; затем до пяти минут индивидуальных повторений при наличии времени.",
+            "en": "Recall aloud before revealing answers. Complete the planned set first, then spend up to five minutes on individual reviews if time allows.",
+            "uk": "Пригадуйте вголос до відкриття відповіді. Спочатку фіксований набір, потім до п’яти хвилин індивідуальних повторень за наявності часу."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-GO-THROUGH-THE-AGENDA",
+            "LEX-RAISE-A-CONCERN",
+            "LEX-COULD-I-ADD-SOMETHING",
+            "LEX-GET-BACK-ON-TRACK",
+            "LEX-ARRANGE-ACCOMMODATION",
+            "LEX-KEEP-SOMEONE-INFORMED"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Open a planning meeting."
+                },
+                "targetIds": [
+                  "LEX-GO-THROUGH-THE-AGENDA"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Shall we go …"
+                  }
+                ],
+                "answer": {
+                  "model": "Shall we go through the agenda first?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон и ответьте ещё раз.",
+                  "en": "Hide the model and answer again.",
+                  "uk": "Закрийте зразок і дайте відповідь ще раз."
+                },
+                "transfer": {
+                  "ru": "Предложите пройти по повестке.",
+                  "en": "Suggest reviewing the meeting’s planned topics.",
+                  "uk": "Запропонуйте пройтися порядком денним."
+                }
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Сообщите о проблеме для обсуждения.",
+                    "en": "Introduce a problem for discussion.",
+                    "uk": "Повідомте про проблему для обговорення."
+                  }
+                },
+                "targetIds": [
+                  "LEX-RAISE-A-CONCERN"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "I'd like to …"
+                  }
+                ],
+                "answer": {
+                  "model": "I'd like to raise a concern about the deadline.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон и ответьте ещё раз.",
+                  "en": "Hide the model and answer again.",
+                  "uk": "Закрийте зразок і дайте відповідь ще раз."
+                },
+                "transfer": "Flag a budget issue politely."
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Politely enter a discussion about timing."
+                },
+                "targetIds": [
+                  "LEX-COULD-I-ADD-SOMETHING"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Could I add …"
+                  }
+                ],
+                "answer": {
+                  "model": "Could I add something about the schedule?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон и ответьте ещё раз.",
+                  "en": "Hide the model and answer again.",
+                  "uk": "Закрийте зразок і дайте відповідь ще раз."
+                },
+                "transfer": {
+                  "ru": "Попросите слово.",
+                  "en": "Ask to speak.",
+                  "uk": "Попросіть слова."
+                }
+              },
+              {
+                "id": "I04",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Верните обсуждение к теме.",
+                    "en": "Bring the discussion back to the topic.",
+                    "uk": "Поверніть обговорення до теми."
+                  }
+                },
+                "targetIds": [
+                  "LEX-GET-BACK-ON-TRACK"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Let's get back …"
+                  }
+                ],
+                "answer": {
+                  "model": "Let's get back on track.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон и ответьте ещё раз.",
+                  "en": "Hide the model and answer again.",
+                  "uk": "Закрийте зразок і дайте відповідь ще раз."
+                },
+                "transfer": "Redirect a discussion after an irrelevant detail."
+              },
+              {
+                "id": "I05",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Explain what the travel company offered."
+                },
+                "targetIds": [
+                  "LEX-ARRANGE-ACCOMMODATION"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "They arranged accommodation …"
+                  }
+                ],
+                "answer": {
+                  "model": "They arranged accommodation for us.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон и ответьте ещё раз.",
+                  "en": "Hide the model and answer again.",
+                  "uk": "Закрийте зразок і дайте відповідь ще раз."
+                },
+                "transfer": {
+                  "ru": "Узнайте, можно ли организовать жильё.",
+                  "en": "Ask whether accommodation can be arranged.",
+                  "uk": "Дізнайтеся, чи можна організувати житло."
+                }
+              },
+              {
+                "id": "I06",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Пообещайте сообщать об изменениях.",
+                    "en": "Promise to report changes.",
+                    "uk": "Пообіцяйте повідомляти про зміни."
+                  }
+                },
+                "targetIds": [
+                  "LEX-KEEP-SOMEONE-INFORMED"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "I'll keep you …"
+                  }
+                ],
+                "answer": {
+                  "model": "I'll keep you informed about the delay.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон и ответьте ещё раз.",
+                  "en": "Hide the model and answer again.",
+                  "uk": "Закрийте зразок і дайте відповідь ще раз."
+                },
+                "transfer": "Tell a host you will update them."
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": {
+                "ru": "Восстановить ранее изученный материал.",
+                "en": "Reactivate previously learned material.",
+                "uk": "Відновити раніше вивчений матеріал."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": {
+                "ru": "Восстановить ранее изученный материал.",
+                "en": "Reactivate previously learned material.",
+                "uk": "Відновити раніше вивчений матеріал."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": {
+                "ru": "Восстановить ранее изученный материал.",
+                "en": "Reactivate previously learned material.",
+                "uk": "Відновити раніше вивчений матеріал."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M07-L34-S03",
+      "role": "language_exposure",
+      "title": "Listen and retell",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M07-L34-S03-E01",
+          "revision": 1,
+          "component": "EX07",
+          "title": "Listen and retell",
+          "instruction": {
+            "ru": "Прослушайте без текста. Ответьте на вопросы вслух, перескажите смысл; только затем откройте транскрипцию. После просмотра закройте её и повторите пересказ.",
+            "en": "Listen without the text. Answer aloud and retell the meaning before revealing the transcript. Afterwards hide it and retell again.",
+            "uk": "Прослухайте без тексту. Дайте відповіді вголос і перекажіть зміст; лише потім відкрийте транскрипцію. Після перегляду закрийте її та повторіть переказ."
+          },
+          "competencies": [
+            "C4",
+            "C6"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "audioId": "AU-L34-01",
+            "questions": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "What problem occurred?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "The sound was cutting out.",
+                  "alternatives": []
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "What helped improve the connection?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "Switching off cameras.",
+                  "alternatives": []
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "What did the speaker offer to send?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "A written summary.",
+                  "alternatives": []
+                },
+                "reviewable": false
+              }
+            ],
+            "retellTask": "Retell the main message in your own words, including the key facts from the questions.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Передал ключевой факт 1: What problem occurred?",
+                    "en": "Conveyed key fact 1: What problem occurred?",
+                    "uk": "Передав ключовий факт 1: What problem occurred?"
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Передал ключевой факт 2: What helped improve the connection?",
+                    "en": "Conveyed key fact 2: What helped improve the connection?",
+                    "uk": "Передав ключовий факт 2: What helped improve the connection?"
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Передал ключевой факт 3: What did the speaker offer to send?",
+                    "en": "Conveyed key fact 3: What did the speaker offer to send?",
+                    "uk": "Передав ключовий факт 3: What did the speaker offer to send?"
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Пересказал своими словами.",
+                    "en": "Retold it in my own words.",
+                    "uk": "Переказав своїми словами."
+                  }
+                }
+              ]
+            },
+            "transfer": "Relate the speaker’s situation or argument to a different example from your own experience."
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": {
+                "ru": "Передать главную мысль услышанного.",
+                "en": "Convey the main idea of what was heard.",
+                "uk": "Передати головну думку почутого."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": {
+                "ru": "Передать главную мысль услышанного.",
+                "en": "Convey the main idea of what was heard.",
+                "uk": "Передати головну думку почутого."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": {
+                "ru": "Передать главную мысль услышанного.",
+                "en": "Convey the main idea of what was heard.",
+                "uk": "Передати головну думку почутого."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M07-L34-S04",
+      "role": "active_reactivation",
+      "title": "Active reactivation",
+      "durationMinutes": 6,
+      "exercises": [
+        {
+          "id": "ER-M07-L34-S04-E01",
+          "revision": 1,
+          "component": "EX02",
+          "title": "Recover the expression",
+          "instruction": {
+            "ru": "Скажите ответ вслух. Если не получается, запросите частичную подсказку. Сравните с эталоном, оцените исходный ответ, затем повторите и примените в новом контексте.",
+            "en": "Answer aloud. If you cannot, request a partial hint. Compare with the model, assess your original answer, then repeat and apply it in a new context.",
+            "uk": "Дайте відповідь уголос. Якщо не вдається, попросіть часткову підказку. Порівняйте зі зразком, оцініть початкову відповідь, потім повторіть і застосуйте в новому контексті."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-YOU-RE-BREAKING-UP"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Сообщите, что звук прерывается.",
+                    "en": "Report intermittent audio.",
+                    "uk": "Повідомте, що звук переривається."
+                  }
+                },
+                "targetIds": [
+                  "LEX-YOU-RE-BREAKING-UP"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "You're breaking up …"
+                  }
+                ],
+                "answer": {
+                  "model": "You're breaking up a bit.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон. Скажите ту же мысль своими словами.",
+                  "en": "Hide the model. Express the same idea in your own words.",
+                  "uk": "Закрийте зразок. Висловіть ту саму думку своїми словами."
+                },
+                "transfer": "Explain intermittent audio to a caller."
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S04-E02",
+          "revision": 1,
+          "component": "EX02",
+          "title": "Recover the expression",
+          "instruction": {
+            "ru": "Скажите ответ вслух. Если не получается, запросите частичную подсказку. Сравните с эталоном, оцените исходный ответ, затем повторите и примените в новом контексте.",
+            "en": "Answer aloud. If you cannot, request a partial hint. Compare with the model, assess your original answer, then repeat and apply it in a new context.",
+            "uk": "Дайте відповідь уголос. Якщо не вдається, попросіть часткову підказку. Порівняйте зі зразком, оцініть початкову відповідь, потім повторіть і застосуйте в новому контексті."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-CAN-YOU-HEAR-ME"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Проверьте слышимость.",
+                    "en": "Check whether you can be heard.",
+                    "uk": "Перевірте чутність."
+                  }
+                },
+                "targetIds": [
+                  "LEX-CAN-YOU-HEAR-ME"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Can you hear …"
+                  }
+                ],
+                "answer": {
+                  "model": "Can you hear me clearly?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон. Скажите ту же мысль своими словами.",
+                  "en": "Hide the model. Express the same idea in your own words.",
+                  "uk": "Закрийте зразок. Висловіть ту саму думку своїми словами."
+                },
+                "transfer": "Check audio after reconnecting."
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S04-E03",
+          "revision": 1,
+          "component": "EX02",
+          "title": "Recover the expression",
+          "instruction": {
+            "ru": "Скажите ответ вслух. Если не получается, запросите частичную подсказку. Сравните с эталоном, оцените исходный ответ, затем повторите и примените в новом контексте.",
+            "en": "Answer aloud. If you cannot, request a partial hint. Compare with the model, assess your original answer, then repeat and apply it in a new context.",
+            "uk": "Дайте відповідь уголос. Якщо не вдається, попросіть часткову підказку. Порівняйте зі зразком, оцініть початкову відповідь, потім повторіть і застосуйте в новому контексті."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-SWITCH-OFF"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Предложите выключить камеру.",
+                    "en": "Suggest disabling the camera.",
+                    "uk": "Запропонуйте вимкнути камеру."
+                  }
+                },
+                "targetIds": [
+                  "LEX-SWITCH-OFF"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Let's switch off …"
+                  }
+                ],
+                "answer": {
+                  "model": "Let's switch off our cameras.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон. Скажите ту же мысль своими словами.",
+                  "en": "Hide the model. Express the same idea in your own words.",
+                  "uk": "Закрийте зразок. Висловіть ту саму думку своїми словами."
+                },
+                "transfer": "Suggest turning off a noisy device."
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S04-E04",
+          "revision": 1,
+          "component": "EX02",
+          "title": "Recover the expression",
+          "instruction": {
+            "ru": "Скажите ответ вслух. Если не получается, запросите частичную подсказку. Сравните с эталоном, оцените исходный ответ, затем повторите и примените в новом контексте.",
+            "en": "Answer aloud. If you cannot, request a partial hint. Compare with the model, assess your original answer, then repeat and apply it in a new context.",
+            "uk": "Дайте відповідь уголос. Якщо не вдається, попросіть часткову підказку. Порівняйте зі зразком, оцініть початкову відповідь, потім повторіть і застосуйте в новому контексті."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-GET-DISCONNECTED"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Сообщите о разрыве связи.",
+                    "en": "Report a lost connection.",
+                    "uk": "Повідомте про розрив зв’язку."
+                  }
+                },
+                "targetIds": [
+                  "LEX-GET-DISCONNECTED"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "We got …"
+                  }
+                ],
+                "answer": {
+                  "model": "We got disconnected.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон. Скажите ту же мысль своими словами.",
+                  "en": "Hide the model. Express the same idea in your own words.",
+                  "uk": "Закрийте зразок. Висловіть ту саму думку своїми словами."
+                },
+                "transfer": "Explain why you are calling back."
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S04-E05",
+          "revision": 1,
+          "component": "EX02",
+          "title": "Recover the expression",
+          "instruction": {
+            "ru": "Скажите ответ вслух. Если не получается, запросите частичную подсказку. Сравните с эталоном, оцените исходный ответ, затем повторите и примените в новом контексте.",
+            "en": "Answer aloud. If you cannot, request a partial hint. Compare with the model, assess your original answer, then repeat and apply it in a new context.",
+            "uk": "Дайте відповідь уголос. Якщо не вдається, попросіть часткову підказку. Порівняйте зі зразком, оцініть початкову відповідь, потім повторіть і застосуйте в новому контексті."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-CALL-BACK"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Предложите перезвонить.",
+                    "en": "Suggest phoning again.",
+                    "uk": "Запропонуйте передзвонити."
+                  }
+                },
+                "targetIds": [
+                  "LEX-CALL-BACK"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "I'll call you …"
+                  }
+                ],
+                "answer": {
+                  "model": "I'll call you back in five minutes.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон. Скажите ту же мысль своими словами.",
+                  "en": "Hide the model. Express the same idea in your own words.",
+                  "uk": "Закрийте зразок. Висловіть ту саму думку своїми словами."
+                },
+                "transfer": "Arrange a later call."
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S04-E06",
+          "revision": 1,
+          "component": "EX02",
+          "title": "Recover the expression",
+          "instruction": {
+            "ru": "Скажите ответ вслух. Если не получается, запросите частичную подсказку. Сравните с эталоном, оцените исходный ответ, затем повторите и примените в новом контексте.",
+            "en": "Answer aloud. If you cannot, request a partial hint. Compare with the model, assess your original answer, then repeat and apply it in a new context.",
+            "uk": "Дайте відповідь уголос. Якщо не вдається, попросіть часткову підказку. Порівняйте зі зразком, оцініть початкову відповідь, потім повторіть і застосуйте в новому контексті."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-HOLD-THE-LINE"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Попросите подождать на линии.",
+                    "en": "Ask someone to stay on the line.",
+                    "uk": "Попросіть зачекати на лінії."
+                  }
+                },
+                "targetIds": [
+                  "LEX-HOLD-THE-LINE"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Could you hold …"
+                  }
+                ],
+                "answer": {
+                  "model": "Could you hold the line for a moment?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон. Скажите ту же мысль своими словами.",
+                  "en": "Hide the model. Express the same idea in your own words.",
+                  "uk": "Закрийте зразок. Висловіть ту саму думку своїми словами."
+                },
+                "transfer": "Ask a caller to wait while you check."
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S04-E07",
+          "revision": 1,
+          "component": "EX02",
+          "title": "Recover the expression",
+          "instruction": {
+            "ru": "Скажите ответ вслух. Если не получается, запросите частичную подсказку. Сравните с эталоном, оцените исходный ответ, затем повторите и примените в новом контексте.",
+            "en": "Answer aloud. If you cannot, request a partial hint. Compare with the model, assess your original answer, then repeat and apply it in a new context.",
+            "uk": "Дайте відповідь уголос. Якщо не вдається, попросіть часткову підказку. Порівняйте зі зразком, оцініть початкову відповідь, потім повторіть і застосуйте в новому контексті."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-JUST-TO-CONFIRM"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Проверьте согласованное время.",
+                    "en": "Check the agreed time.",
+                    "uk": "Перевірте узгоджений час."
+                  }
+                },
+                "targetIds": [
+                  "LEX-JUST-TO-CONFIRM"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Just to confirm, …"
+                  }
+                ],
+                "answer": {
+                  "model": "Just to confirm, we're meeting at ten.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон. Скажите ту же мысль своими словами.",
+                  "en": "Hide the model. Express the same idea in your own words.",
+                  "uk": "Закрийте зразок. Висловіть ту саму думку своїми словами."
+                },
+                "transfer": "Check a reference number."
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S04-E08",
+          "revision": 1,
+          "component": "EX02",
+          "title": "Recover the expression",
+          "instruction": {
+            "ru": "Скажите ответ вслух. Если не получается, запросите частичную подсказку. Сравните с эталоном, оцените исходный ответ, затем повторите и примените в новом контексте.",
+            "en": "Answer aloud. If you cannot, request a partial hint. Compare with the model, assess your original answer, then repeat and apply it in a new context.",
+            "uk": "Дайте відповідь уголос. Якщо не вдається, попросіть часткову підказку. Порівняйте зі зразком, оцініть початкову відповідь, потім повторіть і застосуйте в новому контексті."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-SEND-A-SUMMARY"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Предложите отправить итог.",
+                    "en": "Suggest sending a summary.",
+                    "uk": "Запропонуйте надіслати підсумок."
+                  }
+                },
+                "targetIds": [
+                  "LEX-SEND-A-SUMMARY"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "I'll send a …"
+                  }
+                ],
+                "answer": {
+                  "model": "I'll send a written summary.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": true,
+                "retry": {
+                  "ru": "Закройте эталон. Скажите ту же мысль своими словами.",
+                  "en": "Hide the model. Express the same idea in your own words.",
+                  "uk": "Закрийте зразок. Висловіть ту саму думку своїми словами."
+                },
+                "transfer": "Follow up after a support call."
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M07-L34-S05",
+      "role": "guided_speaking",
+      "title": "Guided speaking",
+      "durationMinutes": 5,
+      "exercises": [
+        {
+          "id": "ER-M07-L34-S05-E01",
+          "revision": 1,
+          "component": "EX05",
+          "title": "Transform the sentence",
+          "instruction": {
+            "ru": "Произнесите преобразованное предложение. Смысл важнее дословного совпадения; проверьте требуемую грамматическую модель.",
+            "en": "Say the transformed sentence. Meaning matters more than exact wording; check the required grammatical pattern.",
+            "uk": "Промовте перетворене речення. Зміст важливіший за дослівний збіг; перевірте потрібну граматичну модель."
+          },
+          "competencies": [
+            "C2",
+            "C3"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "I can't hear you. — Сформулируйте уточняющую просьбу.",
+                    "en": "I can't hear you. — Make a request for clarification.",
+                    "uk": "I can't hear you. — Сформулюйте прохання про уточнення."
+                  }
+                },
+                "targetIds": [],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Could you repeat …"
+                  }
+                ],
+                "answer": {
+                  "model": "Could you repeat that? I can't hear you clearly.",
+                  "alternatives": []
+                },
+                "reviewable": false,
+                "retry": {
+                  "ru": "Скройте модель и перестройте предложение повторно.",
+                  "en": "Hide the model and transform the sentence again.",
+                  "uk": "Приховайте модель і перебудуйте речення ще раз."
+                }
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "We agreed to meet at ten. — Подтвердите время вопросом.",
+                    "en": "We agreed to meet at ten. — Confirm the time by asking a question.",
+                    "uk": "We agreed to meet at ten. — Підтвердьте час запитанням."
+                  }
+                },
+                "targetIds": [],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Just to confirm, …"
+                  }
+                ],
+                "answer": {
+                  "model": "Just to confirm, we're meeting at ten, right?",
+                  "alternatives": []
+                },
+                "reviewable": false,
+                "retry": {
+                  "ru": "Скройте модель и перестройте предложение повторно.",
+                  "en": "Hide the model and transform the sentence again.",
+                  "uk": "Приховайте модель і перебудуйте речення ще раз."
+                }
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": {
+                "ru": "Восстановить построение предложений.",
+                "en": "Recover sentence building.",
+                "uk": "Відновити побудову речень."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": {
+                "ru": "Восстановить построение предложений.",
+                "en": "Recover sentence building.",
+                "uk": "Відновити побудову речень."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": {
+                "ru": "Восстановить построение предложений.",
+                "en": "Recover sentence building.",
+                "uk": "Відновити побудову речень."
+              }
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S05-E02",
+          "revision": 1,
+          "component": "EX04",
+          "title": "Build a new sentence",
+          "instruction": {
+            "ru": "Ответьте целым английским предложением, затем при желании добавьте собственную подробность.",
+            "en": "Answer in a complete English sentence, then optionally add a detail of your own.",
+            "uk": "Відповідайте повним англійським реченням, потім за бажанням додайте власну подробицю."
+          },
+          "competencies": [
+            "C2",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-YOU-RE-BREAKING-UP",
+            "LEX-CAN-YOU-HEAR-ME",
+            "LEX-SWITCH-OFF"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Explain intermittent audio to a caller. Then change one detail to make it true for you or an imaginary person."
+                },
+                "targetIds": [
+                  "LEX-YOU-RE-BREAKING-UP"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Sorry, you're breaking …"
+                  }
+                ],
+                "answer": {
+                  "model": "Sorry, you're breaking up again.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": false,
+                "retry": {
+                  "ru": "Закройте эталон и ответьте ещё раз.",
+                  "en": "Hide the model and answer again.",
+                  "uk": "Закрийте зразок і дайте відповідь ще раз."
+                },
+                "transfer": {
+                  "ru": "Сообщите, что звук прерывается.",
+                  "en": "Report intermittent audio.",
+                  "uk": "Повідомте, що звук переривається."
+                }
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Check audio after reconnecting. Then change one detail to make it true for you or an imaginary person."
+                },
+                "targetIds": [
+                  "LEX-CAN-YOU-HEAR-ME"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Can you hear …"
+                  }
+                ],
+                "answer": {
+                  "model": "Can you hear me now?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": false,
+                "retry": {
+                  "ru": "Закройте эталон и ответьте ещё раз.",
+                  "en": "Hide the model and answer again.",
+                  "uk": "Закрийте зразок і дайте відповідь ще раз."
+                },
+                "transfer": {
+                  "ru": "Проверьте слышимость.",
+                  "en": "Check whether you can be heard.",
+                  "uk": "Перевірте чутність."
+                }
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Suggest turning off a noisy device. Then change one detail to make it true for you or an imaginary person."
+                },
+                "targetIds": [
+                  "LEX-SWITCH-OFF"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Could you switch …"
+                  }
+                ],
+                "answer": {
+                  "model": "Could you switch off the speaker?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Эталон показывает целевую конструкцию; другие естественные варианты могут передавать тот же смысл. Оценивайте именно фактически произнесённое выражение.",
+                    "en": "The model shows the target construction; other natural answers may convey the same meaning. Assess the expression you actually said.",
+                    "uk": "Зразок показує цільову конструкцію; інші природні варіанти можуть передавати той самий зміст. Оцінюйте саме фактично промовлений вираз."
+                  }
+                },
+                "reviewable": false,
+                "retry": {
+                  "ru": "Закройте эталон и ответьте ещё раз.",
+                  "en": "Hide the model and answer again.",
+                  "uk": "Закрийте зразок і дайте відповідь ще раз."
+                },
+                "transfer": {
+                  "ru": "Предложите выключить камеру.",
+                  "en": "Suggest disabling the camera.",
+                  "uk": "Запропонуйте вимкнути камеру."
+                }
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": {
+                "ru": "Построить самостоятельное высказывание.",
+                "en": "Build an independent utterance.",
+                "uk": "Побудувати самостійне висловлювання."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": {
+                "ru": "Построить самостоятельное высказывание.",
+                "en": "Build an independent utterance.",
+                "uk": "Побудувати самостійне висловлювання."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": {
+                "ru": "Построить самостоятельное высказывание.",
+                "en": "Build an independent utterance.",
+                "uk": "Побудувати самостійне висловлювання."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M07-L34-S06",
+      "role": "fluency_practice",
+      "title": "Fluency practice",
+      "durationMinutes": 6,
+      "exercises": [
+        {
+          "id": "ER-M07-L34-S06-E01",
+          "revision": 1,
+          "component": "EX08",
+          "title": "Repeated speaking",
+          "instruction": {
+            "ru": "Первая попытка — по смыслу задачи. Повторите без готового текста, сохраняя главные мысли. Если сокращение времени мешает, завершите мысль без спешки. Лимит не является оценкой.",
+            "en": "Base your first attempt on the task’s meaning. Repeat without a prepared text, keeping the main ideas. If time compression gets in the way, finish your thought without rushing. The limit is not an assessment.",
+            "uk": "Перша спроба — за змістом завдання. Повторіть без готового тексту, зберігаючи головні думки. Якщо скорочення часу заважає, завершіть думку без поспіху. Ліміт не є оцінкою."
+          },
+          "competencies": [
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-YOU-RE-BREAKING-UP",
+            "LEX-CAN-YOU-HEAR-ME",
+            "LEX-SWITCH-OFF",
+            "LEX-GET-DISCONNECTED",
+            "LEX-CALL-BACK",
+            "LEX-HOLD-THE-LINE",
+            "LEX-JUST-TO-CONFIRM",
+            "LEX-SEND-A-SUMMARY"
+          ],
+          "mode": "training",
+          "recording": "recommended",
+          "payload": {
+            "task": "Describe a difficult call and explain how you kept it productive despite technical or language difficulties.",
+            "rounds": [
+              120,
+              90,
+              60
+            ],
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Сохранил главные мысли.",
+                    "en": "Retained the main ideas.",
+                    "uk": "Зберіг головні думки."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Повторил своими словами.",
+                    "en": "Repeated it in my own words.",
+                    "uk": "Повторив своїми словами."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Отметил изменение усилия и пауз.",
+                    "en": "Noted changes in effort and pauses.",
+                    "uk": "Позначив зміну зусиль і пауз."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Два раунда без лимита, 3–7 самостоятельных фраз.",
+                "en": "Two untimed rounds, with 3–7 independently produced phrases.",
+                "uk": "Два раунди без ліміту, 3–7 самостійних фраз."
+              },
+              "goal": {
+                "ru": "Сохранить смысл и уменьшить усилие.",
+                "en": "Retain meaning with less effort.",
+                "uk": "Зберегти зміст і зменшити зусилля."
+              },
+              "rounds": [
+                null,
+                null
+              ]
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Повторите высказывание своими словами; лимит ориентировочный.",
+                "en": "Repeat the message in your own words; the time limit is guidance only.",
+                "uk": "Повторіть висловлювання своїми словами; ліміт орієнтовний."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication.",
+              "rounds": [
+                120,
+                90,
+                60
+              ]
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Сохраните содержание, добавьте связи и детали; уменьшайте время только если речь не ухудшается.",
+                "en": "Keep the content and add links and details; reduce the time only if speech does not deteriorate.",
+                "uk": "Збережіть зміст, додайте зв’язки й подробиці; зменшуйте час лише якщо мовлення не погіршується."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication.",
+              "rounds": [
+                240,
+                180,
+                120
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M07-L34-S07",
+      "role": "communicative_task",
+      "title": "Communicative task",
+      "durationMinutes": 6,
+      "exercises": [
+        {
+          "id": "ER-M07-L34-S07-E01",
+          "revision": 1,
+          "component": "EX03",
+          "title": "Respond to spoken questions",
+          "instruction": {
+            "ru": "Слушайте каждую реплику отдельно и отвечайте вслух. Транскрипцию открывайте после ответа или по необходимости с отметкой о поддержке.",
+            "en": "Listen to each line separately and answer aloud. Reveal the transcript after answering, or when necessary, marking it as support.",
+            "uk": "Слухайте кожну репліку окремо й відповідайте вголос. Відкривайте транскрипцію після відповіді або за потреби, позначаючи допомогу."
+          },
+          "competencies": [
+            "C2",
+            "C6",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "recommended",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "audioId": "AU-L34-02",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Предложил способ восстановить связь.",
+                        "en": "Suggested a way to restore the connection.",
+                        "uk": "Запропонував спосіб відновити зв’язок."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил потребность в помощи.",
+                        "en": "Answered independently or noted the need for support.",
+                        "uk": "Відповів самостійно або позначив потребу в допомозі."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I02",
+                "audioId": "AU-L34-03",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Подтвердил номер.",
+                        "en": "Confirmed the number.",
+                        "uk": "Підтвердив номер."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил потребность в помощи.",
+                        "en": "Answered independently or noted the need for support.",
+                        "uk": "Відповів самостійно або позначив потребу в допомозі."
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S07-E02",
+          "revision": 1,
+          "component": "EX10",
+          "title": "New situation",
+          "instruction": {
+            "ru": "Выполните задание вслух. Не пишите монолог заранее. После ответа отметьте выполненные критерии.",
+            "en": "Complete the task aloud. Do not write a monologue beforehand. After speaking, assess the criteria you met.",
+            "uk": "Виконайте завдання вголос. Не пишіть монолог заздалегідь. Після відповіді позначте виконані критерії."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-YOU-RE-BREAKING-UP",
+            "LEX-CAN-YOU-HEAR-ME",
+            "LEX-SWITCH-OFF",
+            "LEX-GET-DISCONNECTED",
+            "LEX-CALL-BACK",
+            "LEX-HOLD-THE-LINE",
+            "LEX-JUST-TO-CONFIRM",
+            "LEX-SEND-A-SUMMARY"
+          ],
+          "mode": "training",
+          "recording": "recommended",
+          "payload": {
+            "task": "During a video meeting the audio is unstable. Explain the problem, propose a workaround, clarify a date and confirm the agreed action.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Объяснил проблему со связью или услугой.",
+                    "en": "Explained a connection or service problem.",
+                    "uk": "Пояснив проблему зі зв’язком або послугою."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Уточнил нужную деталь.",
+                    "en": "Clarified the detail needed.",
+                    "uk": "Уточнив потрібну подробицю."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Подтвердил договорённость.",
+                    "en": "Confirmed the arrangement.",
+                    "uk": "Підтвердив домовленість."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S07-E03",
+          "revision": 1,
+          "component": "EX09",
+          "title": "Branching conversation",
+          "instruction": {
+            "ru": "Не смотрите следующие реплики заранее. Выбирайте ветку только после устного ответа; сайт не распознаёт речь.",
+            "en": "Do not look ahead at the next lines. Choose a branch only after answering aloud; the site does not recognise speech.",
+            "uk": "Не дивіться на наступні репліки заздалегідь. Обирайте гілку лише після усної відповіді; сайт не розпізнає мовлення."
+          },
+          "competencies": [
+            "C6",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-YOU-RE-BREAKING-UP",
+            "LEX-CAN-YOU-HEAR-ME",
+            "LEX-SWITCH-OFF",
+            "LEX-GET-DISCONNECTED",
+            "LEX-CALL-BACK",
+            "LEX-HOLD-THE-LINE",
+            "LEX-JUST-TO-CONFIRM",
+            "LEX-SEND-A-SUMMARY"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "payload": {
+            "startNodeId": "N01",
+            "nodes": [
+              {
+                "id": "N01",
+                "audioId": "AU-L34-10",
+                "task": {
+                  "ru": "Ответьте вслух; затем выберите смысловую ветку.",
+                  "en": "Answer aloud, then choose the branch that matches your answer.",
+                  "uk": "Дайте відповідь уголос, а потім виберіть відповідну змістову гілку."
+                },
+                "choices": [
+                  {
+                    "label": "Continue by audio",
+                    "nextId": "N02"
+                  },
+                  {
+                    "label": "Reconnect or reschedule",
+                    "nextId": "N03"
+                  }
+                ]
+              },
+              {
+                "id": "N02",
+                "audioId": "AU-L34-11",
+                "task": {
+                  "ru": "Ответьте и уточните при необходимости.",
+                  "en": "Answer and ask for clarification if needed.",
+                  "uk": "Дайте відповідь і за потреби уточніть."
+                },
+                "nextId": "N04"
+              },
+              {
+                "id": "N03",
+                "audioId": "AU-L34-12",
+                "task": {
+                  "ru": "Ответьте и уточните при необходимости.",
+                  "en": "Answer and ask for clarification if needed.",
+                  "uk": "Дайте відповідь і за потреби уточніть."
+                },
+                "nextId": "N04"
+              },
+              {
+                "id": "N04",
+                "audioId": "AU-L34-13",
+                "task": {
+                  "ru": "Ответьте и задайте встречный вопрос.",
+                  "en": "Answer and ask a question in return.",
+                  "uk": "Дайте відповідь і поставте зустрічне запитання."
+                },
+                "terminal": true
+              }
+            ],
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Ответил на каждую реплику.",
+                    "en": "Responded to every line.",
+                    "uk": "Відповів на кожну репліку."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Выбрал ветку по смыслу своего ответа.",
+                    "en": "Chose a branch matching the meaning of my answer.",
+                    "uk": "Обрав гілку відповідно до змісту своєї відповіді."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Задал встречный вопрос.",
+                    "en": "Asked a question in return.",
+                    "uk": "Поставив зустрічне запитання."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        },
+        {
+          "id": "ER-M07-L34-S07-E09",
+          "revision": 1,
+          "component": "EX13",
+          "title": "Optional external conversation",
+          "instruction": {
+            "ru": "Скопируйте промпт в свой ИИ при желании. Самостоятельный вариант уже есть в книге. Копирование не означает выполнение; контрольные задания не заменяются ИИ.",
+            "en": "Optionally copy the prompt into an AI of your choice. An independent alternative is already available here. Copying is not completion; AI does not replace assessment tasks.",
+            "uk": "За бажанням скопіюйте промпт у свій ШІ. Самостійний варіант уже є тут. Копіювання не означає виконання; ШІ не замінює контрольних завдань."
+          },
+          "competencies": [
+            "C6",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "none",
+          "payload": {
+            "promptId": "P34-A"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M07-L34-S08",
+      "role": "feedback",
+      "title": "Feedback and correction",
+      "durationMinutes": 3,
+      "exercises": [
+        {
+          "id": "ER-M07-L34-S08-E01",
+          "revision": 1,
+          "component": "EX12",
+          "title": "Reflect and correct",
+          "instruction": {
+            "ru": "Оцените каждое качество: 0 — не удалось; 1 — значительная помощь; 2 — частично или с трудом; 3 — самостоятельно с отдельными затруднениями; 4 — уверенно и самостоятельно. Нет данных — оставьте без оценки. Выберите до трёх затруднений для повторения; не считайте каждый сбой немецкой интерференцией.",
+            "en": "Assess each quality: 0 — unsuccessful; 1 — substantial help; 2 — partial or difficult; 3 — independent with some difficulty; 4 — confident and independent. Leave it unassessed if there is no evidence. Choose up to three difficulties to review; do not attribute every slip to German interference.",
+            "uk": "Оцініть кожну якість: 0 — не вдалося; 1 — значна допомога; 2 — частково або із труднощами; 3 — самостійно з окремими труднощами; 4 — упевнено й самостійно. Якщо даних немає, залиште без оцінки. Виберіть до трьох труднощів для повторення; не вважайте кожен збій німецькою інтерференцією."
+          },
+          "competencies": [
+            "C1",
+            "C2",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "none",
+          "payload": {
+            "assessedExerciseIds": [
+              "ER-M07-L34-S06-E01",
+              "ER-M07-L34-S07-E01",
+              "ER-M07-L34-S07-E02"
+            ],
+            "rubric": {
+              "scale": "0-4",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Доступность слов и выражений.",
+                    "en": "Availability of words and expressions.",
+                    "uk": "Доступність слів і виразів."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Построение предложений.",
+                    "en": "Sentence building.",
+                    "uk": "Побудова речень."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Связность высказывания.",
+                    "en": "Coherence of the message.",
+                    "uk": "Зв’язність висловлювання."
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Устойчивость речи при паузах.",
+                    "en": "Speaking stability during pauses.",
+                    "uk": "Стійкість мовлення під час пауз."
+                  }
+                },
+                {
+                  "id": "K05",
+                  "text": {
+                    "ru": "Реакция на собеседника.",
+                    "en": "Responding to a partner.",
+                    "uk": "Реакція на співрозмовника."
+                  }
+                },
+                {
+                  "id": "K06",
+                  "text": {
+                    "ru": "Восстановление после затруднения.",
+                    "en": "Recovery after difficulty.",
+                    "uk": "Відновлення після труднощів."
+                  }
+                },
+                {
+                  "id": "K07",
+                  "text": {
+                    "ru": "Контроль переключения языков (если наблюдалось).",
+                    "en": "Control of language switching, if observed.",
+                    "uk": "Контроль перемикання мов, якщо спостерігалося."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M07-L34-S09",
+      "role": "exit_check",
+      "title": "Independent exit check",
+      "durationMinutes": 2,
+      "exercises": [
+        {
+          "id": "ER-M07-L34-S09-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "Independent exit check",
+          "instruction": {
+            "ru": "Выполните задание вслух. Не пишите монолог заранее. После ответа отметьте выполненные критерии.",
+            "en": "Complete the task aloud. Do not write a monologue beforehand. After speaking, assess the criteria you met.",
+            "uk": "Виконайте завдання вголос. Не пишіть монолог заздалегідь. Після відповіді позначте виконані критерії."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-YOU-RE-BREAKING-UP",
+            "LEX-CAN-YOU-HEAR-ME",
+            "LEX-SWITCH-OFF",
+            "LEX-GET-DISCONNECTED",
+            "LEX-CALL-BACK",
+            "LEX-HOLD-THE-LINE",
+            "LEX-JUST-TO-CONFIRM",
+            "LEX-SEND-A-SUMMARY"
+          ],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "task": "Call a service desk about a missing delivery. Introduce yourself, explain the issue, ask for a reference number and confirm the promised action.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Объяснил проблему со связью или услугой.",
+                    "en": "Explained a connection or service problem.",
+                    "uk": "Пояснив проблему зі зв’язком або послугою."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Уточнил нужную деталь.",
+                    "en": "Clarified the detail needed.",
+                    "uk": "Уточнив потрібну подробицю."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Подтвердил договорённость.",
+                    "en": "Confirmed the arrangement.",
+                    "uk": "Підтвердив домовленість."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Manage audio problems, turn-taking, call logistics and confirmations in remote communication."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

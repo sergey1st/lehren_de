@@ -1,0 +1,21 @@
+{
+  "kind": "module",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M07",
+  "title": "Reactivate Real-Life English",
+  "outcomes": [
+    "Handle travel disruptions, ask for alternatives and confirm practical arrangements.",
+    "Describe professional responsibilities, progress, obstacles and next actions in clear English.",
+    "Contribute to meetings, manage turns, summarise decisions and assign actions.",
+    "Manage audio problems, turn-taking, call logistics and confirmations in remote communication.",
+    "Use personally relevant professional or hobby vocabulary to explain processes and decisions."
+  ],
+  "lessonIds": [
+    "ER-M07-L31",
+    "ER-M07-L32",
+    "ER-M07-L33",
+    "ER-M07-L34",
+    "ER-M07-L35"
+  ]
+}

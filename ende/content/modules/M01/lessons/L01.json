@@ -1,0 +1,2757 @@
+{
+  "kind": "lesson",
+  "schemaVersion": "1.1.0",
+  "revision": 2,
+  "id": "ER-M01-L01",
+  "moduleId": "ER-M01",
+  "title": "Finding My English Voice",
+  "durationMinutes": 40,
+  "outcomes": [
+    {
+      "ru": "Самостоятельно произнести не менее пяти простых фраз о себе (целевой ориентир).",
+      "en": "Independently say at least five simple phrases about yourself as a target guideline.",
+      "uk": "Самостійно промовити щонайменше п’ять простих фраз про себе як цільовий орієнтир."
+    },
+    {
+      "ru": "Воспроизвести базовые модели самоидентификации.",
+      "en": "Recall basic self-introduction patterns.",
+      "uk": "Відтворити базові моделі самопредставлення."
+    },
+    {
+      "ru": "Ответить на простые устные вопросы.",
+      "en": "Answer simple spoken questions.",
+      "uk": "Відповісти на прості усні запитання."
+    },
+    {
+      "ru": "Использовать формулу для продолжения речи при затруднении.",
+      "en": "Use a phrase to keep speaking when you get stuck.",
+      "uk": "Використовувати формулу для продовження мовлення під час труднощів."
+    },
+    {
+      "ru": "Повторно рассказать о себе с меньшей зависимостью от подсказок.",
+      "en": "Introduce yourself again with less reliance on hints.",
+      "uk": "Повторно розповісти про себе з меншою залежністю від підказок."
+    }
+  ],
+  "targetIds": [
+    "LEX-MY-NAME-IS",
+    "LEX-LIVE-IN",
+    "LEX-COME-FROM",
+    "LEX-WORK-AS",
+    "LEX-SPEAK-LANGUAGE",
+    "LEX-BE-LEARNING",
+    "LEX-INTERESTED-IN",
+    "LEX-WOULD-LIKE-TO",
+    "LEX-LET-ME-THINK",
+    "LEX-CANT-REMEMBER-WORD"
+  ],
+  "sections": [
+    {
+      "id": "ER-M01-L01-S01",
+      "role": "cold_recall",
+      "title": {
+        "ru": "Первая речевая попытка",
+        "en": "First speaking attempt",
+        "uk": "Перша мовленнєва спроба"
+      },
+      "durationMinutes": 3,
+      "exercises": [
+        {
+          "id": "ER-M01-L01-S01-E01",
+          "revision": 2,
+          "component": "EX10",
+          "title": "Tell me about yourself",
+          "instruction": {
+            "ru": "Ответьте вслух без словаря, переводчика и готового текста. Если можете, запишите первую попытку. Не исправляйте себя во время ответа.",
+            "en": "Answer aloud without a dictionary, translator or prepared text. Record your first attempt if possible. Do not correct yourself while speaking.",
+            "uk": "Дайте відповідь уголос без словника, перекладача й готового тексту. За можливості запишіть першу спробу. Не виправляйте себе під час відповіді."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "recommended",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Скажите столько, сколько сможете, даже отдельные слова. Без ограничения времени.",
+                "en": "Say as much as you can, even isolated words. There is no time limit.",
+                "uk": "Скажіть стільки, скільки зможете, навіть окремі слова. Без обмеження часу."
+              },
+              "goal": {
+                "ru": "Сделать первую речевую попытку.",
+                "en": "Make the first speaking attempt.",
+                "uk": "Зробити першу мовленнєву спробу."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Говорите без подготовки; ориентир 45–60 секунд.",
+                "en": "Speak without preparation; aim for 45–60 seconds.",
+                "uk": "Говоріть без підготовки; орієнтир — 45–60 секунд."
+              },
+              "goal": {
+                "ru": "Описать несколько фактов.",
+                "en": "Describe several facts.",
+                "uk": "Описати кілька фактів."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Говорите без подготовки до 90 секунд.",
+                "en": "Speak without preparation for up to 90 seconds.",
+                "uk": "Говоріть без підготовки до 90 секунд."
+              },
+              "goal": {
+                "ru": "Дать связное представление о себе.",
+                "en": "Give a connected introduction of yourself.",
+                "uk": "Зв’язно розповісти про себе."
+              }
+            }
+          },
+          "payload": {
+            "task": "Tell me about yourself.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Сообщил хотя бы один факт о себе.",
+                    "en": "Gave at least one fact about myself.",
+                    "uk": "Повідомив хоча б один факт про себе."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Самостоятельно построил английские фразы.",
+                    "en": "Built English phrases independently.",
+                    "uk": "Самостійно побудував англійські фрази."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Попытался продолжить после затруднения, если оно возникло.",
+                    "en": "Tried to continue after a difficulty, if one arose.",
+                    "uk": "Спробував продовжити після труднощів, якщо вони виникли."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M01-L01-S02",
+      "role": "spaced_review",
+      "title": {
+        "ru": "Что я ещё помню?",
+        "en": "What can I still say?",
+        "uk": "Що я ще пам’ятаю?"
+      },
+      "durationMinutes": 5,
+      "exercises": [
+        {
+          "id": "ER-M01-L01-S02-E01",
+          "revision": 2,
+          "component": "EX01",
+          "title": "Initial productive recall",
+          "instruction": {
+            "ru": "Для каждой карточки сначала ответьте вслух. После открытия примера отметьте отдельно, передали ли вы смысл и вспомнили ли целевую модель. Не пытайтесь исправить первую попытку задним числом.",
+            "en": "Answer each card aloud first. After opening the example, assess separately whether you conveyed the meaning and recalled the target pattern. Do not retrospectively correct your first attempt.",
+            "uk": "Спочатку дайте відповідь на кожну картку вголос. Після відкриття прикладу окремо позначте, чи передали зміст і чи пригадали цільову модель. Не виправляйте першу спробу заднім числом."
+          },
+          "competencies": [
+            "C1",
+            "C2",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-MY-NAME-IS",
+            "LEX-LIVE-IN",
+            "LEX-COME-FROM",
+            "LEX-WORK-AS",
+            "LEX-SPEAK-LANGUAGE",
+            "LEX-BE-LEARNING"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Представьтесь, назвав своё имя.",
+                    "en": "Introduce yourself by name.",
+                    "uk": "Представтеся, назвавши своє ім’я."
+                  }
+                },
+                "targetIds": [
+                  "LEX-MY-NAME-IS"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "My name is Alex.",
+                  "alternatives": [
+                    "I’m Alex.",
+                    "You can call me Alex."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "reviewable": true
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, где вы сейчас живёте.",
+                    "en": "Name the place that is your home now.",
+                    "uk": "Скажіть, де зараз живете."
+                  }
+                },
+                "targetIds": [
+                  "LEX-LIVE-IN"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I live in Germany.",
+                  "alternatives": [
+                    "I’m based in Germany.",
+                    "My home is in Germany."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "reviewable": true
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, из какой страны или города вы родом.",
+                    "en": "Mention your country or city of origin.",
+                    "uk": "Скажіть, із якої країни чи міста ви родом."
+                  }
+                },
+                "targetIds": [
+                  "LEX-COME-FROM"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I come from Poland.",
+                  "alternatives": [
+                    "I’m from Poland.",
+                    "I’m originally from Poland."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "reviewable": true
+              },
+              {
+                "id": "I04",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Назовите свою профессию. Если не работаете, выберите вымышленную роль.",
+                    "en": "State your occupation. If you do not work, choose a fictional role.",
+                    "uk": "Назвіть свою професію. Якщо не працюєте, оберіть вигадану роль."
+                  }
+                },
+                "targetIds": [
+                  "LEX-WORK-AS"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I work as an engineer.",
+                  "alternatives": [
+                    "I’m an engineer.",
+                    "I’m retired.",
+                    "I’m a student."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "reviewable": true
+              },
+              {
+                "id": "I05",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, на каких языках вы говорите.",
+                    "en": "Name the languages you can use.",
+                    "uk": "Скажіть, якими мовами розмовляєте."
+                  }
+                },
+                "targetIds": [
+                  "LEX-SPEAK-LANGUAGE"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I speak Russian and German.",
+                  "alternatives": [
+                    "I can communicate in Russian and German."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "reviewable": true
+              },
+              {
+                "id": "I06",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Расскажите, какой язык или навык сейчас осваиваете.",
+                    "en": "Say which language or skill you are developing now.",
+                    "uk": "Розкажіть, яку мову або навичку зараз опановуєте."
+                  }
+                },
+                "targetIds": [
+                  "LEX-BE-LEARNING"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I’m learning German.",
+                  "alternatives": [
+                    "I’m studying German.",
+                    "I’m taking German classes."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "reviewable": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M01-L01-S03",
+      "role": "language_exposure",
+      "title": {
+        "ru": "Аудирование: Meet Alex",
+        "en": "Meet Alex",
+        "uk": "Аудіювання: Meet Alex"
+      },
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M01-L01-S03-E01",
+          "revision": 2,
+          "component": "EX07",
+          "title": "Listen and retell",
+          "instruction": {
+            "ru": "Прослушайте рассказ без текста. Ответьте на вопросы вслух, затем перескажите содержание. Только после первой попытки откройте транскрипцию; закройте её и повторите пересказ.",
+            "en": "Listen to the story without the text. Answer the questions aloud, then retell the content. Reveal the transcript only after your first attempt; hide it and retell again.",
+            "uk": "Прослухайте розповідь без тексту. Дайте відповіді на запитання вголос, потім перекажіть зміст. Лише після першої спроби відкрийте транскрипцію; закрийте її та повторіть переказ."
+          },
+          "competencies": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "optional",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Перескажите 2–3 факта простыми фразами.",
+                "en": "Retell 2–3 facts in simple phrases.",
+                "uk": "Перекажіть 2–3 факти простими фразами."
+              },
+              "goal": {
+                "ru": "Передать главную информацию.",
+                "en": "Convey the main information.",
+                "uk": "Передати головну інформацію."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Перескажите 4–5 фактов и добавьте сравнение.",
+                "en": "Retell 4–5 facts and add a comparison.",
+                "uk": "Перекажіть 4–5 фактів і додайте порівняння."
+              },
+              "goal": {
+                "ru": "Сформулировать краткий связный пересказ.",
+                "en": "Produce a brief, connected retelling.",
+                "uk": "Сформулювати короткий зв’язний переказ."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Кратко представьте Alex человеку, который не слышал аудио, и объясните его цель.",
+                "en": "Briefly introduce Alex to someone who has not heard the audio and explain his goal.",
+                "uk": "Коротко представте Alex людині, яка не чула аудіо, та поясніть його мету."
+              },
+              "goal": {
+                "ru": "Переформулировать информацию.",
+                "en": "Rephrase information.",
+                "uk": "Переформулювати інформацію."
+              }
+            }
+          },
+          "payload": {
+            "audioId": "AU-L01-01",
+            "questions": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Where does Alex live?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "In a small town in Germany.",
+                  "alternatives": [
+                    "Alex lives in a small town in Germany."
+                  ]
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "What language is Alex learning?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "German.",
+                  "alternatives": [
+                    "Alex is learning German."
+                  ]
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Name one of Alex’s interests."
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "History.",
+                  "alternatives": [
+                    "Reading.",
+                    "Going for walks.",
+                    "Alex enjoys reading."
+                  ]
+                },
+                "reviewable": false
+              }
+            ],
+            "retellTask": "Tell someone what you remember about Alex, in your own words.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Упомянул место проживания.",
+                    "en": "Mentioned where I live.",
+                    "uk": "Згадав місце проживання."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Упомянул работу или изучение языка.",
+                    "en": "Mentioned work or language learning.",
+                    "uk": "Згадав роботу або вивчення мови."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Упомянул хотя бы один интерес.",
+                    "en": "Mentioned at least one interest.",
+                    "uk": "Згадав хоча б одне зацікавлення."
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Передал смысл своими словами, без чтения.",
+                    "en": "Conveyed the meaning in my own words without reading.",
+                    "uk": "Передав зміст своїми словами, без читання."
+                  }
+                }
+              ]
+            },
+            "transfer": "Now mention one thing your life has in common with Alex’s and one difference."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M01-L01-S04",
+      "role": "active_reactivation",
+      "title": {
+        "ru": "Реактивация выражений",
+        "en": "Recovering basic expressions",
+        "uk": "Відновлення виразів"
+      },
+      "durationMinutes": 6,
+      "exercises": [
+        {
+          "id": "ER-M01-L01-S04-E01",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover a speaking pattern",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-MY-NAME-IS"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите одну фразу. При затруднении воспользуйтесь подсказкой.",
+                "en": "Say one phrase. Use a hint if you get stuck.",
+                "uk": "Промовте одну фразу. У разі труднощів скористайтеся підказкою."
+              },
+              "goal": {
+                "ru": "Восстановить модель.",
+                "en": "Recover the pattern.",
+                "uk": "Відновити модель."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Ответьте полной фразой, затем выполните перенос.",
+                "en": "Answer in a complete phrase, then complete the transfer.",
+                "uk": "Дайте відповідь повною фразою, потім виконайте перенесення."
+              },
+              "goal": {
+                "ru": "Использовать модель самостоятельно.",
+                "en": "Use the pattern independently.",
+                "uk": "Використовувати модель самостійно."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте естественную подробность; выполните перенос без подсказки, если возможно.",
+                "en": "Add a natural detail; complete the transfer without a hint if possible.",
+                "uk": "Додайте природну подробицю; за можливості виконайте перенесення без підказки."
+              },
+              "goal": {
+                "ru": "Использовать модель в связной речи.",
+                "en": "Use the pattern in connected speech.",
+                "uk": "Використовувати модель у зв’язному мовленні."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Представьтесь, назвав своё имя.",
+                    "en": "Introduce yourself by name.",
+                    "uk": "Представтеся, назвавши своє ім’я."
+                  }
+                },
+                "targetIds": [
+                  "LEX-MY-NAME-IS"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Tell someone what they should call you."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "My name…"
+                  }
+                ],
+                "answer": {
+                  "model": "My name is Alex.",
+                  "alternatives": [
+                    "I’m Alex.",
+                    "You can call me Alex."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "Leave a short voice message introducing yourself to a new group.",
+                "reviewable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S04-E02",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover a speaking pattern",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-LIVE-IN"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите одну фразу. При затруднении воспользуйтесь подсказкой.",
+                "en": "Say one phrase. Use a hint if you get stuck.",
+                "uk": "Промовте одну фразу. У разі труднощів скористайтеся підказкою."
+              },
+              "goal": {
+                "ru": "Восстановить модель.",
+                "en": "Recover the pattern.",
+                "uk": "Відновити модель."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Ответьте полной фразой, затем выполните перенос.",
+                "en": "Answer in a complete phrase, then complete the transfer.",
+                "uk": "Дайте відповідь повною фразою, потім виконайте перенесення."
+              },
+              "goal": {
+                "ru": "Использовать модель самостоятельно.",
+                "en": "Use the pattern independently.",
+                "uk": "Використовувати модель самостійно."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте естественную подробность; выполните перенос без подсказки, если возможно.",
+                "en": "Add a natural detail; complete the transfer without a hint if possible.",
+                "uk": "Додайте природну подробицю; за можливості виконайте перенесення без підказки."
+              },
+              "goal": {
+                "ru": "Использовать модель в связной речи.",
+                "en": "Use the pattern in connected speech.",
+                "uk": "Використовувати модель у зв’язному мовленні."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, где вы сейчас живёте.",
+                    "en": "Name the place that is your home now.",
+                    "uk": "Скажіть, де зараз живете."
+                  }
+                },
+                "targetIds": [
+                  "LEX-LIVE-IN"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Tell someone which town or country is your home."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "I live…"
+                  }
+                ],
+                "answer": {
+                  "model": "I live in Germany.",
+                  "alternatives": [
+                    "I’m based in Germany.",
+                    "My home is in Germany."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "Describe where a friend lives.",
+                "reviewable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S04-E03",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover a speaking pattern",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-COME-FROM"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите одну фразу. При затруднении воспользуйтесь подсказкой.",
+                "en": "Say one phrase. Use a hint if you get stuck.",
+                "uk": "Промовте одну фразу. У разі труднощів скористайтеся підказкою."
+              },
+              "goal": {
+                "ru": "Восстановить модель.",
+                "en": "Recover the pattern.",
+                "uk": "Відновити модель."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Ответьте полной фразой, затем выполните перенос.",
+                "en": "Answer in a complete phrase, then complete the transfer.",
+                "uk": "Дайте відповідь повною фразою, потім виконайте перенесення."
+              },
+              "goal": {
+                "ru": "Использовать модель самостоятельно.",
+                "en": "Use the pattern independently.",
+                "uk": "Використовувати модель самостійно."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте естественную подробность; выполните перенос без подсказки, если возможно.",
+                "en": "Add a natural detail; complete the transfer without a hint if possible.",
+                "uk": "Додайте природну подробицю; за можливості виконайте перенесення без підказки."
+              },
+              "goal": {
+                "ru": "Использовать модель в связной речи.",
+                "en": "Use the pattern in connected speech.",
+                "uk": "Використовувати модель у зв’язному мовленні."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, из какой страны или города вы родом.",
+                    "en": "Mention your country or city of origin.",
+                    "uk": "Скажіть, із якої країни чи міста ви родом."
+                  }
+                },
+                "targetIds": [
+                  "LEX-COME-FROM"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Tell someone about your place of origin."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "I come…"
+                  }
+                ],
+                "answer": {
+                  "model": "I come from Poland.",
+                  "alternatives": [
+                    "I’m from Poland.",
+                    "I’m originally from Poland."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "Introduce an imaginary visitor from another country.",
+                "reviewable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S04-E04",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover a speaking pattern",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-WORK-AS"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите одну фразу. При затруднении воспользуйтесь подсказкой.",
+                "en": "Say one phrase. Use a hint if you get stuck.",
+                "uk": "Промовте одну фразу. У разі труднощів скористайтеся підказкою."
+              },
+              "goal": {
+                "ru": "Восстановить модель.",
+                "en": "Recover the pattern.",
+                "uk": "Відновити модель."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Ответьте полной фразой, затем выполните перенос.",
+                "en": "Answer in a complete phrase, then complete the transfer.",
+                "uk": "Дайте відповідь повною фразою, потім виконайте перенесення."
+              },
+              "goal": {
+                "ru": "Использовать модель самостоятельно.",
+                "en": "Use the pattern independently.",
+                "uk": "Використовувати модель самостійно."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте естественную подробность; выполните перенос без подсказки, если возможно.",
+                "en": "Add a natural detail; complete the transfer without a hint if possible.",
+                "uk": "Додайте природну подробицю; за можливості виконайте перенесення без підказки."
+              },
+              "goal": {
+                "ru": "Использовать модель в связной речи.",
+                "en": "Use the pattern in connected speech.",
+                "uk": "Використовувати модель у зв’язному мовленні."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Назовите свою профессию. Если не работаете, выберите вымышленную роль.",
+                    "en": "State your occupation. If you do not work, choose a fictional role.",
+                    "uk": "Назвіть свою професію. Якщо не працюєте, оберіть вигадану роль."
+                  }
+                },
+                "targetIds": [
+                  "LEX-WORK-AS"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Tell someone what your job is."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "I work…"
+                  }
+                ],
+                "answer": {
+                  "model": "I work as an engineer.",
+                  "alternatives": [
+                    "I’m an engineer.",
+                    "I’m retired.",
+                    "I’m a student."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "Introduce an imaginary colleague who is a designer.",
+                "reviewable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S04-E05",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover a speaking pattern",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-SPEAK-LANGUAGE"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите одну фразу. При затруднении воспользуйтесь подсказкой.",
+                "en": "Say one phrase. Use a hint if you get stuck.",
+                "uk": "Промовте одну фразу. У разі труднощів скористайтеся підказкою."
+              },
+              "goal": {
+                "ru": "Восстановить модель.",
+                "en": "Recover the pattern.",
+                "uk": "Відновити модель."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Ответьте полной фразой, затем выполните перенос.",
+                "en": "Answer in a complete phrase, then complete the transfer.",
+                "uk": "Дайте відповідь повною фразою, потім виконайте перенесення."
+              },
+              "goal": {
+                "ru": "Использовать модель самостоятельно.",
+                "en": "Use the pattern independently.",
+                "uk": "Використовувати модель самостійно."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте естественную подробность; выполните перенос без подсказки, если возможно.",
+                "en": "Add a natural detail; complete the transfer without a hint if possible.",
+                "uk": "Додайте природну подробицю; за можливості виконайте перенесення без підказки."
+              },
+              "goal": {
+                "ru": "Использовать модель в связной речи.",
+                "en": "Use the pattern in connected speech.",
+                "uk": "Використовувати модель у зв’язному мовленні."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, на каких языках вы говорите.",
+                    "en": "Name the languages you can use.",
+                    "uk": "Скажіть, якими мовами розмовляєте."
+                  }
+                },
+                "targetIds": [
+                  "LEX-SPEAK-LANGUAGE"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Name the languages you can use in conversation."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "I sp…"
+                  }
+                ],
+                "answer": {
+                  "model": "I speak Russian and German.",
+                  "alternatives": [
+                    "I can communicate in Russian and German."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "Describe the languages an imaginary colleague can use.",
+                "reviewable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S04-E06",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover a speaking pattern",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-BE-LEARNING"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите одну фразу. При затруднении воспользуйтесь подсказкой.",
+                "en": "Say one phrase. Use a hint if you get stuck.",
+                "uk": "Промовте одну фразу. У разі труднощів скористайтеся підказкою."
+              },
+              "goal": {
+                "ru": "Восстановить модель.",
+                "en": "Recover the pattern.",
+                "uk": "Відновити модель."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Ответьте полной фразой, затем выполните перенос.",
+                "en": "Answer in a complete phrase, then complete the transfer.",
+                "uk": "Дайте відповідь повною фразою, потім виконайте перенесення."
+              },
+              "goal": {
+                "ru": "Использовать модель самостоятельно.",
+                "en": "Use the pattern independently.",
+                "uk": "Використовувати модель самостійно."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте естественную подробность; выполните перенос без подсказки, если возможно.",
+                "en": "Add a natural detail; complete the transfer without a hint if possible.",
+                "uk": "Додайте природну подробицю; за можливості виконайте перенесення без підказки."
+              },
+              "goal": {
+                "ru": "Использовать модель в связной речи.",
+                "en": "Use the pattern in connected speech.",
+                "uk": "Використовувати модель у зв’язному мовленні."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Расскажите, какой язык или навык сейчас осваиваете.",
+                    "en": "Say which language or skill you are developing now.",
+                    "uk": "Розкажіть, яку мову або навичку зараз опановуєте."
+                  }
+                },
+                "targetIds": [
+                  "LEX-BE-LEARNING"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Name something you are studying at the moment."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "I’m learn…"
+                  }
+                ],
+                "answer": {
+                  "model": "I’m learning German.",
+                  "alternatives": [
+                    "I’m studying German.",
+                    "I’m taking German classes."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "Tell a friend about a new skill you are working on.",
+                "reviewable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S04-E07",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover the expression",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-INTERESTED-IN"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите одну фразу. При затруднении воспользуйтесь подсказкой.",
+                "en": "Say one phrase. Use a hint if you get stuck.",
+                "uk": "Промовте одну фразу. У разі труднощів скористайтеся підказкою."
+              },
+              "goal": {
+                "ru": "Восстановить модель.",
+                "en": "Recover the pattern.",
+                "uk": "Відновити модель."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Ответьте полной фразой, затем выполните перенос.",
+                "en": "Answer in a complete phrase, then complete the transfer.",
+                "uk": "Дайте відповідь повною фразою, потім виконайте перенесення."
+              },
+              "goal": {
+                "ru": "Использовать модель самостоятельно.",
+                "en": "Use the pattern independently.",
+                "uk": "Використовувати модель самостійно."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте естественную подробность; выполните перенос без подсказки, если возможно.",
+                "en": "Add a natural detail; complete the transfer without a hint if possible.",
+                "uk": "Додайте природну подробицю; за можливості виконайте перенесення без підказки."
+              },
+              "goal": {
+                "ru": "Использовать модель в связной речи.",
+                "en": "Use the pattern in connected speech.",
+                "uk": "Використовувати модель у зв’язному мовленні."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Расскажите, чем вы интересуетесь.",
+                    "en": "Say which subjects you enjoy learning about.",
+                    "uk": "Розкажіть, чим цікавитеся."
+                  }
+                },
+                "targetIds": [
+                  "LEX-INTERESTED-IN"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Talk about a subject or activity you enjoy."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "I’m interested …"
+                  }
+                ],
+                "answer": {
+                  "model": "I’m interested in history.",
+                  "alternatives": [
+                    "I’m really into history.",
+                    "I have an interest in history."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "Describe a friend’s main interests.",
+                "reviewable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S04-E08",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover a speaking pattern",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-WOULD-LIKE-TO"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите одну фразу. При затруднении воспользуйтесь подсказкой.",
+                "en": "Say one phrase. Use a hint if you get stuck.",
+                "uk": "Промовте одну фразу. У разі труднощів скористайтеся підказкою."
+              },
+              "goal": {
+                "ru": "Восстановить модель.",
+                "en": "Recover the pattern.",
+                "uk": "Відновити модель."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Ответьте полной фразой, затем выполните перенос.",
+                "en": "Answer in a complete phrase, then complete the transfer.",
+                "uk": "Дайте відповідь повною фразою, потім виконайте перенесення."
+              },
+              "goal": {
+                "ru": "Использовать модель самостоятельно.",
+                "en": "Use the pattern independently.",
+                "uk": "Використовувати модель самостійно."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте естественную подробность; выполните перенос без подсказки, если возможно.",
+                "en": "Add a natural detail; complete the transfer without a hint if possible.",
+                "uk": "Додайте природну подробицю; за можливості виконайте перенесення без підказки."
+              },
+              "goal": {
+                "ru": "Использовать модель в связной речи.",
+                "en": "Use the pattern in connected speech.",
+                "uk": "Використовувати модель у зв’язному мовленні."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, что вы хотели бы чаще делать.",
+                    "en": "Mention an activity you wish to do more often.",
+                    "uk": "Скажіть, що хотіли б робити частіше."
+                  }
+                },
+                "targetIds": [
+                  "LEX-WOULD-LIKE-TO"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Talk about an activity you hope to do more often."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "I’d like…"
+                  }
+                ],
+                "answer": {
+                  "model": "I’d like to travel more.",
+                  "alternatives": [
+                    "I want to travel more.",
+                    "I hope to travel more."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "You have a free afternoon. Tell a friend what you hope to do.",
+                "reviewable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S04-E09",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover a speaking pattern",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-LET-ME-THINK"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите формулу и затем продолжите простыми словами.",
+                "en": "Say the phrase, then continue in simple words.",
+                "uk": "Промовте формулу, а потім продовжте простими словами."
+              },
+              "goal": {
+                "ru": "Не прерывать разговор.",
+                "en": "Keep the conversation going.",
+                "uk": "Не переривати розмову."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите формулу и добавьте одну содержательную фразу.",
+                "en": "Say the phrase and add one meaningful statement.",
+                "uk": "Промовте формулу й додайте одну змістовну фразу."
+              },
+              "goal": {
+                "ru": "Продолжить разговор.",
+                "en": "Keep a conversation going.",
+                "uk": "Продовжувати розмову."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Используйте формулу в естественном ответе на неожиданную реплику.",
+                "en": "Use the phrase in a natural answer to an unexpected remark.",
+                "uk": "Використайте формулу в природній відповіді на несподівану репліку."
+              },
+              "goal": {
+                "ru": "Сохранить ход разговора.",
+                "en": "Maintain the flow of the conversation.",
+                "uk": "Зберегти хід розмови."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Попросите собеседника дать вам немного времени подумать.",
+                    "en": "Ask your partner to give you a little thinking time.",
+                    "uk": "Попросіть співрозмовника дати вам трохи часу подумати."
+                  }
+                },
+                "targetIds": [
+                  "LEX-LET-ME-THINK"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "You need a little time before you answer."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "Let me…"
+                  }
+                ],
+                "answer": {
+                  "model": "Let me think for a moment.",
+                  "alternatives": [
+                    "Give me a second.",
+                    "Just a moment, please."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "A friend asks a difficult question. Ask for time, then give one actual answer.",
+                "reviewable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S04-E10",
+          "revision": 2,
+          "component": "EX02",
+          "title": "Recover a speaking pattern",
+          "instruction": {
+            "ru": "Сначала ответьте устно без подсказки. При затруднении открывайте подсказки по одной. Проверьте ответ, скройте его, повторите и выполните перенос.",
+            "en": "First answer aloud without a hint. If stuck, reveal hints one at a time. Check the answer, hide it, repeat and complete the transfer.",
+            "uk": "Спочатку дайте усну відповідь без підказки. У разі труднощів відкривайте підказки по одній. Перевірте відповідь, приховайте її, повторіть і виконайте перенесення."
+          },
+          "competencies": [
+            "C1",
+            "C3",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-CANT-REMEMBER-WORD"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите формулу и затем продолжите простыми словами.",
+                "en": "Say the phrase, then continue in simple words.",
+                "uk": "Промовте формулу, а потім продовжте простими словами."
+              },
+              "goal": {
+                "ru": "Не прерывать разговор.",
+                "en": "Keep the conversation going.",
+                "uk": "Не переривати розмову."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите формулу и добавьте одну содержательную фразу.",
+                "en": "Say the phrase and add one meaningful statement.",
+                "uk": "Промовте формулу й додайте одну змістовну фразу."
+              },
+              "goal": {
+                "ru": "Продолжить разговор.",
+                "en": "Keep a conversation going.",
+                "uk": "Продовжувати розмову."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Используйте формулу в естественном ответе на неожиданную реплику.",
+                "en": "Use the phrase in a natural answer to an unexpected remark.",
+                "uk": "Використайте формулу в природній відповіді на несподівану репліку."
+              },
+              "goal": {
+                "ru": "Сохранить ход разговора.",
+                "en": "Maintain the flow of the conversation.",
+                "uk": "Зберегти хід розмови."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Сообщите, что не можете вспомнить точное английское слово.",
+                    "en": "Explain that the precise English word is not coming to mind.",
+                    "uk": "Повідомте, що не можете пригадати точного англійського слова."
+                  }
+                },
+                "targetIds": [
+                  "LEX-CANT-REMEMBER-WORD"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Explain that you know the idea but the precise word is unavailable."
+                  },
+                  {
+                    "kind": "partial",
+                    "text": "I can’t…"
+                  }
+                ],
+                "answer": {
+                  "model": "I can’t remember the exact word.",
+                  "alternatives": [
+                    "I can’t think of the word.",
+                    "I don’t know how to say it."
+                  ],
+                  "note": {
+                    "ru": "Пример не требует совпадения личных данных. Иной естественный ответ может передать смысл, но не подтверждает воспроизведение целевой модели.",
+                    "en": "Personal details need not match the example. Another natural answer may convey the meaning without demonstrating recall of the target pattern.",
+                    "uk": "Особисті дані не мають збігатися з прикладом. Інша природна відповідь може передати зміст, але не підтверджує відтворення цільової моделі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон. Снова произнесите ответ, используя свои данные.",
+                  "en": "Hide the model. Say the answer again using your own details.",
+                  "uk": "Приховайте зразок. Знову дайте відповідь, використовуючи власні дані."
+                },
+                "transfer": "Imagine you forgot the word for an object used to boil water. Signal the difficulty and describe its purpose.",
+                "reviewable": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M01-L01-S05",
+      "role": "guided_speaking",
+      "title": {
+        "ru": "Построение предложений",
+        "en": "Building my sentences",
+        "uk": "Побудова речень"
+      },
+      "durationMinutes": 5,
+      "exercises": [
+        {
+          "id": "ER-M01-L01-S05-E01",
+          "revision": 2,
+          "component": "EX04",
+          "title": "Expand your sentences",
+          "instruction": {
+            "ru": "Произнесите полное расширенное предложение. Смысл важнее совпадения с примером.",
+            "en": "Say the complete expanded sentence. Meaning matters more than matching the example.",
+            "uk": "Промовте повне розширене речення. Зміст важливіший за збіг із прикладом."
+          },
+          "competencies": [
+            "C2",
+            "C4"
+          ],
+          "targetIds": [
+            "LEX-LIVE-IN",
+            "LEX-BE-LEARNING",
+            "LEX-INTERESTED-IN"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Выполните три выбранных расширения.",
+                "en": "Complete the three selected expansions.",
+                "uk": "Виконайте три вибрані розширення."
+              },
+              "goal": {
+                "ru": "Добавить детали.",
+                "en": "Add details.",
+                "uk": "Додати подробиці."
+              },
+              "itemIds": [
+                "I01",
+                "I03",
+                "I04"
+              ]
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Выполните все четыре задания.",
+                "en": "Complete all four tasks.",
+                "uk": "Виконайте всі чотири завдання."
+              },
+              "goal": {
+                "ru": "Расширить простые фразы.",
+                "en": "Expand simple phrases.",
+                "uk": "Розширювати прості фрази."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте ещё одну причину или деталь к каждому ответу.",
+                "en": "Add one more reason or detail to each answer.",
+                "uk": "Додайте ще одну причину або подробицю до кожної відповіді."
+              },
+              "goal": {
+                "ru": "Развить мысль.",
+                "en": "Develop an idea.",
+                "uk": "Розвинути думку."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "I live in Germany. Добавьте название города или описание места.",
+                    "en": "I live in Germany. Add a city name or a description of the place.",
+                    "uk": "I live in Germany. Додайте назву міста або опис місця."
+                  }
+                },
+                "targetIds": [
+                  "LEX-LIVE-IN"
+                ],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Mention a specific place."
+                  }
+                ],
+                "answer": {
+                  "model": "I live in a small town in Germany.",
+                  "alternatives": [
+                    "I live in Berlin, Germany."
+                  ]
+                },
+                "retry": {
+                  "ru": "Скройте пример и добавьте свою подробность.",
+                  "en": "Hide the example and add a detail of your own.",
+                  "uk": "Приховайте приклад і додайте власну подробицю."
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "I work in IT. Добавьте одну подробность о работе.",
+                    "en": "I work in IT. Add one detail about your work.",
+                    "uk": "I work in IT. Додайте одну подробицю про роботу."
+                  }
+                },
+                "targetIds": [],
+                "hints": [
+                  {
+                    "kind": "semantic",
+                    "text": "Say what you do at work."
+                  }
+                ],
+                "answer": {
+                  "model": "I work in IT, and I help people solve technical problems.",
+                  "alternatives": [
+                    "I work in IT from home."
+                  ]
+                },
+                "retry": {
+                  "ru": "Скажите свой вариант без примера.",
+                  "en": "Say your version without the example.",
+                  "uk": "Скажіть власний варіант без прикладу."
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "I’m learning German. Объясните причину.",
+                    "en": "I’m learning German. Explain the reason.",
+                    "uk": "I’m learning German. Поясніть причину."
+                  }
+                },
+                "targetIds": [
+                  "LEX-BE-LEARNING"
+                ],
+                "hints": [
+                  {
+                    "kind": "lexical",
+                    "text": "because"
+                  }
+                ],
+                "answer": {
+                  "model": "I’m learning German because I live in Germany.",
+                  "alternatives": [
+                    "I’m learning German for work."
+                  ]
+                },
+                "retry": {
+                  "ru": "Повторите без примера.",
+                  "en": "Repeat without the example.",
+                  "uk": "Повторіть без прикладу."
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I04",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "I’m interested in history. Добавьте ещё один интерес.",
+                    "en": "I’m interested in history. Add another interest.",
+                    "uk": "I’m interested in history. Додайте ще одне зацікавлення."
+                  }
+                },
+                "targetIds": [
+                  "LEX-INTERESTED-IN"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I’m interested in history and photography.",
+                  "alternatives": [
+                    "I’m also interested in music."
+                  ]
+                },
+                "retry": {
+                  "ru": "Повторите без примера.",
+                  "en": "Repeat without the example.",
+                  "uk": "Повторіть без прикладу."
+                },
+                "reviewable": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S05-E02",
+          "revision": 2,
+          "component": "EX05",
+          "title": "Transform the sentence",
+          "instruction": {
+            "ru": "Измените смысл или грамматическую форму устно. После проверки повторите без эталона.",
+            "en": "Change the meaning or grammatical form aloud. After checking, repeat without the model.",
+            "uk": "Усно змініть зміст або граматичну форму. Після перевірки повторіть без зразка."
+          },
+          "competencies": [
+            "C2",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-PRESENT-THIRD-PERSON",
+            "LEX-PRESENT-DO-NEGATIVE",
+            "LEX-PRESENT-DO-QUESTION",
+            "LEX-WOULD-LIKE-TO"
+          ],
+          "mode": "training",
+          "recording": "none",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Выполните два преобразования; остальные доступны по желанию.",
+                "en": "Complete two transformations; the others are optional.",
+                "uk": "Виконайте два перетворення; решта — за бажанням."
+              },
+              "goal": {
+                "ru": "Восстановить базовые изменения.",
+                "en": "Recover basic transformations.",
+                "uk": "Відновити базові перетворення."
+              },
+              "itemIds": [
+                "I01",
+                "I02"
+              ]
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Выполните все четыре преобразования.",
+                "en": "Complete all four transformations.",
+                "uk": "Виконайте всі чотири перетворення."
+              },
+              "goal": {
+                "ru": "Выбирать нужную форму.",
+                "en": "Choose the appropriate form.",
+                "uk": "Вибирати потрібну форму."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Выполните все преобразования и придумайте свои примеры.",
+                "en": "Complete all transformations and invent your own examples.",
+                "uk": "Виконайте всі перетворення та придумайте власні приклади."
+              },
+              "goal": {
+                "ru": "Применять модели в новых контекстах.",
+                "en": "Apply patterns in new contexts.",
+                "uk": "Застосовувати моделі в нових контекстах."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "I live in Germany. Скажите то же самое о женщине.",
+                    "en": "I live in Germany. Say the same thing about a woman.",
+                    "uk": "I live in Germany. Скажіть те саме про жінку."
+                  }
+                },
+                "targetIds": [
+                  "LEX-PRESENT-THIRD-PERSON"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "She lives…"
+                  }
+                ],
+                "answer": {
+                  "model": "She lives in Germany.",
+                  "alternatives": [
+                    "She is based in Germany."
+                  ],
+                  "note": {
+                    "ru": "Оцените окончание -s; сама фраза live in была дана в стимуле.",
+                    "en": "Assess the -s ending; the phrase live in was already provided in the prompt.",
+                    "uk": "Оцініть закінчення -s; сам вираз live in уже був у стимулі."
+                  }
+                },
+                "retry": {
+                  "ru": "Скройте эталон и повторите.",
+                  "en": "Hide the model and repeat.",
+                  "uk": "Приховайте зразок і повторіть."
+                },
+                "transfer": "Say that a man works in Berlin.",
+                "reviewable": true
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "I speak English every day. Сделайте утверждение отрицательным.",
+                    "en": "I speak English every day. Make the statement negative.",
+                    "uk": "I speak English every day. Зробіть твердження заперечним."
+                  }
+                },
+                "targetIds": [
+                  "LEX-PRESENT-DO-NEGATIVE"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "I don’t…"
+                  }
+                ],
+                "answer": {
+                  "model": "I don’t speak English every day.",
+                  "alternatives": [
+                    "I do not speak English every day."
+                  ]
+                },
+                "retry": {
+                  "ru": "Повторите без эталона.",
+                  "en": "Repeat without the model.",
+                  "uk": "Повторіть без зразка."
+                },
+                "transfer": "Say that you do not work on Sundays.",
+                "reviewable": true
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "I work from home. Задайте собеседнику вопрос о том же.",
+                    "en": "I work from home. Ask your partner about the same thing.",
+                    "uk": "I work from home. Поставте співрозмовнику запитання про те саме."
+                  }
+                },
+                "targetIds": [
+                  "LEX-PRESENT-DO-QUESTION"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "Do you…"
+                  }
+                ],
+                "answer": {
+                  "model": "Do you work from home?",
+                  "alternatives": []
+                },
+                "retry": {
+                  "ru": "Повторите без эталона.",
+                  "en": "Repeat without the model.",
+                  "uk": "Повторіть без зразка."
+                },
+                "transfer": "Ask whether someone uses English every day.",
+                "reviewable": true
+              },
+              {
+                "id": "I04",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "I like reading. Выразите желание читать больше.",
+                    "en": "I like reading. Express a wish to read more.",
+                    "uk": "I like reading. Висловіть бажання читати більше."
+                  }
+                },
+                "targetIds": [
+                  "LEX-WOULD-LIKE-TO"
+                ],
+                "hints": [
+                  {
+                    "kind": "partial",
+                    "text": "I’d like…"
+                  }
+                ],
+                "answer": {
+                  "model": "I’d like to read more.",
+                  "alternatives": [
+                    "I want to read more."
+                  ]
+                },
+                "retry": {
+                  "ru": "Повторите без эталона.",
+                  "en": "Repeat without the model.",
+                  "uk": "Повторіть без зразка."
+                },
+                "transfer": "Say that you hope to travel more.",
+                "reviewable": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M01-L01-S06",
+      "role": "fluency_practice",
+      "title": {
+        "ru": "Повторный монолог",
+        "en": "My introduction — repeated",
+        "uk": "Повторний монолог"
+      },
+      "durationMinutes": 6,
+      "exercises": [
+        {
+          "id": "ER-M01-L01-S06-E01",
+          "revision": 2,
+          "component": "EX08",
+          "title": "Introduce yourself again",
+          "instruction": {
+            "ru": "Раунд 1: используйте только смысловой план из задания. Раунд 2: скройте план и снова расскажите о себе своими словами. Не заучивайте монолог. Если лимит мешает, завершите мысль без спешки.",
+            "en": "Round 1: use only the meaning-based outline in the task. Round 2: hide the outline and introduce yourself again in your own words. Do not memorise a monologue. If the time limit gets in the way, finish your thought without rushing.",
+            "uk": "Раунд 1: використовуйте лише змістовий план із завдання. Раунд 2: приховайте план і знову розкажіть про себе своїми словами. Не завчайте монологу. Якщо ліміт заважає, завершіть думку без поспіху."
+          },
+          "competencies": [
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-MY-NAME-IS",
+            "LEX-LIVE-IN",
+            "LEX-COME-FROM",
+            "LEX-WORK-AS",
+            "LEX-SPEAK-LANGUAGE",
+            "LEX-BE-LEARNING",
+            "LEX-INTERESTED-IN",
+            "LEX-WOULD-LIKE-TO",
+            "LEX-LET-ME-THINK",
+            "LEX-CANT-REMEMBER-WORD"
+          ],
+          "mode": "training",
+          "recording": "recommended",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Два раунда без лимита. Ориентир 5–7 простых фраз.",
+                "en": "Two untimed rounds. Aim for 5–7 simple phrases.",
+                "uk": "Два раунди без ліміту. Орієнтир — 5–7 простих фраз."
+              },
+              "goal": {
+                "ru": "Повторить содержание без давления.",
+                "en": "Repeat the content without pressure.",
+                "uk": "Повторити зміст без тиску."
+              },
+              "rounds": [
+                null,
+                null
+              ]
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Два раунда по 90 секунд; это ориентир, а не проходной норматив.",
+                "en": "Two rounds of 90 seconds; this is guidance, not a pass requirement.",
+                "uk": "Два раунди по 90 секунд; це орієнтир, а не прохідний норматив."
+              },
+              "goal": {
+                "ru": "Связно выразить знакомые мысли.",
+                "en": "Express familiar ideas coherently.",
+                "uk": "Зв’язно висловлювати знайомі думки."
+              },
+              "rounds": [
+                90,
+                90
+              ]
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Два раунда по 120 секунд. Добавьте причины и подробности.",
+                "en": "Two rounds of 120 seconds. Add reasons and details.",
+                "uk": "Два раунди по 120 секунд. Додайте причини та подробиці."
+              },
+              "goal": {
+                "ru": "Сохранить смысл без готового текста.",
+                "en": "Retain meaning without a prepared text.",
+                "uk": "Зберегти зміст без готового тексту."
+              },
+              "rounds": [
+                120,
+                120
+              ]
+            }
+          },
+          "payload": {
+            "task": "Introduce yourself. First-round plan: home; activities; languages; interests; goals.",
+            "rounds": [
+              90,
+              90
+            ],
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "В обоих раундах передал основные факты.",
+                    "en": "Conveyed the main facts in both rounds.",
+                    "uk": "В обох раундах передав основні факти."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Во втором раунде не читал готовый текст.",
+                    "en": "Did not read a prepared text in the second round.",
+                    "uk": "У другому раунді не читав готового тексту."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Во втором раунде использовал свои формулировки.",
+                    "en": "Used my own wording in the second round.",
+                    "uk": "У другому раунді використав власні формулювання."
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Отметил, стало ли легче начинать и продолжать речь.",
+                    "en": "Noted whether starting and continuing speech became easier.",
+                    "uk": "Позначив, чи стало легше починати й продовжувати мовлення."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M01-L01-S07",
+      "role": "communicative_task",
+      "title": {
+        "ru": "Знакомство и диалог",
+        "en": "Meeting someone new",
+        "uk": "Знайомство та діалог"
+      },
+      "durationMinutes": 6,
+      "exercises": [
+        {
+          "id": "ER-M01-L01-S07-E03",
+          "revision": 2,
+          "component": "EX03",
+          "title": "Five questions from a new acquaintance",
+          "instruction": {
+            "ru": "Слушайте вопросы по одному. Ответьте вслух до открытия транскрипции и эталона. При необходимости повторите аудио.",
+            "en": "Listen to the questions one at a time. Answer aloud before revealing the transcript and model. Replay the audio if necessary.",
+            "uk": "Слухайте запитання по одному. Відповідайте вголос до відкриття транскрипції та зразка. За потреби повторіть аудіо."
+          },
+          "competencies": [
+            "C2",
+            "C6",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "optional",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте короткими фразами; при необходимости попросите дать время.",
+                "en": "Answer in short phrases; ask for time if needed.",
+                "uk": "Відповідайте короткими фразами; за потреби попросіть трохи часу."
+              },
+              "goal": {
+                "ru": "Ответить на понятные вопросы.",
+                "en": "Answer questions I understand.",
+                "uk": "Відповісти на зрозумілі запитання."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "На каждый вопрос дайте полный ответ с одной подробностью.",
+                "en": "Give a complete answer with one detail to each question.",
+                "uk": "Дайте повну відповідь з однією подробицею на кожне запитання."
+              },
+              "goal": {
+                "ru": "Поддержать последовательность реплик.",
+                "en": "Maintain a sequence of turns.",
+                "uk": "Підтримувати послідовність реплік."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Дайте развёрнутые ответы и в конце задайте встречный вопрос.",
+                "en": "Give extended answers and ask a question in return at the end.",
+                "uk": "Дайте розгорнуті відповіді й наприкінці поставте зустрічне запитання."
+              },
+              "goal": {
+                "ru": "Восстановить естественный обмен репликами.",
+                "en": "Recover natural turn-taking.",
+                "uk": "Відновити природний обмін репліками."
+              }
+            }
+          },
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "audioId": "AU-L01-02",
+                "targetIds": [],
+                "answer": {
+                  "model": "Hi, I’m Alex. I live in Germany.",
+                  "alternatives": [
+                    "Hello, my name is Sam."
+                  ],
+                  "note": {
+                    "ru": "Личные ответы могут различаться; оцените смысл. Слова из вопроса сами по себе не подтверждают самостоятельное извлечение.",
+                    "en": "Personal answers may differ; assess meaning. Repeating words from the question does not by itself show independent recall.",
+                    "uk": "Особисті відповіді можуть відрізнятися; оцініть зміст. Самі слова із запитання не підтверджують самостійного пригадування."
+                  }
+                },
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Ответил по смыслу вопроса.",
+                        "en": "Answered the question’s meaning.",
+                        "uk": "Відповів за змістом запитання."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответ сформулирован самостоятельно, а не прочитан.",
+                        "en": "The answer was formulated independently, not read.",
+                        "uk": "Відповідь сформульовано самостійно, а не прочитано."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I02",
+                "audioId": "AU-L01-03",
+                "targetIds": [],
+                "answer": {
+                  "model": "I work as an engineer.",
+                  "alternatives": [
+                    "I’m retired.",
+                    "I’m studying at the moment."
+                  ],
+                  "note": {
+                    "ru": "Личные ответы могут различаться; оцените смысл. Слова из вопроса сами по себе не подтверждают самостоятельное извлечение.",
+                    "en": "Personal answers may differ; assess meaning. Repeating words from the question does not by itself show independent recall.",
+                    "uk": "Особисті відповіді можуть відрізнятися; оцініть зміст. Самі слова із запитання не підтверджують самостійного пригадування."
+                  }
+                },
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Ответил по смыслу вопроса.",
+                        "en": "Answered the question’s meaning.",
+                        "uk": "Відповів за змістом запитання."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответ сформулирован самостоятельно, а не прочитан.",
+                        "en": "The answer was formulated independently, not read.",
+                        "uk": "Відповідь сформульовано самостійно, а не прочитано."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I03",
+                "audioId": "AU-L01-04",
+                "targetIds": [],
+                "answer": {
+                  "model": "I speak Russian and German.",
+                  "alternatives": [
+                    "I can communicate in several languages."
+                  ],
+                  "note": {
+                    "ru": "Личные ответы могут различаться; оцените смысл. Слова из вопроса сами по себе не подтверждают самостоятельное извлечение.",
+                    "en": "Personal answers may differ; assess meaning. Repeating words from the question does not by itself show independent recall.",
+                    "uk": "Особисті відповіді можуть відрізнятися; оцініть зміст. Самі слова із запитання не підтверджують самостійного пригадування."
+                  }
+                },
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Ответил по смыслу вопроса.",
+                        "en": "Answered the question’s meaning.",
+                        "uk": "Відповів за змістом запитання."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответ сформулирован самостоятельно, а не прочитан.",
+                        "en": "The answer was formulated independently, not read.",
+                        "uk": "Відповідь сформульовано самостійно, а не прочитано."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I04",
+                "audioId": "AU-L01-05",
+                "targetIds": [],
+                "answer": {
+                  "model": "I enjoy reading and going for walks.",
+                  "alternatives": [
+                    "I’m interested in history."
+                  ],
+                  "note": {
+                    "ru": "Личные ответы могут различаться; оцените смысл. Слова из вопроса сами по себе не подтверждают самостоятельное извлечение.",
+                    "en": "Personal answers may differ; assess meaning. Repeating words from the question does not by itself show independent recall.",
+                    "uk": "Особисті відповіді можуть відрізнятися; оцініть зміст. Самі слова із запитання не підтверджують самостійного пригадування."
+                  }
+                },
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Ответил по смыслу вопроса.",
+                        "en": "Answered the question’s meaning.",
+                        "uk": "Відповів за змістом запитання."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответ сформулирован самостоятельно, а не прочитан.",
+                        "en": "The answer was formulated independently, not read.",
+                        "uk": "Відповідь сформульовано самостійно, а не прочитано."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I05",
+                "audioId": "AU-L01-06",
+                "targetIds": [],
+                "answer": {
+                  "model": "I’d like to communicate with more people.",
+                  "alternatives": [
+                    "I want to use English when I travel."
+                  ],
+                  "note": {
+                    "ru": "Личные ответы могут различаться; оцените смысл. Слова из вопроса сами по себе не подтверждают самостоятельное извлечение.",
+                    "en": "Personal answers may differ; assess meaning. Repeating words from the question does not by itself show independent recall.",
+                    "uk": "Особисті відповіді можуть відрізнятися; оцініть зміст. Самі слова із запитання не підтверджують самостійного пригадування."
+                  }
+                },
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Ответил по смыслу вопроса.",
+                        "en": "Answered the question’s meaning.",
+                        "uk": "Відповів за змістом запитання."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответ сформулирован самостоятельно, а не прочитан.",
+                        "en": "The answer was formulated independently, not read.",
+                        "uk": "Відповідь сформульовано самостійно, а не прочитано."
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "ER-M01-L01-S07-E01",
+          "revision": 2,
+          "component": "EX10",
+          "title": "Meeting someone new",
+          "instruction": {
+            "ru": "Представьтесь как участник международной встречи. Выберите уместные факты, а не повторяйте заученный монолог.",
+            "en": "Introduce yourself as a participant in an international meeting. Choose relevant facts rather than repeating a memorised monologue.",
+            "uk": "Представтеся як учасник міжнародної зустрічі. Оберіть доречні факти, а не повторюйте завчений монолог."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-MY-NAME-IS",
+            "LEX-LIVE-IN",
+            "LEX-COME-FROM",
+            "LEX-WORK-AS",
+            "LEX-SPEAK-LANGUAGE",
+            "LEX-BE-LEARNING",
+            "LEX-INTERESTED-IN",
+            "LEX-WOULD-LIKE-TO",
+            "LEX-LET-ME-THINK",
+            "LEX-CANT-REMEMBER-WORD"
+          ],
+          "mode": "training",
+          "recording": "optional",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Скажите 3–5 фраз.",
+                "en": "Say 3–5 phrases.",
+                "uk": "Скажіть 3–5 фраз."
+              },
+              "goal": {
+                "ru": "Передать базовые сведения.",
+                "en": "Convey basic information.",
+                "uk": "Передати базові відомості."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Расскажите о себе около минуты.",
+                "en": "Talk about yourself for about a minute.",
+                "uk": "Розкажіть про себе приблизно хвилину."
+              },
+              "goal": {
+                "ru": "Связать сведения и цель.",
+                "en": "Connect information with a goal.",
+                "uk": "Пов’язати відомості та мету."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Добавьте причины и уместный встречный вопрос.",
+                "en": "Add reasons and a suitable question in return.",
+                "uk": "Додайте причини та доречне зустрічне запитання."
+              },
+              "goal": {
+                "ru": "Самостоятельно поддержать общение.",
+                "en": "Maintain communication independently.",
+                "uk": "Самостійно підтримувати спілкування."
+              }
+            }
+          },
+          "payload": {
+            "task": "You have just met someone at an international meeting. Introduce yourself, describe one interest and explain why you would like to use English again.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Представился и сообщил хотя бы два факта.",
+                    "en": "Introduced myself and gave at least two facts.",
+                    "uk": "Представився й повідомив щонайменше два факти."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Назвал один интерес.",
+                    "en": "Mentioned one interest.",
+                    "uk": "Назвав одне зацікавлення."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Сообщил цель использования английского.",
+                    "en": "Explained my goal for using English.",
+                    "uk": "Повідомив мету використання англійської."
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Сформулировал ответ без готового текста.",
+                    "en": "Formulated an answer without a prepared text.",
+                    "uk": "Сформулював відповідь без готового тексту."
+                  }
+                }
+              ]
+            },
+            "model": {
+              "model": "Hi, I’m Alex. I live in Germany and I work in IT. I’m interested in history. I’d like to use English more often when I travel.",
+              "alternatives": [],
+              "note": {
+                "ru": "Это пример, а не обязательный текст.",
+                "en": "This is an example, not a required script.",
+                "uk": "Це приклад, а не обов’язковий текст."
+              }
+            }
+          }
+        },
+        {
+          "id": "ER-M01-L01-S07-E02",
+          "revision": 2,
+          "component": "EX13",
+          "title": "Optional external practice",
+          "instruction": {
+            "ru": "По желанию используйте один промпт вместо тренировочных заданий S07. После разговора вернитесь к S08. Копирование не означает выполнение.",
+            "en": "Optionally use one prompt instead of the S07 practice tasks. Return to S08 after the conversation. Copying does not mean completing.",
+            "uk": "За бажанням використайте один промпт замість тренувальних завдань S07. Після розмови поверніться до S08. Копіювання не означає виконання."
+          },
+          "competencies": [
+            "C2",
+            "C6",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "none",
+          "payload": {
+            "promptId": "P01-A"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M01-L01-S08",
+      "role": "feedback",
+      "title": {
+        "ru": "Самопроверка",
+        "en": "Listen to yourself",
+        "uk": "Самоперевірка"
+      },
+      "durationMinutes": 3,
+      "exercises": [
+        {
+          "id": "ER-M01-L01-S08-E01",
+          "revision": 2,
+          "component": "EX12",
+          "title": "Self-assessment",
+          "instruction": {
+            "ru": "Прослушайте сохранённые записи, если они есть, или оцените свои устные попытки по памяти. Отметьте критерии. Если затруднения не возникали, оставьте соответствующий пункт без оценки. Затем выберите не более трёх проблемных выражений для повторения.",
+            "en": "Listen to your saved recordings, if any, or assess your spoken attempts from memory. Mark the criteria. If a difficulty did not arise, leave that item unassessed. Then choose up to three expressions to review.",
+            "uk": "Прослухайте збережені записи, якщо вони є, або оцініть усні спроби з пам’яті. Позначте критерії. Якщо труднощів не було, залиште відповідний пункт без оцінки. Потім виберіть не більше трьох проблемних виразів для повторення."
+          },
+          "competencies": [
+            "C1",
+            "C2",
+            "C4",
+            "C5",
+            "C7",
+            "C8"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "none",
+          "payload": {
+            "assessedExerciseIds": [
+              "ER-M01-L01-S01-E01",
+              "ER-M01-L01-S06-E01",
+              "ER-M01-L01-S07-E01",
+              "ER-M01-L01-S07-E03"
+            ],
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Удалось рассказать о себе своими словами.",
+                    "en": "Managed to talk about myself in my own words.",
+                    "uk": "Вдалося розповісти про себе своїми словами."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Удалось самостоятельно построить английские предложения.",
+                    "en": "Managed to build English sentences independently.",
+                    "uk": "Вдалося самостійно побудувати англійські речення."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Удалось продолжить речь после затруднения (если оно было).",
+                    "en": "Managed to keep speaking after a difficulty, if one arose.",
+                    "uk": "Вдалося продовжити мовлення після труднощів, якщо вони були."
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Удалось передать мысли без непроизвольных немецких подстановок.",
+                    "en": "Conveyed ideas without involuntary German substitutions.",
+                    "uk": "Вдалося передати думки без мимовільних німецьких підстановок."
+                  }
+                },
+                {
+                  "id": "K05",
+                  "text": {
+                    "ru": "Вторая попытка ощущалась легче первой.",
+                    "en": "The second attempt felt easier than the first.",
+                    "uk": "Друга спроба відчувалася легшою за першу."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M01-L01-S09",
+      "role": "exit_check",
+      "title": {
+        "ru": "Итоговая речь",
+        "en": "Speak without support",
+        "uk": "Підсумкове мовлення"
+      },
+      "durationMinutes": 2,
+      "exercises": [
+        {
+          "id": "ER-M01-L01-S09-E01",
+          "revision": 2,
+          "component": "EX10",
+          "title": "Introduce yourself to a new community",
+          "instruction": {
+            "ru": "Выполните первую попытку без словаря, готового текста и подсказок. Откройте пример и критерии только после ответа. Если возможно, сохраните запись.",
+            "en": "Make your first attempt without a dictionary, prepared text or hints. Open the example and criteria only after answering. Save a recording if possible.",
+            "uk": "Виконайте першу спробу без словника, готового тексту й підказок. Відкрийте приклад і критерії лише після відповіді. За можливості збережіть запис."
+          },
+          "competencies": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-MY-NAME-IS",
+            "LEX-LIVE-IN",
+            "LEX-COME-FROM",
+            "LEX-WORK-AS",
+            "LEX-SPEAK-LANGUAGE",
+            "LEX-BE-LEARNING",
+            "LEX-INTERESTED-IN",
+            "LEX-WOULD-LIKE-TO",
+            "LEX-LET-ME-THINK",
+            "LEX-CANT-REMEMBER-WORD"
+          ],
+          "mode": "assessment",
+          "recording": "recommended",
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Скажите 4–6 простых фраз без полного текста. Не спешите.",
+                "en": "Say 4–6 simple phrases without a complete text. Take your time.",
+                "uk": "Скажіть 4–6 простих фраз без повного тексту. Не поспішайте."
+              },
+              "goal": {
+                "ru": "Самостоятельно передать основную информацию.",
+                "en": "Convey the main information independently.",
+                "uk": "Самостійно передати основну інформацію."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Ориентир 45–60 секунд связной речи.",
+                "en": "Aim for 45–60 seconds of connected speech.",
+                "uk": "Орієнтир — 45–60 секунд зв’язного мовлення."
+              },
+              "goal": {
+                "ru": "Выразить несколько связанных мыслей.",
+                "en": "Express several connected ideas.",
+                "uk": "Висловити кілька пов’язаних думок."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ориентир до двух минут; добавьте причины и детали.",
+                "en": "Aim for up to two minutes; add reasons and details.",
+                "uk": "Орієнтир — до двох хвилин; додайте причини та подробиці."
+              },
+              "goal": {
+                "ru": "Дать самостоятельное развёрнутое представление.",
+                "en": "Give an independent, extended introduction.",
+                "uk": "Самостійно дати розгорнуте представлення."
+              }
+            }
+          },
+          "payload": {
+            "task": "You have joined an international online community. Introduce yourself. Tell the members what you do, what you enjoy and what you hope to get from the community.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Сообщил, кто он и чем занимается.",
+                    "en": "Said who I am and what I do.",
+                    "uk": "Повідомив, хто я і чим займаюся."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Назвал хотя бы один интерес.",
+                    "en": "Mentioned at least one interest.",
+                    "uk": "Назвав хоча б одне зацікавлення."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Объяснил, зачем присоединился к сообществу.",
+                    "en": "Explained why I joined the community.",
+                    "uk": "Пояснив, навіщо приєднався до спільноти."
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Сформулировал ответ самостоятельно.",
+                    "en": "Formulated an answer independently.",
+                    "uk": "Сформулював відповідь самостійно."
+                  }
+                },
+                {
+                  "id": "K05",
+                  "text": {
+                    "ru": "При затруднении попытался переформулировать или продолжить (если применимо).",
+                    "en": "Tried to rephrase or continue when stuck, if applicable.",
+                    "uk": "У разі труднощів спробував перефразувати або продовжити, якщо це застосовно."
+                  }
+                }
+              ]
+            },
+            "model": {
+              "model": "Hi, I’m Sam. I live in a small town and I work from home. I’m interested in technology and music. I’d like to meet people from other countries and use English more often.",
+              "alternatives": [],
+              "note": {
+                "ru": "Допускаются любые естественные формулировки, передающие смысл.",
+                "en": "Any natural wording that conveys the meaning is acceptable.",
+                "uk": "Допускаються будь-які природні формулювання, що передають зміст."
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

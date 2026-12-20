@@ -1,0 +1,45 @@
+{
+  "defaultVoice": "ryan",
+  "rate": "-7%",
+  "pauseRate": 0,
+  "multiVoice": {
+    "AU-L05-01": [
+      {
+        "voice": "sonia",
+        "text": "Hi, I'm Emma. I don't think we've met before."
+      },
+      {
+        "voice": "ryan",
+        "text": "Nice to meet you. I'm Daniel."
+      },
+      {
+        "voice": "sonia",
+        "text": "Do you live near here?"
+      },
+      {
+        "voice": "ryan",
+        "text": "Yes, about ten minutes away. What about you?"
+      },
+      {
+        "voice": "sonia",
+        "text": "A little further away. What do you do?"
+      },
+      {
+        "voice": "ryan",
+        "text": "I work in IT, but I'm also interested in photography."
+      },
+      {
+        "voice": "sonia",
+        "text": "Really? What kind of photography do you enjoy?"
+      },
+      {
+        "voice": "ryan",
+        "text": "Mostly landscapes. I spend a lot of time outdoors at weekends."
+      },
+      {
+        "voice": "sonia",
+        "text": "That's interesting. I'd like to try that sometime."
+      }
+    ]
+  }
+}

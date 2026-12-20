@@ -1,0 +1,20 @@
+{
+  "kind": "prompt",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "P27-A",
+  "title": "False Friends and Collocations — optional conversation",
+  "coversExerciseIds": [
+    "ER-M06-L27-S07-E01",
+    "ER-M06-L27-S07-E02"
+  ],
+  "fallbackExerciseIds": [
+    "ER-M06-L27-S07-E01",
+    "ER-M06-L27-S07-E02"
+  ],
+  "returnExerciseIds": [
+    "ER-M06-L27-S08-E01"
+  ],
+  "durationMinutes": 6,
+  "text": "English Reactivation — Lesson 27: False Friends and Collocations\nTasks: ER-M06-L27-S07-E01, ER-M06-L27-S07-E02. Return to ER-M06-L27-S08-E01.\nI previously learned English but have lost much of my speaking ability after intensive German language learning. I may understand much more than I can speak. Be my English-speaking practice partner. Use English, simplify if necessary, and let me use fictional personal information.\nObjective: Retrieve English equivalents of common German-triggered false friends and collocations.\nScenario: Help a German-speaking colleague explain a doctor's appointment, a gift received and a currently important project to an English-speaking visitor.\nStart by asking one question appropriate to the scenario. Then ask three or four follow-up questions based on what I actually say. Include one unexpected but realistic change or objection appropriate to the scenario. Wait for each complete answer. Encourage me to ask a question or clarify a detail if the scenario requires it. Do not reveal example responses before I try.\nStart with these oral question themes, adapting them to my answers: When is your next appointment and what do you need to bring? / What did you receive yesterday?\nIn the scenario, respond naturally to my answers before introducing the change.\nUseful language (use naturally, not as a mandatory checklist): appointment, receive, currently, actual, take a photo, have fun, possibly, a gift.\nWhen I get stuck, give time, then a semantic cue, then a partial English cue, and only then a full model. Encourage paraphrase. Do not interrupt for minor errors. At the end, give feedback on no more than three priority difficulties from my actual answers; distinguish possible German interference from ordinary errors. Ask me to use one or two corrected expressions in a new situation. If this is text-only, do not claim to evaluate pronunciation, pauses or speaking speed. Finish after feedback and the transfer attempt, normally within six to eight minutes. Ask me to return to the book for self-assessment and to complete its independent exit check without you."
+}

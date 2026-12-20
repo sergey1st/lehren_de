@@ -1,0 +1,21 @@
+{
+  "kind": "module",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M04",
+  "title": "Return to Conversation",
+  "outcomes": [
+    "Form yes/no, wh- and follow-up questions that suit the information needed.",
+    "Respond to information, add relevant details and ask natural follow-up questions.",
+    "Ask for repetition, clarification, examples and confirmation without stopping communication.",
+    "Acknowledge, agree, disagree politely and respond to news appropriately.",
+    "Sustain an unprepared exchange and recover from misunderstandings."
+  ],
+  "lessonIds": [
+    "ER-M04-L16",
+    "ER-M04-L17",
+    "ER-M04-L18",
+    "ER-M04-L19",
+    "ER-M04-L20"
+  ]
+}

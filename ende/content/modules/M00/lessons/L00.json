@@ -1,0 +1,1694 @@
+{
+  "kind": "lesson",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M00-L00",
+  "moduleId": "ER-M00",
+  "title": "Diagnostic & Orientation",
+  "durationMinutes": 50,
+  "outcomes": [
+    "Collect initial speech samples and distinguish retrieval difficulty from comprehension difficulty.",
+    "Choose a flexible route without assigning a certified CEFR level."
+  ],
+  "targetIds": [
+    "LEX-LIVE-IN",
+    "LEX-INTERESTED-IN",
+    "LEX-GET-A-MESSAGE",
+    "LEX-TAKE-A-BREAK",
+    "LEX-THERE-IS",
+    "LEX-MAKE-A-DECISION",
+    "LEX-USED-TO-DO",
+    "LEX-IF-I-VE-UNDERSTOOD-CORRECTLY",
+    "LEX-IN-MY-VIEW",
+    "LEX-TAKE-INTO-ACCOUNT",
+    "LEX-FIND-THE-RIGHT-WORDS",
+    "LEX-COULD-YOU",
+    "LEX-MY-NAME-IS",
+    "LEX-COME-FROM",
+    "LEX-WORK-AS",
+    "LEX-SPEAK-LANGUAGE",
+    "LEX-BE-LEARNING",
+    "LEX-WOULD-LIKE-TO",
+    "LEX-LET-ME-THINK",
+    "LEX-CANT-REMEMBER-WORD",
+    "LEX-HAVE-TO",
+    "LEX-GET-UP",
+    "LEX-HAVE-BREAKFAST",
+    "LEX-NEXT-TO",
+    "LEX-TAKE-A-PHOTO",
+    "LEX-MAKE-A-PHONE-CALL",
+    "LEX-THERE-ARE",
+    "LEX-GET-READY-FOR",
+    "LEX-NEED-TO",
+    "LEX-WHAT-ABOUT-YOU"
+  ],
+  "sections": [
+    {
+      "id": "ER-M00-L00-S01",
+      "role": "diagnostic",
+      "title": "D01 — Learning history",
+      "durationMinutes": 3,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S01-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "Language history",
+          "instruction": {
+            "ru": "Это самоописание, не проверка английского. Можно отвечать по-русски, записывать ничего не обязательно.",
+            "en": "This is a self-description, not an English test. You may answer in Russian; recording anything is optional.",
+            "uk": "Це самоопис, а не перевірка англійської. Можна відповідати російською, записувати нічого не обов’язково."
+          },
+          "competencies": [
+            "C8"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "none",
+          "payload": {
+            "task": {
+              "ru": "Вспомните прежний опыт английского: примерный уровень, когда последний раз регулярно говорили, сколько времени изучаете немецкий, где сейчас используете оба языка. Отметьте, какие ситуации вызывают речевую блокировку. Не указывайте личные данные.",
+              "en": "Recall your experience of English: your approximate previous level, when you last spoke regularly, how long you have studied German, and where you use each language now. Note situations that make speaking difficult. Do not provide personal details.",
+              "uk": "Пригадайте свій досвід англійської: приблизний колишній рівень, коли востаннє регулярно говорили, як довго вивчаєте німецьку та де зараз використовуєте обидві мови. Зазначте ситуації, у яких виникає мовленнєве блокування. Не вказуйте особистих даних."
+            },
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Вспомнил прежний опыт английского.",
+                    "en": "Recalled my previous experience of English.",
+                    "uk": "Пригадав попередній досвід англійської."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Определил текущую практику немецкого.",
+                    "en": "Identified my current use of German.",
+                    "uk": "Визначив поточну практику німецької."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Назвал основное речевое затруднение.",
+                    "en": "Identified the main speaking difficulty.",
+                    "uk": "Назвав основну мовленнєву трудність."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M00-L00-S02",
+      "role": "diagnostic",
+      "title": "D02 — Cold speech",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S02-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "Initial speaking sample",
+          "instruction": {
+            "ru": "Ответьте самостоятельно. Запись необязательна; не открывайте эталоны до конца продуктивных заданий.",
+            "en": "Answer independently. Recording is optional; do not reveal models until the productive tasks are complete.",
+            "uk": "Відповідайте самостійно. Запис необов’язковий; не відкривайте зразків до кінця продуктивних завдань."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "task": "Introduce yourself to a new international group. Describe current activities, interests and a goal. Speak for about 60–90 seconds if comfortable; R1 may use short phrases without time pressure. Save the first recording if possible.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Начал речь без подсказок.",
+                    "en": "Started speaking without hints.",
+                    "uk": "Почав говорити без підказок."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Передал несколько мыслей.",
+                    "en": "Conveyed several ideas.",
+                    "uk": "Передав кілька думок."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Отметил паузы и потребность в помощи.",
+                    "en": "Noted pauses and the need for support.",
+                    "uk": "Позначив паузи та потребу в допомозі."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M00-L00-S03",
+      "role": "diagnostic",
+      "title": "D03 — Productive recall A",
+      "durationMinutes": 12,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S03-E01",
+          "revision": 1,
+          "component": "EX01",
+          "title": "Thirty productive stimuli",
+          "instruction": {
+            "ru": "Сначала ответьте на все 30 стимулов без эталонов или подсказок; отдельно отметьте «не вспомнил». Эталоны и узнавание открываются после D06. Первые 12 позиций — сопоставимый набор A; в L40 предъявляется набор B.",
+            "en": "First answer all 30 prompts without models or hints; separately mark any failure to recall. Models and recognition are available after D06. The first 12 items form comparable set A; L40 uses set B.",
+            "uk": "Спочатку дайте відповіді на всі 30 стимулів без зразків і підказок; окремо позначте «не пригадав». Зразки та впізнавання відкриваються після D06. Перші 12 позицій — зіставний набір A; у L40 подано набір B."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-LIVE-IN",
+            "LEX-INTERESTED-IN",
+            "LEX-GET-A-MESSAGE",
+            "LEX-TAKE-A-BREAK",
+            "LEX-THERE-IS",
+            "LEX-MAKE-A-DECISION",
+            "LEX-USED-TO-DO",
+            "LEX-IF-I-VE-UNDERSTOOD-CORRECTLY",
+            "LEX-IN-MY-VIEW",
+            "LEX-TAKE-INTO-ACCOUNT",
+            "LEX-FIND-THE-RIGHT-WORDS",
+            "LEX-COULD-YOU",
+            "LEX-MY-NAME-IS",
+            "LEX-COME-FROM",
+            "LEX-WORK-AS",
+            "LEX-SPEAK-LANGUAGE",
+            "LEX-BE-LEARNING",
+            "LEX-WOULD-LIKE-TO",
+            "LEX-LET-ME-THINK",
+            "LEX-CANT-REMEMBER-WORD",
+            "LEX-HAVE-TO",
+            "LEX-GET-UP",
+            "LEX-HAVE-BREAKFAST",
+            "LEX-NEXT-TO",
+            "LEX-TAKE-A-PHOTO",
+            "LEX-MAKE-A-PHONE-CALL",
+            "LEX-THERE-ARE",
+            "LEX-GET-READY-FOR",
+            "LEX-NEED-TO",
+            "LEX-WHAT-ABOUT-YOU"
+          ],
+          "mode": "assessment",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell a new classmate where you live."
+                },
+                "targetIds": [
+                  "LEX-LIVE-IN"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I live in Hanover.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell someone what subject you like learning about."
+                },
+                "targetIds": [
+                  "LEX-INTERESTED-IN"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I’m interested in science.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Say that a colleague sent you news yesterday."
+                },
+                "targetIds": [
+                  "LEX-GET-A-MESSAGE"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I got a message from a colleague yesterday.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I04",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Suggest stopping briefly during a long lesson."
+                },
+                "targetIds": [
+                  "LEX-TAKE-A-BREAK"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "Let’s take a break.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I05",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Describe one facility in a small park."
+                },
+                "targetIds": [
+                  "LEX-THERE-IS"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "There is a pond in the park.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I06",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Say that you must choose a place to meet today."
+                },
+                "targetIds": [
+                  "LEX-MAKE-A-DECISION"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "We need to make a decision about where to meet.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I07",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Describe an activity you did regularly in the past but no longer do."
+                },
+                "targetIds": [
+                  "LEX-USED-TO-DO"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I used to swim every morning.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I08",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Check whether you understood that the meeting starts at ten."
+                },
+                "targetIds": [
+                  "LEX-IF-I-VE-UNDERSTOOD-CORRECTLY"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "If I’ve understood correctly, the meeting starts at ten.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I09",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Express your view about the best way to travel locally."
+                },
+                "targetIds": [
+                  "LEX-IN-MY-VIEW"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "In my view, public transport is convenient.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I10",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Say that price should influence a choice."
+                },
+                "targetIds": [
+                  "LEX-TAKE-INTO-ACCOUNT"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "We should take the price into account.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I11",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell someone you need a moment to express yourself."
+                },
+                "targetIds": [
+                  "LEX-FIND-THE-RIGHT-WORDS"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I need a moment to find the right words.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I12",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Politely ask a person to repeat a surname."
+                },
+                "targetIds": [
+                  "LEX-COULD-YOU"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "Could you repeat your surname?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I13",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "A new neighbour asks who you are. Give your name."
+                },
+                "targetIds": [
+                  "LEX-MY-NAME-IS"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "My name is Sam.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I14",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell a new colleague about your place of origin."
+                },
+                "targetIds": [
+                  "LEX-COME-FROM"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I come from Italy.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I15",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell someone what your occupation is, real or imagined."
+                },
+                "targetIds": [
+                  "LEX-WORK-AS"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I work as a teacher.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I16",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Name two languages you can use with other people."
+                },
+                "targetIds": [
+                  "LEX-SPEAK-LANGUAGE"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I speak English and German.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I17",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell us about a skill you are developing now."
+                },
+                "targetIds": [
+                  "LEX-BE-LEARNING"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I’m learning to cook.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I18",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Name something you hope to do next weekend."
+                },
+                "targetIds": [
+                  "LEX-WOULD-LIKE-TO"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I’d like to visit a museum.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I19",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "A colleague asks a question and you need a few seconds."
+                },
+                "targetIds": [
+                  "LEX-LET-ME-THINK"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "Let me think for a moment.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I20",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell a listener that the precise term is not coming to mind."
+                },
+                "targetIds": [
+                  "LEX-CANT-REMEMBER-WORD"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I can’t remember the exact word.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I21",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Сообщите, что обязаны работать завтра.",
+                    "en": "Mention an obligation to work tomorrow.",
+                    "uk": "Повідомте, що зобов’язані працювати завтра."
+                  }
+                },
+                "targetIds": [
+                  "LEX-HAVE-TO"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I have to work tomorrow.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I22",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, во сколько встаёте.",
+                    "en": "Say what time you leave your bed in the morning.",
+                    "uk": "Скажіть, о котрій встаєте."
+                  }
+                },
+                "targetIds": [
+                  "LEX-GET-UP"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I get up at seven.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I23",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Расскажите, когда завтракаете.",
+                    "en": "Say when you have your morning meal.",
+                    "uk": "Розкажіть, коли снідаєте."
+                  }
+                },
+                "targetIds": [
+                  "LEX-HAVE-BREAKFAST"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I have breakfast at home.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I24",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Опишите стул рядом со столом.",
+                    "en": "Describe a chair beside a table.",
+                    "uk": "Опишіть стілець поряд зі столом."
+                  }
+                },
+                "targetIds": [
+                  "LEX-NEXT-TO"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "The chair is next to the table.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I25",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Сообщите, что сделали фотографию.",
+                    "en": "Say that you created a photograph.",
+                    "uk": "Повідомте, що зробили фотографію."
+                  }
+                },
+                "targetIds": [
+                  "LEX-TAKE-A-PHOTO"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I took a photo of the document.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I26",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, что нужно позвонить.",
+                    "en": "Mention a telephone conversation you need to initiate.",
+                    "uk": "Скажіть, що потрібно зателефонувати."
+                  }
+                },
+                "targetIds": [
+                  "LEX-MAKE-A-PHONE-CALL"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I need to make a phone call.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I27",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Сообщите, что у окна несколько стульев.",
+                    "en": "Mention the presence of several chairs by the window.",
+                    "uk": "Повідомте, що біля вікна кілька стільців."
+                  }
+                },
+                "targetIds": [
+                  "LEX-THERE-ARE"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "There are three chairs by the window.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I28",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, что готовитесь к работе.",
+                    "en": "Describe your preparations for the working day.",
+                    "uk": "Скажіть, що готуєтеся до роботи."
+                  }
+                },
+                "targetIds": [
+                  "LEX-GET-READY-FOR"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I get ready for work after breakfast.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I29",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Скажите, что нужно поговорить с коллегой.",
+                    "en": "Mention the necessity of a conversation with a colleague.",
+                    "uk": "Скажіть, що потрібно поговорити з колегою."
+                  }
+                },
+                "targetIds": [
+                  "LEX-NEED-TO"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I need to talk to a colleague.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I30",
+                "stimulus": {
+                  "kind": "text",
+                  "text": {
+                    "ru": "Верните собеседнику его вопрос.",
+                    "en": "Ask your partner the same question in return.",
+                    "uk": "Поставте співрозмовнику його ж запитання."
+                  }
+                },
+                "targetIds": [
+                  "LEX-WHAT-ABOUT-YOU"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "What about you?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M00-L00-S04",
+      "role": "diagnostic",
+      "title": "D04 — Sentence production",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S04-E01",
+          "revision": 1,
+          "component": "EX05",
+          "title": "Build independent sentences",
+          "instruction": {
+            "ru": "Не открывайте ответы до конца D06. Произнесите по одному предложению для каждого смысла.",
+            "en": "Do not open answers until the end of D06. Say one sentence for each meaning.",
+            "uk": "Не відкривайте відповідей до кінця D06. Промовте по одному реченню для кожного змісту."
+          },
+          "competencies": [
+            "C2",
+            "C3"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Describe a regular action in the morning."
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "I usually drink coffee in the morning.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Say what happened yesterday."
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "I went to the library yesterday.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Ask where someone works."
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "Where do you work?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I04",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Explain why you would prefer another time."
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "I’d prefer another time because I have an appointment.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I05",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Describe a situation that started two years ago and continues now."
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "I’ve lived here for two years.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M00-L00-S05",
+      "role": "diagnostic",
+      "title": "D05 — Listening",
+      "durationMinutes": 5,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S05-E01",
+          "revision": 1,
+          "component": "EX07",
+          "title": "Initial listening sample",
+          "instruction": {
+            "ru": "Слушайте без текста. Ответьте и перескажите смысл; не открывайте транскрипцию до окончания продуктивных заданий. Количество прослушиваний фиксируется отдельно.",
+            "en": "Listen without the text. Answer and retell the meaning; do not reveal the transcript until the productive tasks are complete. The number of listens is recorded separately.",
+            "uk": "Слухайте без тексту. Дайте відповіді й перекажіть зміст; не відкривайте транскрипції до завершення продуктивних завдань. Кількість прослуховувань фіксується окремо."
+          },
+          "competencies": [
+            "C4",
+            "C6"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "audioId": "AU-L00-01",
+            "questions": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Who is the programme for?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "Adults.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Why evening opening hours?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "To reach people who cannot visit during normal hours.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "What should visitors do?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "Reserve a place in advance.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оценивать только первую самостоятельную попытку; эталон после продуктивного блока.",
+                    "en": "Assess only the first independent attempt; the model appears after the productive block.",
+                    "uk": "Оцінюйте лише першу самостійну спробу; зразок відкривається після продуктивного блоку."
+                  }
+                },
+                "reviewable": false
+              }
+            ],
+            "retellTask": "Summarise the programme, the reason and the practical condition.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Передал цель программы.",
+                    "en": "Conveyed the programme’s purpose.",
+                    "uk": "Передав мету програми."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Назвал причину.",
+                    "en": "Gave a reason.",
+                    "uk": "Назвав причину."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Назвал условие.",
+                    "en": "Mentioned a condition.",
+                    "uk": "Назвав умову."
+                  }
+                }
+              ]
+            },
+            "transfer": "Give one question you would ask the organisers."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M00-L00-S06",
+      "role": "diagnostic",
+      "title": "D06 — Reading comprehension",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S06-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "Read and explain",
+          "instruction": {
+            "ru": "Прочитайте текст. Ответьте на вопросы по смыслу; можно кратко на русском, если английская речь недоступна. Язык ответа отметьте отдельно.",
+            "en": "Read the text and answer the meaning-based questions. A brief Russian answer is allowed if English speech is unavailable. Record the response language separately.",
+            "uk": "Прочитайте текст і дайте відповіді за змістом. Можна коротко російською, якщо англійське мовлення недоступне. Мову відповіді позначте окремо."
+          },
+          "competencies": [
+            "C4"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "none",
+          "payload": {
+            "task": "A community garden offers shared plots to local residents. Members pay a small annual fee and agree to help with common tasks. New members can borrow tools and receive advice from experienced gardeners. The aim is to make gardening accessible even to people without their own garden.\n\nWho can join? What do members agree to do? What support is available to newcomers? Explain the main purpose.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Понял, для кого проект.",
+                    "en": "Understood who the project is for.",
+                    "uk": "Зрозумів, для кого проєкт."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Понял обязанности участников.",
+                    "en": "Understood participants’ responsibilities.",
+                    "uk": "Зрозумів обов’язки учасників."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Понял поддержку для новичков.",
+                    "en": "Understood the support available to newcomers.",
+                    "uk": "Зрозумів, яка підтримка доступна новачкам."
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Передал главную цель.",
+                    "en": "Conveyed the main purpose.",
+                    "uk": "Передав головну мету."
+                  }
+                }
+              ]
+            },
+            "model": {
+              "model": "Local residents can join. Members pay a small annual fee and help with common tasks. New members can borrow tools and get advice. The garden makes gardening accessible to people without a private garden.",
+              "alternatives": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M00-L00-S07",
+      "role": "diagnostic",
+      "title": "D07 — Recognition after recall",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S07-E01",
+          "revision": 1,
+          "component": "EX12",
+          "title": "Recognise familiar language",
+          "instruction": {
+            "ru": "Только теперь откройте эталоны D03–D06. Отметьте, какие выражения узнаёте и понимаете. Узнавание не равно самостоятельной реактивации.",
+            "en": "Only now reveal models D03–D06. Indicate the expressions you recognise and understand. Recognition is not the same as independent reactivation.",
+            "uk": "Лише тепер відкрийте зразки D03–D06. Позначте вирази, які впізнаєте й розумієте. Упізнавання не дорівнює самостійному відновленню."
+          },
+          "competencies": [
+            "C1"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "none",
+          "payload": {
+            "assessedExerciseIds": [
+              "ER-M00-L00-S03-E01",
+              "ER-M00-L00-S04-E01",
+              "ER-M00-L00-S05-E01",
+              "ER-M00-L00-S06-E01"
+            ],
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": "live in"
+                },
+                {
+                  "id": "K02",
+                  "text": "be interested in"
+                },
+                {
+                  "id": "K03",
+                  "text": "get a message"
+                },
+                {
+                  "id": "K04",
+                  "text": "take a break"
+                },
+                {
+                  "id": "K05",
+                  "text": "there is"
+                },
+                {
+                  "id": "K06",
+                  "text": "make a decision"
+                },
+                {
+                  "id": "K07",
+                  "text": "used to do"
+                },
+                {
+                  "id": "K08",
+                  "text": "if I've understood correctly"
+                },
+                {
+                  "id": "K09",
+                  "text": "in my view"
+                },
+                {
+                  "id": "K10",
+                  "text": "take into account"
+                },
+                {
+                  "id": "K11",
+                  "text": "find the right words"
+                },
+                {
+                  "id": "K12",
+                  "text": "could you"
+                },
+                {
+                  "id": "K13",
+                  "text": "My name is…"
+                },
+                {
+                  "id": "K14",
+                  "text": "come from"
+                },
+                {
+                  "id": "K15",
+                  "text": "work as"
+                },
+                {
+                  "id": "K16",
+                  "text": "speak + language"
+                },
+                {
+                  "id": "K17",
+                  "text": "be learning"
+                },
+                {
+                  "id": "K18",
+                  "text": "would like to + verb"
+                },
+                {
+                  "id": "K19",
+                  "text": "Let me think for a moment."
+                },
+                {
+                  "id": "K20",
+                  "text": "I can’t remember the exact word."
+                },
+                {
+                  "id": "K21",
+                  "text": "have to"
+                },
+                {
+                  "id": "K22",
+                  "text": "get up"
+                },
+                {
+                  "id": "K23",
+                  "text": "have breakfast"
+                },
+                {
+                  "id": "K24",
+                  "text": "next to"
+                },
+                {
+                  "id": "K25",
+                  "text": "take a photo"
+                },
+                {
+                  "id": "K26",
+                  "text": "make a phone call"
+                },
+                {
+                  "id": "K27",
+                  "text": "there are"
+                },
+                {
+                  "id": "K28",
+                  "text": "get ready for"
+                },
+                {
+                  "id": "K29",
+                  "text": "need to"
+                },
+                {
+                  "id": "K30",
+                  "text": "what about you"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M00-L00-S08",
+      "role": "diagnostic",
+      "title": "D08 — Recorded questions",
+      "durationMinutes": 5,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S08-E01",
+          "revision": 1,
+          "component": "EX03",
+          "title": "Five independent responses",
+          "instruction": {
+            "ru": "Прослушивайте по одному вопросу. Ответьте до открытия транскрипции. Если нужен текст, отметьте поддержку.",
+            "en": "Listen to one question at a time. Answer before revealing the transcript. If you need the text, mark it as support.",
+            "uk": "Прослуховуйте по одному запитанню. Відповідайте до відкриття транскрипції. Якщо потрібен текст, позначте допомогу."
+          },
+          "competencies": [
+            "C2",
+            "C6",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "audioId": "AU-L00-02",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Назвал интерес.",
+                        "en": "Mentioned an interest.",
+                        "uk": "Назвав зацікавлення."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил помощь.",
+                        "en": "Answered independently or noted the support used.",
+                        "uk": "Відповів самостійно або позначив допомогу."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I02",
+                "audioId": "AU-L00-03",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Описал изменение.",
+                        "en": "Described a change.",
+                        "uk": "Описав зміну."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил помощь.",
+                        "en": "Answered independently or noted the support used.",
+                        "uk": "Відповів самостійно або позначив допомогу."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I03",
+                "audioId": "AU-L00-04",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Предложил действие.",
+                        "en": "Suggested an action.",
+                        "uk": "Запропонував дію."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил помощь.",
+                        "en": "Answered independently or noted the support used.",
+                        "uk": "Відповів самостійно або позначив допомогу."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I04",
+                "audioId": "AU-L00-05",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Сопоставил варианты.",
+                        "en": "Compared the options.",
+                        "uk": "Зіставив варіанти."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил помощь.",
+                        "en": "Answered independently or noted the support used.",
+                        "uk": "Відповів самостійно або позначив допомогу."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I05",
+                "audioId": "AU-L00-06",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Задал встречный вопрос.",
+                        "en": "Asked a question in return.",
+                        "uk": "Поставив зустрічне запитання."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил помощь.",
+                        "en": "Answered independently or noted the support used.",
+                        "uk": "Відповів самостійно або позначив допомогу."
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M00-L00-S09",
+      "role": "diagnostic",
+      "title": "D09 — English after German",
+      "durationMinutes": 5,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S09-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "Language switching sample",
+          "instruction": {
+            "ru": "Ответьте самостоятельно. Запись необязательна; не открывайте эталоны до конца продуктивных заданий.",
+            "en": "Answer independently. Recording is optional; do not reveal models until the productive tasks are complete.",
+            "uk": "Відповідайте самостійно. Запис необов’язковий; не відкривайте зразків до кінця продуктивних завдань."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "task": "A: In English describe how you prepare for a weekday appointment: three actions and one reason. German: describe a familiar meal for 30 seconds. B: Immediately in English describe how you prepare for a weekend visit: three actions and one reason. Use the same time and support for A/B; record separately if possible. If German is unsuitable, skip and mark not assessed.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Выполнил обе английские попытки.",
+                    "en": "Completed both English attempts.",
+                    "uk": "Виконав обидві англійські спроби."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Отметил различие в усилии и случаи переключения.",
+                    "en": "Noted differences in effort and instances of switching.",
+                    "uk": "Позначив різницю в зусиллях і випадки перемикання."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Отметил стратегии восстановления, не ставя причинный диагноз.",
+                    "en": "Noted recovery strategies without diagnosing a cause.",
+                    "uk": "Позначив стратегії відновлення, не встановлюючи причинного діагнозу."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M00-L00-S10",
+      "role": "diagnostic",
+      "title": "D10 — Learning profile",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M00-L00-S10-E01",
+          "revision": 1,
+          "component": "EX12",
+          "title": "Initial profile",
+          "instruction": {
+            "ru": "0 — не удалось; 1 — значительная помощь; 2 — частично; 3 — самостоятельно с затруднениями; 4 — уверенно. Нет данных — не оценивайте. Сохраните исходные записи. R1 рекомендуется, если короткие фразы недоступны; R2 — если получаются несколько связанных предложений; R3 — если речь связная, но затруднения возникают в сложных ситуациях. Выбор маршрута остаётся за вами.",
+            "en": "0 — unsuccessful; 1 — substantial help; 2 — partial; 3 — independent with difficulty; 4 — confident. If there is no evidence, leave it unassessed. Keep the original recordings. R1 is suggested if short phrases are unavailable; R2 if you can link several sentences; R3 if speech is connected but complex situations cause difficulty. The route is your choice.",
+            "uk": "0 — не вдалося; 1 — значна допомога; 2 — частково; 3 — самостійно із труднощами; 4 — упевнено. Якщо даних немає, не оцінюйте. Збережіть початкові записи. R1 рекомендовано, якщо короткі фрази недоступні; R2 — якщо вдається поєднати кілька речень; R3 — якщо мовлення зв’язне, але складні ситуації викликають труднощі. Маршрут обираєте ви."
+          },
+          "competencies": [
+            "C1",
+            "C2",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "none",
+          "payload": {
+            "assessedExerciseIds": [
+              "ER-M00-L00-S02-E01",
+              "ER-M00-L00-S03-E01",
+              "ER-M00-L00-S04-E01",
+              "ER-M00-L00-S05-E01",
+              "ER-M00-L00-S06-E01",
+              "ER-M00-L00-S08-E01",
+              "ER-M00-L00-S09-E01"
+            ],
+            "rubric": {
+              "scale": "0-4",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Доступность слов.",
+                    "en": "Availability of words.",
+                    "uk": "Доступність слів."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Построение предложений.",
+                    "en": "Sentence building.",
+                    "uk": "Побудова речень."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Связность.",
+                    "en": "Coherence.",
+                    "uk": "Зв’язність."
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Устойчивость речи.",
+                    "en": "Speaking stability.",
+                    "uk": "Стійкість мовлення."
+                  }
+                },
+                {
+                  "id": "K05",
+                  "text": {
+                    "ru": "Ответ на вопросы.",
+                    "en": "Answering questions.",
+                    "uk": "Відповіді на запитання."
+                  }
+                },
+                {
+                  "id": "K06",
+                  "text": {
+                    "ru": "Преодоление блокировок.",
+                    "en": "Overcoming blocks.",
+                    "uk": "Подолання блокувань."
+                  }
+                },
+                {
+                  "id": "K07",
+                  "text": {
+                    "ru": "Контроль переключения.",
+                    "en": "Control of switching.",
+                    "uk": "Контроль перемикання."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

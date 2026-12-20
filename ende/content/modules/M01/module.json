@@ -1,0 +1,25 @@
+{
+  "kind": "module",
+  "schemaVersion": "1.1.0",
+  "revision": 2,
+  "id": "ER-M01",
+  "title": "Unlock Your English",
+  "outcomes": [
+    {
+      "ru": "Самостоятельно произнести не менее пяти простых фраз о себе (целевой ориентир).",
+      "en": "Independently say at least five simple phrases about yourself as a target guideline.",
+      "uk": "Самостійно промовити щонайменше п’ять простих фраз про себе як цільовий орієнтир."
+    },
+    "Describe habits and a typical day in chronological order.",
+    "Describe people and spaces; explain an object's function when its name is unavailable.",
+    "Express needs, abilities, preferences and polite requests.",
+    "Combine introductions, follow-up questions and communication recovery in a conversation."
+  ],
+  "lessonIds": [
+    "ER-M01-L01",
+    "ER-M01-L02",
+    "ER-M01-L03",
+    "ER-M01-L04",
+    "ER-M01-L05"
+  ]
+}

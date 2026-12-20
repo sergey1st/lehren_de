@@ -1,0 +1,654 @@
+#02|My Everyday Life
+G|Describe habits and a typical day in chronological order.
+C|What do you normally do before noon? Tell me about an ordinary morning.
+A|On weekdays, I usually get up at seven. I have breakfast and get ready for work. I work from home most days, so I don't have to travel to the office. I take a short break in the afternoon. After work, I go for a walk or spend some time reading. My weekends are quite different because I don't follow a fixed routine.
+Q|When does the speaker get up?|At seven.|Does the speaker usually go to an office?|No, they work from home most days.|What happens after work?|They go for a walk or read.
+F|Describe a typical weekday from morning to evening. Include one thing you enjoy.
+T|Your friend works evenings and studies in the morning. Explain how their routine differs from yours and ask about their free time.
+X|Describe an ordinary Sunday to a new neighbour and explain how it differs from a working day.
+K|get up|Скажите, во сколько встаёте.|I get up at seven.|Describe what a night-shift worker does at noon.|She gets up at noon.
+K|get ready for|Скажите, что готовитесь к работе.|I get ready for work after breakfast.|Describe a child's morning before school.|He gets ready for school at eight.
+K|have breakfast|Расскажите, когда завтракаете.|I have breakfast at home.|Describe a friend's weekend meal.|She has breakfast at a café.
+K|start work|Назовите время начала работы.|I start work at nine.|Explain a colleague's unusual schedule.|He starts work at six in the evening.
+K|spend time doing|Скажите, что проводите время за чтением.|I spend time reading in the evening.|Describe someone's weekend hobby.|She spends time gardening on Sundays.
+K|take a break|Скажите, что делаете перерыв после обеда.|I take a break after lunch.|Suggest a pause during a long meeting.|Let's take a break now.
+K|get home|Скажите, когда возвращаетесь домой.|I get home around six.|Tell a friend when a commuter arrives home.|He gets home late on Fridays.
+K|in my free time|Расскажите о занятиях в свободное время.|In my free time, I go cycling.|Explain what you do outside work on a trip.|In my free time, I explore the city.
+K|usually|Расскажите о привычном действии.|I usually drink coffee in the morning.|Describe a regular evening habit.|I usually call my sister after dinner.
+K|it depends on the day|Скажите, что распорядок зависит от дня.|It depends on the day.|Explain why you cannot give a fixed lunch time.|It depends on the day.
+D|I get up early.|Добавьте usually.|I usually get up early.|She works at home.|Сделайте отрицание.|She doesn't work at home.
+I|Every morning drink I coffee.|Every morning I drink coffee.|В английском обстоятельство времени не вызывает немецкую инверсию V2.|Сообщите, что вечером читаете.
+I|I make a pause after lunch.|I take a break after lunch.|Для перерыва в работе естественно take a break.|Предложите сделать перерыв во время занятия.
+#03|People, Places and Things
+G|Describe people and spaces; explain an object's function when its name is unavailable.
+C|Describe the room you are in. Where are three objects?
+A|There's a small park near my home. There are several large trees and a path around the park. In the middle, there's a little pond. I often go there after work because it's quiet and peaceful. At weekends, you can see families, people walking their dogs and children playing.
+Q|What is in the middle of the park?|A pond.|Why does the speaker go there?|Because it is quiet and peaceful.|Who visits at weekends?|Families, dog walkers and children.
+F|Describe a familiar place to someone who has never been there. Start with the overall impression, then add details.
+T|Your friend lost an object in a waiting room. Describe its appearance, location and purpose without relying on its name.
+X|Explain to a visitor what a small library looks like, where they can sit and what they can do there.
+K|there is|Сообщите, что в комнате есть стол.|There's a table in the room.|Describe a feature of a small park.|There's a pond near the entrance.
+K|there are|Сообщите, что у окна несколько стульев.|There are three chairs by the window.|Describe a shop display.|There are several bags on the shelf.
+K|look + adjective|Скажите, что человек выглядит уставшим.|She looks tired.|Describe the appearance of an old building.|It looks rather small.
+K|seem + adjective|Скажите, что место кажется тихим.|It seems peaceful.|Describe your impression of a new colleague.|He seems friendly.
+K|next to|Опишите стул рядом со столом.|The chair is next to the table.|Give the location of a ticket machine.|It's next to the entrance.
+K|in front of|Назовите предмет перед окном.|There's a plant in front of the window.|Describe where a bus is waiting.|The bus is in front of the hotel.
+K|behind|Опишите сумку за креслом.|The bag is behind the armchair.|Help someone locate a bicycle.|It's behind the garage.
+K|in the middle of|Назовите предмет в центре комнаты.|There's a rug in the middle of the room.|Describe a square in a town.|There's a fountain in the middle of the square.
+K|you use it to|Объясните назначение чайника.|You use it to boil water.|Describe a tool for cutting paper without naming it.|You use it to cut paper.
+K|a kind of|Опишите чемодан без названия.|It's a kind of bag for travelling.|Explain what a tablet is to someone unfamiliar with it.|It's a kind of small computer.
+D|There's a chair by the window.|Скажите, что стульев несколько.|There are several chairs by the window.|The table is small.|Добавьте материал и расположение.|The small wooden table is next to the door.
+#04|What I Want and Need
+G|Express needs, abilities, preferences and polite requests.
+C|What do you need to do today, and what would you enjoy doing instead?
+A|I'd like to take a few days off next month. I need to speak to my manager first because we have a lot of work at the moment. I'd rather travel by train than drive. I can't decide where to go yet, but I'd prefer to stay somewhere quiet. If I can get Friday off, I'll leave on Thursday evening.
+Q|What does the speaker want?|A few days off.|Why talk to the manager?|There is a lot of work.|How would the speaker prefer to travel?|By train.
+F|Explain three priorities for the coming week: an obligation, a wish and a preference.
+T|You need to move an appointment. Explain why, make a polite request, and negotiate a different time.
+X|A friend suggests a trip tomorrow. Explain why you cannot join, what you would prefer and when you could go.
+K|want to|Скажите, что хотите больше путешествовать.|I want to travel more.|Tell a colleague you want to improve a skill.|I want to improve my English.
+K|need to|Скажите, что нужно поговорить с коллегой.|I need to talk to a colleague.|Explain why you are leaving a meeting.|I need to pick up my child.
+K|have to|Сообщите, что обязаны работать завтра.|I have to work tomorrow.|Explain why you cannot stay late.|I have to catch the last train.
+K|would prefer to|Выразите предпочтение поезда.|I'd prefer to travel by train.|Choose between two places to meet.|I'd prefer to meet outside.
+K|would rather|Скажите, что лучше останетесь дома.|I'd rather stay at home.|Decline a late dinner in favour of lunch.|I'd rather have lunch.
+K|can + verb|Скажите, что можете помочь.|I can help.|Offer to carry a bag.|I can carry that bag.
+K|can't + verb|Сообщите, что не можете прийти.|I can't come tomorrow.|Explain a transport problem.|I can't get there by bus.
+K|could you|Вежливо попросите повторить вопрос.|Could you repeat the question?|Ask a receptionist to write down a name.|Could you write that down?
+K|would it be possible to|Узнайте, можно ли изменить время.|Would it be possible to change the time?|Ask for an earlier check-in.|Would it be possible to check in earlier?
+D|I work from home.|Выразите предпочтение.|I'd prefer to work from home.|I come on Friday.|Спросите, возможна ли встреча раньше.|Would it be possible to meet earlier?
+I|I would rather to stay here.|I'd rather stay here.|После would rather используется глагол без to.|Скажите, что предпочитаете поехать позже.
+I|Can you to help me?|Can you help me?|После can глагол употребляется без to.|Попросите помочь открыть дверь.
+#05|My First Conversation
+G|Combine introductions, follow-up questions and communication recovery in a conversation.
+C|What do you enjoy about your everyday life? Add a question you would ask a new acquaintance.
+A|Emma: Hi, I'm Emma. I don't think we've met before. Daniel: Nice to meet you. I'm Daniel. Emma: Do you live near here? Daniel: Yes, about ten minutes away. What about you? Emma: A little further away. What do you do? Daniel: I work in IT, but I'm also interested in photography. Emma: Really? What kind of photography do you enjoy? Daniel: Mostly landscapes. I spend a lot of time outdoors at weekends. Emma: That's interesting. I'd like to try that sometime.
+Q|What does Daniel do?|He works in IT.|What kind of photography does he enjoy?|Landscapes.|How does he return Emma's question?|He says, What about you?
+F|Talk about yourself as if meeting a new colleague. Repeat with a different order and two questions for them.
+T|You meet a new neighbour at a community event. Exchange information, ask two follow-up questions and request clarification once.
+X|Introduce yourself to a new neighbour: background, daily activities, interests. Ask them something relevant.
+K|what about you|Верните собеседнику его вопрос.|What about you?|You have said where you live; ask the other person the same.|What about you?
+K|really|Отреагируйте на неожиданную новость.|Really?|Someone tells you they have lived in five countries.|Really?
+K|that's interesting|Покажите интерес к увлечению.|That's interesting.|React to a colleague's unusual hobby.|That's interesting.
+K|I see|Покажите, что поняли объяснение.|I see.|A friend explains why they are late.|I see.
+K|could you say that again|Попросите повторить нерасслышанное.|Could you say that again?|You missed a name on the phone.|Could you say that again?
+K|what do you mean|Уточните смысл непонятного замечания.|What do you mean?|A colleague says the plan is flexible but gives no details.|What do you mean by flexible?
+K|I'm not quite sure|Сообщите, что не вполне уверены.|I'm not quite sure.|You are asked whether a shop opens on Sunday.|I'm not quite sure.
+K|what I mean is|Переформулируйте свою мысль.|What I mean is, I'd prefer an earlier train.|Clarify that the problem is time, not money.|What I mean is, we don't have enough time.
+K|anyway|Вернитесь к главной теме.|Anyway, let's talk about the plan.|Return to a question after an interruption.|Anyway, what were you asking?
+D|I'm learning German.|Спросите о причине.|Why are you learning German?|I work from home.|Спросите о частотности.|Do you work from home every day?
+#06|The Words I Use Every Day
+G|Recover high-frequency verbs as meaningful chunks rather than isolated translations.
+C|Tell someone how you get things done on a busy day. What do you do first?
+A|I had a busy morning. I got a message from a client, made a quick phone call and did some research. Then I took a break. A colleague gave me some useful advice, so I made a list of the next steps. I got back to the client before lunch. It helped me stay organised.
+Q|What did the speaker receive?|A message from a client.|What did the colleague give?|Useful advice.|When did the speaker reply?|Before lunch.
+F|Explain how you deal with a busy morning, using different common verbs for actions and results.
+T|A colleague is overwhelmed by small tasks. Suggest a sequence of actions to clear their backlog before lunch.
+X|Explain how you would organise a visitor's first hour at your workplace or home.
+K|get a message|Скажите, что получили сообщение.|I got a message from a client.|Report news from a neighbour.|I got a message from my neighbour.
+K|make a phone call|Скажите, что нужно позвонить.|I need to make a phone call.|Tell someone what you did before leaving.|I made a phone call before I left.
+K|do some research|Скажите, что хотите поискать информацию.|I'll do some research first.|Explain how you chose a hotel.|I did some research online.
+K|take notes|Скажите, что делаете записи на встрече.|I take notes during meetings.|Describe a useful habit in class.|I take notes during lessons.
+K|give advice|Скажите, что коллега дал совет.|My colleague gave me some advice.|Offer guidance to a new student.|I can give you some advice.
+K|make a list|Скажите, что составите список.|I'll make a list of tasks.|Describe preparation for shopping.|I made a list before going shopping.
+K|get back to someone|Пообещайте ответить позже.|I'll get back to you tomorrow.|Describe a delayed reply to a customer.|I got back to the customer in the afternoon.
+K|take care of|Скажите, что займётесь проблемой.|I'll take care of the problem.|Offer to look after travel arrangements.|I can take care of the tickets.
+D|I make a list.|Расскажите о вчерашнем дне.|I made a list yesterday.|I get a message.|Расскажите, что это уже произошло.|I got a message.
+I|I do a phone call.|I make a phone call.|Сочетание make a phone call.|Скажите, что позвоните врачу.
+#07|Things I Need to Do
+G|Distinguish necessity, obligation, advice and absence of obligation.
+C|What are three things you need to do before the end of the week?
+A|Before we move into the new flat, we have to sign the contract and arrange the internet connection. We don't need to buy a sofa yet because there's one we can borrow. We should check the heating before winter. We mustn't leave the keys with a stranger. I hope to get everything sorted by Friday.
+Q|What must be arranged?|The internet connection.|Why is a new sofa unnecessary?|They can borrow one.|What should be checked?|The heating.
+F|Talk through a realistic to-do list. Separate obligations from useful but optional actions.
+T|A friend is moving house this weekend. Explain what is essential, what can wait and what they should avoid.
+X|Give a newcomer advice about preparing for a first day at a new job or course.
+K|need to do|Назовите необходимое действие.|I need to finish the report.|Explain a deadline for an application.|I need to send the form today.
+K|have to do|Назовите обязательное действие.|I have to sign the contract.|Explain a workplace requirement.|I have to wear an ID badge.
+K|don't have to|Скажите, что делать это необязательно.|You don't have to come early.|Explain an optional part of a course.|You don't have to attend the extra session.
+K|don't need to|Скажите, что покупать это не нужно.|We don't need to buy a sofa.|Explain that a document is already available.|You don't need to print it.
+K|should + verb|Дайте совет проверить расписание.|You should check the timetable.|Advise a friend to save a copy.|You should save a copy.
+K|shouldn't + verb|Посоветуйте не откладывать.|You shouldn't put it off.|Advise a friend not to rush a decision.|You shouldn't rush it.
+K|mustn't + verb|Скажите, что это запрещено.|You mustn't leave the door unlocked.|Explain a safety rule at a workshop.|You mustn't touch that machine.
+K|get something sorted|Скажите, что нужно всё уладить.|I need to get everything sorted.|Explain your plan for the paperwork.|I'll get the paperwork sorted by Monday.
+D|You have to come at nine.|Сделайте действие необязательным.|You don't have to come at nine.|You should call them.|Дайте противоположный совет.|You shouldn't call them yet.
+#08|Problems and Solutions
+G|Describe a problem, identify a cause and propose a practical solution.
+C|Describe a small problem you had recently. What made it difficult?
+A|Our printer stopped working just before a deadline. At first, I thought it had run out of paper, but that wasn't the problem. It turned out that the cable was loose. I plugged it in again, and the printer started working. Next time, I'll check the simple things first instead of spending ages looking for a complicated solution.
+Q|What stopped working?|The printer.|What was the actual cause?|A loose cable.|What will the speaker do next time?|Check the simple things first.
+F|Describe a problem in three steps: what went wrong, what you tried, what you would do next.
+T|A shared computer is not connecting to the internet before a meeting. Explain the problem, suggest two checks and propose a backup plan.
+X|Your washing machine stops in the middle of a cycle. Explain the situation to a repair service and ask what to do next.
+K|go wrong|Скажите, что что-то пошло не так.|Something went wrong with the printer.|Report a problem with an online booking.|Something went wrong with my booking.
+K|run out of|Скажите, что закончилась бумага.|We've run out of paper.|Explain why dinner is delayed.|We've run out of rice.
+K|turn out that|Сообщите, что выяснилась причина.|It turned out that the cable was loose.|Explain the cause of a missed train.|It turned out that the timetable had changed.
+K|figure out|Скажите, что пытаетесь разобраться.|I'm trying to figure out what happened.|Explain how you found a route.|I figured out how to get there.
+K|deal with|Скажите, что нужно решить проблему.|We need to deal with this problem.|Explain how you handle complaints.|I deal with customer complaints.
+K|find a solution|Предложите найти решение вместе.|Let's find a solution together.|Explain what a team did after a delay.|We found a solution to the delay.
+K|work out|Скажите, что план не сработал.|The plan didn't work out.|Reassure someone after a change of plans.|I hope it works out.
+K|instead of|Предложите позвонить вместо ожидания.|Let's call instead of waiting.|Suggest another way to travel.|We could walk instead of taking the bus.
+D|The printer works.|Опишите состояние в прошлом, когда это было не так.|The printer didn't work.|We found the cause.|Спросите, нашли ли причину.|Did you find the cause?
+#09|Making Decisions
+G|Compare options, explain decision criteria and change a decision when new information appears.
+C|Think of a choice you need to make. What are your options?
+A|I couldn't decide whether to rent a car or take the train. I weighed the pros and cons: the car was more flexible, but the train was cheaper. I also had to take parking costs into account. In the end, I chose the train. If the schedule changes, I might change my mind.
+Q|What were the two options?|Renting a car or taking the train.|What made the train attractive?|It was cheaper.|What could change the decision?|A change in the schedule.
+F|Explain a decision you made, the options you considered and the main factor that mattered.
+T|Choose between two courses: one is cheaper but far away; the other is online but less interactive. Explain your choice, then reconsider if the price changes.
+X|A friend asks whether to buy a used bike or pay for public transport. Compare the options and give a reasoned recommendation.
+K|make a decision|Скажите, что нужно принять решение.|We need to make a decision today.|Explain a choice about a weekend trip.|I've made a decision about the trip.
+K|consider alternatives|Скажите, что хотите рассмотреть варианты.|Let's consider the alternatives.|Advise a friend before signing a contract.|You should consider the alternatives first.
+K|weigh the pros and cons|Предложите взвесить плюсы и минусы.|Let's weigh the pros and cons.|Explain how you chose a course.|I weighed the pros and cons before choosing.
+K|change my mind|Сообщите, что передумали.|I've changed my mind.|Explain why a plan is no longer fixed.|I might change my mind if it rains.
+K|it depends on|Скажите, что выбор зависит от цены.|It depends on the price.|Explain what determines your travel choice.|It depends on the weather.
+K|haven't decided yet|Сообщите, что пока не решили.|I haven't decided yet.|Answer a question about your holiday plans.|I haven't decided where to go yet.
+K|take into account|Предложите учесть стоимость парковки.|We should take parking costs into account.|Explain a factor in choosing a flat.|Take travel time into account.
+K|in the end|Сообщите об окончательном выборе.|In the end, I chose the train.|Tell a friend what you finally bought.|In the end, I bought the smaller laptop.
+D|I chose the train.|Добавьте причину с because.|I chose the train because it was cheaper.|The car is expensive.|Сравните с поездом.|The car is more expensive than the train.
+#10|Getting Things Done
+G|Explain practical tasks, instructions and follow-up actions using common verb chunks.
+C|Explain how you prepare for a meeting or a journey. What must be ready?
+A|Before the workshop, I put the documents in a folder and kept a copy on my laptop. I asked Jo to bring a projector. We couldn't find the right cable at first, so I left a message with reception. Eventually, someone picked it up from another room. We set everything up ten minutes before the guests arrived.
+Q|Where were the documents?|In a folder, with a copy on the laptop.|What did Jo have to bring?|A projector.|When was everything ready?|Ten minutes before the guests arrived.
+F|Explain how you organise an event or practical job from preparation to completion.
+T|You are arranging a small workshop. Tell a helper what to bring, where to put it, what to check and what to do if a cable is missing.
+X|Give a house-sitter clear instructions about keys, a delivery and whom to contact if something goes wrong.
+K|put something in|Скажите, куда положить документы.|Put the documents in the folder.|Tell someone where to put a spare key.|Put the spare key in the drawer.
+K|keep a copy|Посоветуйте сохранить копию.|Keep a copy of the receipt.|Explain how you protect a digital file.|I keep a copy on my laptop.
+K|bring something|Попросите принести проектор.|Could you bring the projector?|Ask a guest to bring a notebook.|Could you bring a notebook?
+K|find out|Скажите, что узнаете время.|I'll find out what time it starts.|Explain how you will check a price.|I'll find out how much it costs.
+K|leave a message|Сообщите, что оставили сообщение.|I left a message with reception.|Ask a caller to leave a message.|Could you leave a message?
+K|pick something up|Скажите, что заберёте посылку.|I'll pick up the parcel later.|Arrange collecting a borrowed book.|Can I pick up the book tomorrow?
+K|set something up|Сообщите, что подготовите оборудование.|I'll set up the equipment.|Offer to arrange a video call.|I can set up the call.
+K|check that|Попросите убедиться, что дверь закрыта.|Check that the door is locked.|Give instructions before a presentation.|Check that the microphone works.
+D|Put the keys on the table.|Сформулируйте вежливую просьбу.|Could you put the keys on the table?|I left a message.|Задайте вопрос о выполнении.|Did you leave a message?
+#11|What Happened Yesterday
+G|Tell a past event in sequence using Past Simple and Past Continuous.
+C|What happened yesterday that you did not expect?
+A|Yesterday I was walking home when I noticed a wallet on the pavement. I picked it up and looked for an ID card. While I was checking it, a woman came back looking worried. It was hers. I gave it back, and she thanked me. I carried on walking and got home a little later than usual.
+Q|What did the speaker find?|A wallet.|What was the speaker doing when the woman arrived?|Checking the wallet.|What happened at the end?|The wallet was returned.
+F|Tell a short true or fictional story about yesterday. Describe what was happening when something interrupted it.
+T|Your friend missed an unusual incident at a station. Explain the background, what happened next and the result.
+X|Tell a colleague about an unexpected encounter on your way somewhere, with a clear beginning and ending.
+K|at first|Начните рассказ с первого впечатления.|At first, I thought it was mine.|Describe your initial reaction to a noise.|At first, I thought it was the wind.
+K|while I was doing|Опишите фон события.|While I was waiting, my phone rang.|Describe an interruption while cooking.|While I was cooking, someone knocked.
+K|when something happened|Соедините длительное действие и внезапное событие.|I was walking home when it started raining.|Describe an interruption during a meeting.|We were talking when the lights went out.
+K|notice that|Расскажите, что заметили проблему.|I noticed that the door was open.|Explain how you spotted a mistake.|I noticed that the date was wrong.
+K|pick it up|Сообщите, что подняли предмет.|I picked it up from the pavement.|Describe what you did with a dropped pen.|I picked it up and gave it back.
+K|a little later|Продолжите рассказ о событии.|A little later, she came back.|Explain when a colleague arrived.|A little later, my colleague arrived.
+K|carry on doing|Сообщите, что продолжили путь.|I carried on walking.|Describe how you continued after an interruption.|I carried on working after the call.
+K|eventually|Сообщите об итоге после ожидания.|Eventually, we got home.|Describe how a long search ended.|Eventually, we found the keys.
+D|I walk to work.|Расскажите о вчерашнем дне.|I walked to work yesterday.|I was reading.|Добавьте внезапный звонок.|I was reading when the phone rang.
+#12|How My Life Has Changed
+G|Describe changes and connect past situations with the present.
+C|What has changed in your life in the last few years?
+A|I used to commute every day, but things have changed since I moved. I've been working from home for two years. I've become more organised, and I've had more time for my family. I still miss seeing my colleagues in person, though. Last year, I started going to a shared office once a week, and that has made a real difference.
+Q|What did the speaker use to do?|Commute every day.|How long have they worked from home?|For two years.|What change did they make last year?|Started going to a shared office weekly.
+F|Compare your life now with an earlier period. Explain two changes and their present consequences.
+T|A friend has not seen you for several years. Explain what has changed, what remains the same and what you miss.
+X|Describe how a skill or hobby has developed over time, including when you began and what you do now.
+K|used to do|Расскажите о прежней привычке.|I used to commute every day.|Describe an activity you no longer do.|I used to play tennis every weekend.
+K|since + point in time|Сообщите, с какого момента живёте здесь.|I've lived here since 2020.|Explain when you started a job.|I've worked here since March.
+K|for + period|Сообщите о длительности текущего занятия.|I've been learning German for three years.|Describe how long you have known a friend.|I've known her for ten years.
+K|things have changed|Сообщите об изменениях к настоящему моменту.|Things have changed since I moved.|Explain why an old plan no longer fits.|Things have changed since we last spoke.
+K|become more|Расскажите о положительном изменении.|I've become more organised.|Describe growing confidence.|I've become more confident at work.
+K|still miss|Скажите, по чему скучаете.|I still miss seeing my colleagues.|Explain what you miss about your former home.|I still miss living near the sea.
+K|make a difference|Скажите, что изменение помогло.|It has made a real difference.|Explain why regular practice helped.|Daily practice has made a difference.
+K|no longer|Сообщите, что больше не делаете что-то.|I no longer drive to work.|Describe a change in your habits.|I no longer watch TV every evening.
+D|I moved here in 2020.|Сообщите, что всё ещё живёте здесь.|I've lived here since 2020.|I used to work late.|Скажите, что сейчас не делаете этого.|I no longer work late.
+I|I live here since 2020.|I've lived here since 2020.|Для продолжающейся ситуации с since обычно нужен present perfect.|Скажите, что знаете друга с 2018 года.
+#13|Experiences and Memories
+G|Discuss life experiences and distinguish unspecified experience from a finished event.
+C|Tell someone about an experience you remember particularly well.
+A|I've never been to Australia, but I've travelled to several European countries. One of my favourite trips was to Scotland in 2019. I'd never seen such dramatic scenery before. We spent a week walking and staying in small villages. What I remember most is how friendly everyone was. I'd love to go back one day.
+Q|Has the speaker visited Australia?|No.|When did they visit Scotland?|In 2019.|What do they remember most?|How friendly everyone was.
+F|Describe a memorable experience: introduce it, say when and where, describe the event and explain why it mattered.
+T|You are talking to someone who wants to try a hobby you have experience with. Describe your first attempt and what you learned.
+X|Share a memorable experience with a group, then explain whether you would repeat it.
+K|have you ever|Спросите, был ли человек когда-нибудь в Шотландии.|Have you ever been to Scotland?|Ask whether a colleague has tried skiing.|Have you ever tried skiing?
+K|I've never|Сообщите, что никогда не пробовали это.|I've never tried surfing.|Talk about a country you haven't visited.|I've never been to Canada.
+K|one of my favourite|Назовите одно из любимых воспоминаний.|One of my favourite memories is our trip.|Describe a favourite place.|One of my favourite places is Edinburgh.
+K|the first time|Расскажите о первом опыте.|The first time I tried it, I was nervous.|Describe your first public presentation.|The first time I gave a talk, I was terrified.
+K|what I remember most|Выделите главное воспоминание.|What I remember most is the scenery.|Recall a memorable teacher.|What I remember most is her kindness.
+K|before that|Опишите предыдущую ситуацию.|Before that, I'd never travelled alone.|Explain your experience before a course.|Before that, I'd never used the software.
+K|learn from an experience|Расскажите об уроке, извлечённом из опыта.|I learned a lot from that experience.|Explain the value of a mistake.|We learned from the experience.
+K|one day|Выразите надежду повторить опыт.|I'd love to go back one day.|Describe a future aspiration.|I hope to visit Japan one day.
+D|I've been to Rome.|Укажите конкретный завершённый момент.|I went to Rome in 2019.|I tried skiing.|Спросите о жизненном опыте.|Have you ever tried skiing?
+#14|My Plans and Expectations
+G|Discuss intentions, arrangements, predictions and uncertain plans.
+C|What are you planning to do over the next month?
+A|I'm meeting an old friend on Saturday. We're going to visit a museum if the weather is bad. I think it'll be crowded, so I'll book tickets in advance. I'm hoping to spend some time outdoors as well, but I haven't made any firm plans for Sunday. I might just stay home and rest.
+Q|What arrangement is already made?|Meeting a friend on Saturday.|Why book tickets in advance?|The museum may be crowded.|What might happen on Sunday?|The speaker may stay home and rest.
+F|Explain your plans for a weekend or next month. Distinguish arrangements from possibilities.
+T|Arrange a day out with a visitor. Offer a plan, explain what might change and make a backup arrangement.
+X|Explain to a colleague your plans for the next week, one uncertainty and what you will do about it.
+K|be going to|Сообщите о намерении посетить музей.|We're going to visit a museum.|Describe a plan to learn a skill.|I'm going to take a course.
+K|be meeting|Сообщите о согласованной встрече.|I'm meeting a friend on Saturday.|Describe a scheduled appointment.|I'm seeing my doctor on Tuesday.
+K|I'll + verb|Предложите решение в момент разговора.|I'll book the tickets now.|Respond to a request for help.|I'll send you the address.
+K|might + verb|Назовите возможный план.|I might stay home on Sunday.|Explain an uncertain travel plan.|We might take an earlier train.
+K|hope to|Расскажите, что надеетесь успеть.|I hope to finish by Friday.|Describe a personal goal for next month.|I hope to start swimming again.
+K|in advance|Скажите, что лучше забронировать заранее.|We should book in advance.|Explain how to prepare for a meeting.|I'll send the documents in advance.
+K|firm plans|Сообщите, что точных планов пока нет.|I haven't made any firm plans.|Explain why your dates are flexible.|We have no firm plans for August.
+K|if the weather permits|Укажите условие прогулки.|We'll go for a walk if the weather permits.|Suggest an outdoor event conditionally.|We'll eat outside if the weather permits.
+D|I visit my friend.|Сообщите о согласованной встрече завтра.|I'm visiting my friend tomorrow.|We go by bus.|Выразите неопределённую возможность.|We might go by bus.
+#15|Telling a Complete Story
+G|Organise a story with a setting, complication, resolution and reflection.
+C|Tell a short story about a time something did not go as planned.
+A|A few months ago, I organised a small surprise party for a friend. Everything seemed fine until I realised I'd given one guest the wrong address. By the time I noticed, they were already on their way. Fortunately, I managed to call them before they got too far. In the end, everyone arrived, and my friend had no idea what had happened. Looking back, I should have checked the message twice.
+Q|What had gone wrong?|One guest had the wrong address.|How was the problem solved?|The speaker called them.|What lesson did the speaker learn?|Check the message twice.
+F|Tell the same complete story twice, preserving its key events but changing the wording.
+T|Describe a delayed delivery that almost ruined an event. Explain the background, turning point, solution and what you learned.
+X|Tell an original story about a missed connection, an unexpected solution and a lesson for the future.
+K|a few months ago|Задайте время события.|A few months ago, we moved house.|Introduce a past experience at work.|A few months ago, I started a new project.
+K|everything seemed fine until|Представьте поворот сюжета.|Everything seemed fine until the lights went out.|Describe a trip interrupted by a delay.|Everything seemed fine until our train was cancelled.
+K|by the time|Покажите соотношение двух событий.|By the time I arrived, they had left.|Explain why you missed a call.|By the time I checked my phone, the meeting had started.
+K|fortunately|Сообщите о благоприятном повороте.|Fortunately, nobody was hurt.|Explain how you avoided a delay.|Fortunately, there was another bus.
+K|manage to|Сообщите, что удалось сделать трудное.|I managed to contact her.|Explain how you solved a practical problem.|We managed to repair it in time.
+K|as a result|Назовите следствие.|As a result, we arrived late.|Explain a consequence of better planning.|As a result, we saved an hour.
+K|looking back|Начните ретроспективную оценку.|Looking back, I should have checked.|Reflect on a difficult decision.|Looking back, I'd do it differently.
+K|should have done|Выразите сожаление о прошлом действии.|I should have checked the address.|Reflect on a missed opportunity.|I should have asked for help sooner.
+D|They left. I arrived later.|Объедините события с by the time.|By the time I arrived, they had left.|I didn't check the message.|Выразите сожаление.|I should have checked the message.
+#16|Asking the Right Questions
+G|Form yes/no, wh- and follow-up questions that suit the information needed.
+C|Imagine meeting a new team member. Ask four questions to learn about them.
+A|When I joined a new team, I didn't know who was responsible for what. I asked my colleague how the team was organised, who I should contact about technical problems and whether we had regular meetings. She explained the basics, and I asked a few follow-up questions. I felt much more comfortable after that.
+Q|What was unclear at first?|Who was responsible for what.|What kinds of questions were asked?|Team organisation, technical contacts and meetings.|How did the speaker feel afterwards?|More comfortable.
+F|Prepare an interview with a new colleague. Ask about their role, routine, challenges and interests. Repeat without notes.
+T|You are considering a short course. Ask the organiser about schedule, cost, prerequisites and what happens if you miss a lesson.
+X|Ask a landlord five different questions before viewing a flat. Include a polite indirect question.
+K|what kind of|Узнайте, какой работой занимается человек.|What kind of work do you do?|Ask a reader about their preferences.|What kind of books do you enjoy?
+K|how often|Спросите о частотности встреч.|How often do you meet?|Ask about exercise habits.|How often do you go swimming?
+K|how long|Спросите о длительности проживания.|How long have you lived here?|Ask about the length of a course.|How long does the course last?
+K|who is responsible for|Узнайте, кто отвечает за оборудование.|Who is responsible for the equipment?|Ask who manages bookings.|Who is responsible for bookings?
+K|could you tell me|Вежливо спросите время начала.|Could you tell me when it starts?|Ask about the location of an office.|Could you tell me where the office is?
+K|do you know if|Узнайте, открыт ли магазин.|Do you know if the shop is open?|Ask about parking availability.|Do you know if there's any parking?
+K|what happened next|Попросите продолжить рассказ.|What happened next?|Ask for the next part of a surprising story.|And what happened next?
+K|what made you|Спросите, почему человек выбрал работу.|What made you choose this job?|Ask why someone moved abroad.|What made you move abroad?
+D|Where is the station?|Сделайте косвенный вопрос.|Could you tell me where the station is?|You work on Fridays.|Задайте общий вопрос.|Do you work on Fridays?
+I|Could you tell me where is the office?|Could you tell me where the office is?|В косвенном вопросе прямой порядок слов.|Спросите вежливо, где находится выход.
+#17|Keeping the Conversation Going
+G|Respond to information, add relevant details and ask natural follow-up questions.
+C|What topic could you talk about with a stranger? Give an opening and two follow-up questions.
+A|I met someone at a photography exhibition who had just returned from Iceland. Instead of asking question after question, I told her about a trip I'd taken. She asked what I liked about it, and we discovered that we both enjoyed walking in remote places. The conversation moved naturally from travel to hobbies and then to work.
+Q|Where did they meet?|At a photography exhibition.|What did they have in common?|Walking in remote places.|How did the conversation develop?|From travel to hobbies and work.
+F|Tell a short personal anecdote, add a relevant detail and formulate two possible follow-up questions a listener might ask.
+T|Chat with someone at a hobby club: acknowledge their answer, share related experience and ask an open follow-up.
+X|A colleague tells you they have started learning an instrument. Respond, connect it to your own experience and ask two questions.
+K|how come|Спросите о причине неожиданного решения.|How come you moved here?|Ask why someone changed jobs.|How come you left your old job?
+K|tell me more about|Попросите подробнее рассказать об увлечении.|Tell me more about your hobby.|Encourage someone to explain their project.|Tell me more about your project.
+K|that reminds me of|Свяжите рассказ с собственным опытом.|That reminds me of my first trip abroad.|Connect a story to a school memory.|That reminds me of my school days.
+K|I've had a similar experience|Сообщите о похожем опыте.|I've had a similar experience.|React to a friend's travel difficulty.|I've had a similar experience with trains.
+K|what was that like|Спросите о впечатлениях.|What was that like?|Ask about a colleague's first day abroad.|What was that like for you?
+K|how did you get into|Спросите, как возникло увлечение.|How did you get into photography?|Ask how someone became interested in running.|How did you get into running?
+K|speaking of|Перейдите к связанной теме.|Speaking of holidays, have you booked yours?|Move from cooking to restaurants.|Speaking of food, have you tried that café?
+K|sounds like|Отреагируйте на рассказ.|Sounds like you had a great time.|React to a stressful week.|Sounds like you've had a difficult week.
+D|I started painting last year.|Задайте вопрос о причине.|What made you start painting?|I've visited Norway.|Свяжите с собственным опытом.|That reminds me of my trip to Sweden.
+#18|When I Don't Understand
+G|Ask for repetition, clarification, examples and confirmation without stopping communication.
+C|Imagine that someone speaks too quickly. What could you say to keep the conversation going?
+A|During a call, I couldn't catch the name of the person I needed to contact. I asked the speaker to repeat it more slowly and spell the surname. Then I checked that I'd understood the email address correctly. Later, when she used an unfamiliar expression, I asked what she meant by it. We sorted everything out without switching languages.
+Q|What did the speaker miss?|A person's name.|How did they clarify the surname?|Asked the other person to spell it.|What happened at the end?|They resolved the issue without switching languages.
+F|Explain three different ways to deal with unclear speech: missed sound, unknown meaning and uncertainty about a detail.
+T|You receive complicated instructions by phone. Ask for slower speech, clarify one term and confirm the main instruction.
+X|Someone gives you directions using an unfamiliar expression. Ask them to explain it and check that you have understood the route.
+K|I didn't catch|Сообщите, что не расслышали имя.|I didn't catch the name.|Explain that you missed the last sentence.|I didn't catch the last part.
+K|a bit more slowly|Попросите говорить медленнее.|Could you speak a bit more slowly?|Ask someone to repeat a number slowly.|Could you say the number a bit more slowly?
+K|how do you spell|Попросите продиктовать фамилию по буквам.|How do you spell your surname?|Ask about the spelling of a street name.|How do you spell the street name?
+K|what does ... mean|Узнайте значение слова.|What does refundable mean?|Ask about an unfamiliar work term.|What does onboarding mean?
+K|do you mean that|Проверьте понимание условия.|Do you mean that I need to pay first?|Confirm a change to an appointment.|Do you mean that the meeting is cancelled?
+K|if I've understood correctly|Перескажите услышанное для проверки.|If I've understood correctly, I should wait here.|Confirm a booking detail.|If I've understood correctly, breakfast is included.
+K|could you give me an example|Попросите привести пример.|Could you give me an example?|Ask for an example of a new rule.|Could you give me an example of that?
+K|let me check|Попросите время проверить информацию.|Let me check that I've got the right number.|Confirm a delivery address.|Let me check I've got the address right.
+D|The meeting is at four.|Проверьте услышанное вопросом.|Do you mean that the meeting is at four?|I don't understand this term.|Попросите пример.|Could you give me an example?
+#19|Reacting to Other People
+G|Acknowledge, agree, disagree politely and respond to news appropriately.
+C|How would you react if a friend told you they had just got a new job?
+A|My colleague suggested moving our weekly meeting to Monday morning. I could see her point, because Fridays were often busy. However, I wasn't sure that Monday would work for everyone. I said I agreed with the idea of changing the time but suggested asking the team first. In the end, we chose Wednesday afternoon.
+Q|What did the colleague suggest?|Moving the meeting to Monday morning.|Why was the speaker unsure?|Monday might not suit everyone.|What was the final decision?|Wednesday afternoon.
+F|Explain how you respond to good news, bad news and a suggestion you only partly agree with.
+T|Discuss a proposal to replace all office meetings with online meetings. Acknowledge one advantage, disagree respectfully and suggest a compromise.
+X|A friend proposes an expensive activity you do not enjoy. Respond kindly, explain your view and suggest something else.
+K|I'm glad to hear that|Отреагируйте на хорошие новости.|I'm glad to hear that.|React to a friend's successful interview.|I'm glad to hear that.
+K|I'm sorry to hear that|Выразите сочувствие.|I'm sorry to hear that.|Respond to a cancelled holiday.|I'm sorry to hear that.
+K|I agree with|Выразите согласие с идеей.|I agree with that suggestion.|Agree with a colleague's priority.|I agree with your approach.
+K|I can see your point|Признайте аргумент собеседника.|I can see your point.|Acknowledge an argument about cost.|I can see your point about the price.
+K|I'm not sure I agree|Вежливо выразите сомнение.|I'm not sure I agree.|Disagree with a proposed deadline.|I'm not sure I agree with that deadline.
+K|that's a fair point|Признайте обоснованное замечание.|That's a fair point.|React to a concern about accessibility.|That's a fair point.
+K|however|Противопоставьте аргумент.|However, we need more time.|Explain a drawback to an attractive offer.|However, it's quite expensive.
+K|how about|Предложите компромисс.|How about Wednesday afternoon?|Suggest a different place to eat.|How about the café near the station?
+D|I disagree.|Смягчите ответ.|I'm not sure I agree.|Let's meet on Friday.|Предложите другой вариант.|How about Thursday instead?
+#20|A Conversation Without Preparation
+G|Sustain an unprepared exchange and recover from misunderstandings.
+C|Without planning, answer: What is one small change that would improve your week? Why?
+A|At a community meeting, someone asked me what would make our neighbourhood better. I hadn't prepared an answer, so I took a moment to think. I said we needed a safer place to cycle, then explained what I meant. Another person disagreed, and I asked why. We ended up discussing several ideas rather than arguing about one solution.
+Q|What did the speaker suggest?|A safer place to cycle.|How did they handle a different view?|Asked why.|What was the result?|They discussed several ideas.
+F|Discuss a familiar issue for two rounds. First give your own view; then respond to an imaginary objection.
+T|At a community event, discuss an improvement to a shared space. Ask about another person's priorities, clarify one point and agree on a next step.
+X|A group wants to organise a free weekend event. Explain your idea, ask about constraints and respond to a different suggestion.
+K|give me a moment|Попросите немного времени для ответа.|Give me a moment to think.|React to an unexpected interview question.|Give me a moment to think about that.
+K|off the top of my head|Предупредите, что ответ без подготовки.|Off the top of my head, I'd say Friday.|Offer a rough estimate without certainty.|Off the top of my head, about twenty people.
+K|that's a good question|Выиграйте время естественной реакцией.|That's a good question.|Respond to a difficult question about plans.|That's a good question.
+K|let me put it another way|Переформулируйте неясную мысль.|Let me put it another way.|Clarify your objection without repeating it.|Let me put it another way: we need more time.
+K|as far as I know|Ограничьте уверенность ответа.|As far as I know, it's free.|Answer about an opening time.|As far as I know, it opens at nine.
+K|come back to|Предложите вернуться к вопросу позже.|Can we come back to that question?|Defer a detail you need to check.|I'll come back to that point later.
+K|the main point is|Выделите главное.|The main point is that we need more space.|Summarise the purpose of a meeting.|The main point is to agree on a date.
+K|agree on|Предложите согласовать следующий шаг.|Let's agree on the next step.|Finalise a time with a colleague.|Can we agree on a time?
+D|I didn't understand the question.|Попросите уточнить его вежливо.|Could you explain what you mean?|We have different ideas.|Предложите общий следующий шаг.|Let's agree on the next step.
+#21|Giving My Opinion
+G|State a position, qualify it and support it with reasons and examples.
+C|Do you think people should work from home more often? Explain your view.
+A|In my view, working from home can be useful, especially for tasks that require concentration. That said, I don't think it suits everyone. For instance, new employees may benefit from spending time with experienced colleagues. On the whole, I'd favour a flexible arrangement rather than a single rule for the entire company.
+Q|What advantage does the speaker mention?|Concentration.|Who may benefit from office time?|New employees.|What arrangement does the speaker favour?|A flexible arrangement.
+F|Give a balanced opinion on a familiar issue. State your position, a reason, an example and a limitation.
+T|Your town is considering making public transport free. Explain your view, acknowledge a counterargument and suggest a practical condition.
+X|Give a reasoned opinion on whether language classes should include homework. Support it with an example and a qualification.
+K|in my view|Начните выражение собственного мнения.|In my view, the plan is realistic.|Give a view about flexible hours.|In my view, flexible hours are useful.
+K|from my point of view|Обозначьте личную точку зрения.|From my point of view, time matters most.|Express your perspective as a learner.|From my point of view, practice is essential.
+K|I tend to think|Выразите не категоричное мнение.|I tend to think smaller groups work better.|Give a cautious opinion about online lessons.|I tend to think online lessons are convenient.
+K|especially when|Уточните условие особой пользы.|It's useful, especially when you need to concentrate.|Explain when a quiet room helps.|A quiet room helps, especially when you're tired.
+K|that said|Добавьте оговорку.|That said, it doesn't suit everyone.|Acknowledge a disadvantage of cycling.|That said, cycling can be difficult in winter.
+K|for instance|Приведите пример.|For instance, beginners need more support.|Give an example of a useful public service.|For instance, libraries provide free resources.
+K|on the whole|Сформулируйте общую оценку.|On the whole, I'd support the idea.|Evaluate a course despite minor problems.|On the whole, it was a good course.
+K|rather than|Сформулируйте предпочтение одного подхода другому.|I'd choose flexibility rather than a fixed rule.|Compare discussion with memorising rules.|I'd practise speaking rather than memorise rules.
+D|Online lessons are useful.|Добавьте оговорку that said.|Online lessons are useful. That said, they don't suit everyone.|I support the proposal.|Добавьте пример.|I support the proposal; for instance, it could save time.
+#22|Explaining Reasons and Results
+G|Distinguish causes, consequences, purposes and conditions in explanations.
+C|Explain why a plan you know succeeded or failed.
+A|The library extended its opening hours because many visitors couldn't come during the day. As a result, more people began using the study rooms. However, the change also increased staffing costs. In order to keep the service affordable, the library introduced a booking system for evening sessions. This meant that staff could plan ahead more effectively.
+Q|Why were opening hours extended?|Visitors couldn't come during the day.|What was a negative result?|Higher staffing costs.|Why introduce bookings?|To plan staffing and keep costs manageable.
+F|Explain a change in a service or routine. Trace two causes and two consequences without confusing them.
+T|A language group has low attendance. Explain possible causes, propose a change and predict its effects.
+X|Explain why a local shop might introduce online ordering, and describe one benefit and one unintended consequence.
+K|because of|Назовите причину с существительным.|The meeting was cancelled because of the weather.|Explain a delay caused by traffic.|We arrived late because of the traffic.
+K|due to|Сообщите о причине более формально.|The flight was delayed due to fog.|Explain a service interruption.|The service was unavailable due to maintenance.
+K|as a consequence|Опишите следствие.|As a consequence, costs increased.|Explain the impact of missed deadlines.|As a consequence, the launch was postponed.
+K|lead to|Свяжите причину с результатом.|Poor planning can lead to delays.|Explain an effect of regular practice.|Regular practice can lead to greater confidence.
+K|result in|Сообщите, к чему привело действие.|The mistake resulted in extra work.|Explain the effect of a price change.|The increase resulted in fewer orders.
+K|in order to|Укажите цель действия.|We booked early in order to save money.|Explain why you kept a copy.|I kept a copy in order to avoid losing the information.
+K|this means that|Объясните практическое следствие.|This means that we need more staff.|Explain the implication of a shorter deadline.|This means that we'll have to start earlier.
+K|the reason why|Объясните, почему это произошло.|The reason why I left was the noise.|Explain why you changed your routine.|The reason why I changed it was the long commute.
+D|It rained. We stayed inside.|Соедините с because of.|We stayed inside because of the rain.|We want to save time. We book online.|Соедините через цель.|We book online in order to save time.
+#23|Comparing Alternatives
+G|Compare several alternatives using criteria, trade-offs and recommendations.
+C|Compare two ways of travelling somewhere you know well.
+A|The two flats are quite different. The first is closer to work and has more space, whereas the second is cheaper and better insulated. The main advantage of the second is the lower monthly cost. On the other hand, I'd spend longer commuting. For me, convenience is almost as important as price, so I'm leaning towards the first.
+Q|What advantages does the first flat have?|Location and space.|What advantage does the second have?|Lower cost and better insulation.|Which one is the speaker leaning towards?|The first.
+F|Compare two options on three criteria. Make the trade-off explicit and explain your provisional preference.
+T|Choose between an intensive weekend course and a weekly evening course. Discuss time, cost, practice opportunities and your preference.
+X|Recommend either a shared workspace or a home office to someone with different priorities from yours.
+K|whereas|Сопоставьте два отличия.|The first is larger, whereas the second is cheaper.|Compare a bus and a train.|The bus is slower, whereas the train is more expensive.
+K|on the other hand|Добавьте противоположный аргумент.|On the other hand, the commute is longer.|Balance a benefit of online learning.|On the other hand, there is less face-to-face contact.
+K|the main advantage of|Назовите главное преимущество.|The main advantage of the train is its speed.|Explain a benefit of a shared office.|The main advantage of a shared office is the social contact.
+K|a major drawback|Назовите существенный недостаток.|A major drawback is the cost.|Describe a weakness of evening classes.|A major drawback is that people are tired after work.
+K|as ... as|Сопоставьте равнозначные качества.|Convenience is as important as price.|Compare two courses of similar difficulty.|The second course is as demanding as the first.
+K|not nearly as|Подчеркните заметное различие.|The bus is not nearly as fast as the train.|Compare two devices.|The old laptop is not nearly as reliable as the new one.
+K|be worth it|Оцените, стоит ли вариант затрат.|The extra cost might be worth it.|Explain why a longer journey is worthwhile.|The extra effort is worth it.
+K|lean towards|Сообщите о предварительном выборе.|I'm leaning towards the first option.|Express a tentative preference for a date.|I'm leaning towards Friday.
+D|The first plan is cheap. The second is flexible.|Соедините через whereas.|The first plan is cheap, whereas the second is flexible.|The new one is faster.|Сравните с прежним через not as.|The old one is not as fast as the new one.
+#24|What Would Happen If…
+G|Discuss realistic conditions, hypothetical alternatives and past counterfactuals.
+C|What would you do if you suddenly had a free month?
+A|If our team gets the extra funding, we'll hire another person. If we had a larger budget, we could also improve our equipment. At the moment, neither is certain. If we'd planned the project more carefully last year, we might have avoided some of the delays. For now, we need a realistic backup plan.
+Q|What will happen if funding arrives?|They will hire someone.|What would a larger budget allow?|Improve equipment.|What might earlier planning have avoided?|Some delays.
+F|Discuss a realistic contingency and an imaginary alternative. Then reflect on one past choice you would change.
+T|An event may be cancelled because of bad weather. Discuss what you will do if it rains, what you would do with a larger budget, and what you should have arranged earlier.
+X|Explain to a friend what you would change about your working week if you had more freedom, and what you will actually do next week.
+K|if + present, will|Опишите реальное будущее условие.|If it rains, we'll stay inside.|Explain what you will do if the train is late.|If the train is late, I'll call you.
+K|if + past, would|Опишите воображаемую ситуацию.|If I had more time, I'd travel more.|Imagine having a quieter office.|If I had a quieter office, I'd concentrate better.
+K|if I were you|Дайте совет с воображаемой заменой роли.|If I were you, I'd ask for help.|Advise a friend before a purchase.|If I were you, I'd compare prices first.
+K|unless|Назовите исключающее условие.|We'll leave unless it rains.|Explain when a meeting will go ahead.|The meeting will go ahead unless someone cancels.
+K|as long as|Укажите достаточное условие.|You can borrow it as long as you return it.|Set a condition for flexible hours.|You can work from home as long as you attend the meeting.
+K|in case|Опишите меру предосторожности.|Take an umbrella in case it rains.|Prepare a copy for a possible technical issue.|Print a copy in case the laptop fails.
+K|if + past perfect, would have|Выразите нереализованное прошлое условие.|If I'd known, I would have called.|Explain what better preparation could have changed.|If we'd booked earlier, we'd have saved money.
+K|otherwise|Укажите следствие невыполнения условия.|Leave now; otherwise, you'll miss the train.|Explain the need for a backup.|Save a copy; otherwise, you might lose the file.
+D|I don't have time, so I can't help.|Преобразуйте в воображаемое условие.|If I had time, I could help.|We didn't book early, so we paid more.|Сформулируйте прошлое контрфактическое условие.|If we'd booked early, we'd have paid less.
+#25|Discussing a Complex Topic
+G|Summarise an argument, evaluate evidence and present a qualified conclusion.
+C|Should cities restrict private cars in busy centres? Give an initial position.
+A|Some people argue that restricting cars in city centres improves air quality and makes streets safer. Others point out that not everyone has access to reliable public transport. The issue is not simply whether cars are good or bad; it is how to provide realistic alternatives. A phased approach could reduce traffic while giving residents time to adjust. Whether it succeeds depends on the quality of those alternatives.
+Q|What are two potential benefits?|Better air quality and safer streets.|What is the counterargument?|Not everyone has reliable public transport.|What approach is suggested?|A phased approach with realistic alternatives.
+F|Summarise both sides of an issue and defend a qualified position. Repeat with a stronger counterargument.
+T|A town proposes replacing some parking spaces with bicycle lanes. Represent both sides fairly, explain what evidence is missing and propose a compromise.
+X|Read or hear the claim that all adult courses should be online. Summarise the argument, give a counterargument and reach a conditional conclusion.
+K|some people argue that|Представьте чужой аргумент.|Some people argue that cars should be restricted.|Introduce a view about remote work.|Some people argue that remote work improves productivity.
+K|others point out that|Представьте альтернативный аргумент.|Others point out that buses are unreliable.|Present a limitation of online courses.|Others point out that learners may feel isolated.
+K|the issue is whether|Сформулируйте суть вопроса.|The issue is whether the plan is practical.|Frame a debate about a new rule.|The issue is whether the rule is fair.
+K|there is evidence that|Осторожно сошлитесь на доказательства в гипотетическом примере.|There is evidence that the new system saves time.|Describe what a hypothetical survey suggests.|There is evidence that users prefer shorter forms.
+K|it remains unclear|Обозначьте неопределённость.|It remains unclear whether the change will work.|Discuss an unanswered question about costs.|It remains unclear how much it will cost.
+K|to some extent|Ограничьте степень согласия.|I agree to some extent.|Evaluate a claim about convenience.|That's true to some extent.
+K|a balanced approach|Предложите взвешенный подход.|We need a balanced approach.|Suggest a way to combine two learning modes.|A balanced approach would combine both.
+K|to sum up|Подведите итог.|To sum up, the benefits depend on the alternatives.|Conclude a discussion about flexible hours.|To sum up, flexibility is useful if communication works.
+D|The plan is useful. It has limitations.|Сформулируйте сбалансированный вывод.|The plan is useful to some extent, but it has limitations.|People disagree about cost.|Сформулируйте главный вопрос.|The issue is whether the cost is justified.
+#26|Recovering English Words
+G|Use paraphrase, description and examples to maintain speech during lexical blocks.
+C|Describe an object you use every day without saying its name.
+A|During a conversation, I couldn't remember the word for the device that lets you connect several plugs to one socket. Instead of stopping, I described what it does. My colleague understood and suggested the word extension lead. I repeated it in a new sentence later. The important thing was that the conversation continued even before I found the exact word.
+Q|What word was missing?|Extension lead.|What did the speaker do instead of stopping?|Described the object's function.|What happened later?|They used the word in a new sentence.
+F|Describe three objects or concepts without naming them. For each, give its category, function and an example of use.
+T|Explain a tool, a service and a feeling to someone who cannot see the words. If you become stuck, simplify the explanation and continue.
+X|You cannot recall the word for a device used to charge a phone away from home. Describe it, then explain a second unfamiliar object in the same way.
+K|it's something that|Начните описание неизвестного предмета.|It's something that keeps food cold.|Describe an alarm clock without naming it.|It's something that wakes you up in the morning.
+K|it's used for|Объясните функцию предмета.|It's used for opening bottles.|Describe a tool for cutting wood.|It's used for cutting wood.
+K|it's similar to|Сравните с известным предметом.|It's similar to a small computer.|Describe an e-reader without naming it.|It's similar to a tablet.
+K|it's the opposite of|Объясните значение через противоположность.|It's the opposite of generous.|Describe the idea of temporary.|It's the opposite of permanent.
+K|what you call|Уточните неизвестное название.|I don't know what you call it in English.|Ask about the name of a kitchen tool.|Do you know what you call this in English?
+K|in other words|Переформулируйте сложную мысль.|In other words, we have no time left.|Simplify an explanation of a delay.|In other words, the delivery will arrive late.
+K|for example|Дайте конкретный пример понятия.|For example, you can use it to open a jar.|Illustrate the meaning of flexible hours.|For example, you can start at ten instead of nine.
+K|the word I'm looking for|Сообщите о поиске слова.|The word I'm looking for is a kind of tool.|Signal that you are searching for a term about a payment.|The word I'm looking for is related to paying in advance.
+D|It's a device.|Добавьте функцию без названия.|It's a device that measures temperature.|It means we must wait.|Переформулируйте.|In other words, we can't start yet.
+#27|False Friends and Collocations
+G|Retrieve English equivalents of common German-triggered false friends and collocations.
+C|Describe a visit to a doctor, a purchase and a gift you received without using German words.
+A|I have an appointment with my doctor next week. I received a message about it yesterday, but I need to check the exact time. I'm currently working on a new project, so my schedule is quite full. I hope the appointment doesn't take too long. Afterwards, I'll take a photo of the document and keep a copy for my records.
+Q|Who is the appointment with?|A doctor.|What did the speaker receive?|A message.|What will they photograph?|The document.
+F|Describe a busy day involving a booking, a message, work and a photograph. Avoid translating German expressions word for word.
+T|Help a German-speaking colleague explain a doctor's appointment, a gift received and a currently important project to an English-speaking visitor.
+X|Explain a change to an appointment, the actual reason for it and how you will send a photograph of the necessary document.
+K|appointment|Назовите заранее назначенный визит к врачу.|I have a doctor's appointment.|Explain why you must leave early for the dentist.|I have an appointment with my dentist.
+K|receive|Сообщите, что получили письмо.|I received an email yesterday.|Explain what arrived in the post.|I received a letter this morning.
+K|currently|Скажите, чем занимаетесь в настоящее время.|I'm currently working on a project.|Describe your current living situation.|I'm currently living with a friend.
+K|actual|Уточните реальную стоимость, а не предварительную.|The actual cost was higher.|Distinguish the real result from an estimate.|The actual result was different.
+K|take a photo|Сообщите, что сделали фотографию.|I took a photo of the document.|Ask someone to photograph a sign.|Could you take a photo of the sign?
+K|have fun|Скажите, что занятие доставляет удовольствие.|We had fun at the party.|Wish a friend an enjoyable trip.|Have fun on your trip!
+K|possibly|Выразите возможность, а не гарантированный исход.|I could possibly come on Friday.|Discuss a tentative change of plan.|We could possibly meet earlier.
+K|a gift|Назовите подарок, который получили.|I received a gift from my friend.|Describe a birthday present.|It was a gift from my sister.
+D|I receive a message every day.|Опишите вчерашнее сообщение.|I received a message yesterday.|I take a photo.|Сформулируйте просьбу.|Could you take a photo?
+I|I become an email every morning.|I get an email every morning.|Немецкое bekommen означает get или receive, а английское become — становиться.|Сообщите, что получили посылку.
+I|I have a termin on Friday.|I have an appointment on Friday.|Termin в значении назначенной встречи — appointment.|Сообщите о встрече с врачом во вторник.
+I|I am actual working here.|I'm currently working here.|Немецкое aktuell в данном смысле — currently, а actual — фактический.|Скажите, что сейчас учитесь.
+I|I made a photo.|I took a photo.|Устойчивое сочетание take a photo.|Попросите сфотографировать вывеску.
+I|It makes fun.|It's fun.|Немецкое Spaß machen не переводится дословно.|Скажите, что настольные игры доставляют удовольствие.
+I|Eventually I can come on Friday. (meaning possibly)|I might be able to come on Friday.|Eventuell означает possibly, а eventually — в конечном счёте.|Сообщите о возможном визите завтра.
+#28|Restoring English Word Order
+G|Recover English declarative, question and subordinate-clause word order.
+C|Describe yesterday and explain why one event was important, starting several sentences with time phrases.
+A|Yesterday I had a very busy day. In the morning, I received a call from a colleague who needed help. Because the meeting was starting soon, I sent her the documents immediately. I didn't know whether she had enough time to read them, so I asked if she wanted a summary. Fortunately, everything went well.
+Q|Who called the speaker?|A colleague who needed help.|Why send the documents quickly?|The meeting was starting soon.|What did the speaker offer?|A summary.
+F|Tell a story using initial time phrases, reasons and indirect questions. Repeat while checking the position of subjects and verbs.
+T|Explain to a new colleague why a meeting was moved, when it starts and whether the documents are ready.
+X|Report a change to tomorrow's schedule. Include a reason and a polite indirect question about the new time.
+K|time phrase + subject + verb|Начните предложение с today без инверсии.|Today I have a lot of work.|Begin with tomorrow and describe an obligation.|Tomorrow I have to work late.
+K|subject + usually + verb|Расскажите о привычке с usually.|I usually start work at nine.|Describe a regular bus journey.|I usually take the bus.
+K|be + often|Опишите частое состояние.|I'm often tired after work.|Describe a room that is frequently busy.|It's often crowded here.
+K|because + subject + verb|Назовите причину с прямым порядком слов.|I stayed home because I was tired.|Explain why a friend left early.|She left early because she had an appointment.
+K|do + subject + verb|Задайте общий вопрос в Present Simple.|Do you work from home?|Ask about a weekend habit.|Do you go running at weekends?
+K|wh + auxiliary + subject|Спросите, где работает человек.|Where does she work?|Ask when a train leaves.|When does the train leave?
+K|embedded question order|Спросите вежливо, где находится офис.|Could you tell me where the office is?|Ask when a shop closes.|Do you know when the shop closes?
+K|verb + object + place + time|Сообщите, где и когда встретили друга.|I met my friend at the station yesterday.|Report where and when you bought a book.|I bought the book in town on Saturday.
+D|Every day I work from home.|Добавьте usually перед смысловым глаголом.|I usually work from home.|Where does he live?|Сделайте косвенный вопрос.|Do you know where he lives?
+I|Today have I no time.|Today I don't have time.|Начальное обстоятельство не вызывает инверсию в обычном утверждении.|Сообщите, что завтра у вас будет время.
+I|I don't know where is he.|I don't know where he is.|В косвенном вопросе прямой порядок слов.|Скажите, что не знаете, когда начинается встреча.
+I|I go often to the gym.|I often go to the gym.|Нейтральное положение often перед смысловым глаголом.|Расскажите, что часто ходите пешком.
+I|Because I tired am, I stay home.|I stay home because I'm tired.|В английском придаточном нет немецкого порядка с глаголом в конце.|Объясните, что остаётесь дома, потому что идёт дождь.
+#29|Restoring English Grammar
+G|Restore tense, aspect, articles and modal constructions through productive contrast.
+C|Explain what you do regularly, what you are doing this week and what you have done recently.
+A|I work in a small office, but I'm working from home this week because the building is being repaired. I've been with the company since 2018. Yesterday, I sent a report to a colleague, and she's already replied. I have to finish a new version by Friday. If I have time, I'll check it again before sending it.
+Q|Why is the speaker working from home?|The building is being repaired.|Since when have they been with the company?|Since 2018.|What must happen by Friday?|Finish a new version.
+F|Talk about a current project: habitual actions, temporary changes, completed events, continuing situations and obligations.
+T|Explain a delayed project to a colleague. Say what happened, what has been completed, what is being done and what still needs to happen.
+X|Give a short update about a course you are taking: how long you have studied, what you did yesterday and what you will do next.
+K|present simple vs continuous|Различите привычку и временное действие.|I usually work in town, but I'm working at home today.|Contrast your usual transport and today's choice.|I usually drive, but I'm taking the bus today.
+K|present perfect vs past simple|Назовите результат и конкретный момент.|I've finished the report. I sent it yesterday.|Explain a completed booking and its date.|I've booked the hotel. I booked it on Monday.
+K|present perfect continuous|Расскажите о продолжающемся процессе.|I've been waiting for half an hour.|Describe ongoing work on a task.|I've been working on it all morning.
+K|a vs the|Введите предмет, затем сослитесь на него.|I bought a book. The book was excellent.|Describe finding an item.|I found a key. The key was under a chair.
+K|at work|Скажите, что находитесь на работе.|I'm at work at the moment.|Explain where a colleague is.|She's at work today.
+K|interested in vs good at|Назовите интерес и навык.|I'm interested in music, but I'm good at maths.|Describe a friend's abilities and interests.|She's interested in art and good at drawing.
+K|modal + base verb|Скажите, что можете прийти.|I can come tomorrow.|Offer to help with a task.|I can help with that.
+K|passive be + past participle|Опишите процесс ремонта.|The building is being repaired.|Describe what is happening to a road.|The road is being repaired.
+D|I started learning German in 2021 and still learn it.|Используйте present perfect continuous.|I've been learning German since 2021.|Someone is checking the documents.|Опишите процесс без исполнителя.|The documents are being checked.
+I|I am here since Monday.|I've been here since Monday.|Для продолжающейся ситуации с since используйте present perfect.|Скажите, что находитесь здесь с января.
+I|He can to drive.|He can drive.|После can не используется to.|Скажите, что она умеет плавать.
+I|I am interested for music.|I'm interested in music.|Устойчивый предлог in.|Назовите область интереса друга.
+#30|Switching Back to English
+G|Re-enter English after a brief German task and use repair strategies without judging all errors as interference.
+C|Speak in English about a familiar journey for one minute. Notice how easily words become available.
+A|When I switch from another language back to English, I sometimes need a few moments to find the right expressions. I start with a simple sentence, then add a detail. If a word from another language comes to mind, I try to describe the idea in English instead. Once I've got started, it usually becomes easier to keep going.
+Q|How does the speaker start?|With a simple sentence.|What do they do if another-language word comes to mind?|Describe the idea in English.|What usually happens after starting?|It becomes easier to continue.
+F|Tell someone how to prepare for a trip. Repeat with fewer pauses; do not rush if that makes retrieval harder.
+T|Complete the short English–German–English switching task specified in the next exercise. Compare access, not accent or speed alone.
+X|Without looking back, describe a different familiar route and explain what you would do if you missed a connection.
+K|switch back to|Сообщите, что возвращаетесь к английскому.|I need a moment to switch back to English.|Explain a change back to the original topic.|Let's switch back to the original topic.
+K|come to mind|Сообщите, что слово пришло в голову.|A German word came to mind first.|Explain how you remembered an example.|An example came to mind during the talk.
+K|find the right words|Сообщите, что трудно подобрать слова.|I'm trying to find the right words.|Explain why you are pausing.|I need a moment to find the right words.
+K|get started|Сообщите о начале деятельности.|Once I get started, it's easier.|Encourage someone to begin a task.|Let's get started with the first question.
+K|keep going|Сообщите, что продолжите несмотря на трудность.|I'll keep going even if I make mistakes.|Encourage a friend after a difficult attempt.|Keep going; you're getting there.
+K|focus on|Скажите, что сосредоточитесь на смысле.|I'll focus on what I want to say.|Describe a priority during a meeting.|Let's focus on the main issue.
+K|start with|Предложите начать с простого.|Let's start with a simple example.|Explain the first step of a process.|Start with the basic settings.
+K|get stuck|Сообщите о речевом затруднении.|I got stuck on one word.|Explain where a task became difficult.|I got stuck at the final step.
+D|I cannot remember the word.|Продолжите мысль простым описанием.|I can't remember the word, but it's something you use to cut paper.|I used a German word.|Переформулируйте по-английски.|Let me put it another way in English.
+#31|Travel and Unexpected Problems
+G|Handle travel disruptions, ask for alternatives and confirm practical arrangements.
+C|Explain what you would do if you arrived at a station and your train was cancelled.
+A|Our flight was delayed, and we were worried about missing our connection. At the information desk, I explained the situation and asked whether we could be put on a later flight. The agent checked our booking and offered an alternative. We had to wait for three hours, but at least we knew how we were going to get to our destination.
+Q|What was the main concern?|Missing a connection.|What did the agent offer?|An alternative flight.|How long did they wait?|Three hours.
+F|Explain a travel problem and the steps you would take to resolve it. Include a practical request and a backup plan.
+T|Your train is cancelled and you have a hotel booking. Ask for alternative transport, clarify whether your ticket is valid, and explain the delay to the hotel.
+X|You arrive at a hotel and your reservation cannot be found. Explain the booking, ask for a solution and confirm the next step.
+K|miss a connection|Сообщите, что рискуете не успеть на пересадку.|I'm worried I'll miss my connection.|Explain a problem with a delayed bus.|I missed my connection because the bus was late.
+K|be cancelled|Сообщите об отмене поезда.|My train has been cancelled.|Report a cancelled flight.|Our flight has been cancelled.
+K|an alternative route|Попросите предложить другой маршрут.|Is there an alternative route?|Explain how you avoided a road closure.|We found an alternative route.
+K|be valid for|Уточните действие билета.|Is this ticket valid for the next train?|Ask whether a pass covers a bus.|Is this pass valid for the bus?
+K|get a refund|Спросите о возврате денег.|Can I get a refund?|Explain what you requested after a cancellation.|I asked to get a refund for the ticket.
+K|check my booking|Попросите проверить бронь.|Could you check my booking?|Ask a receptionist to verify a reservation.|Could you check my booking under the name Lee?
+K|arrange accommodation|Узнайте, можно ли организовать жильё.|Can you arrange accommodation for tonight?|Explain what the travel company offered.|They arranged accommodation for us.
+K|keep someone informed|Пообещайте сообщать об изменениях.|I'll keep you informed about the delay.|Tell a host you will update them.|I'll keep you informed about my arrival time.
+D|The airline cancelled the flight.|Сообщите об отмене без указания исполнителя.|The flight was cancelled.|The ticket is valid.|Уточните, подходит ли он для следующего поезда.|Is the ticket valid for the next train?
+#32|Professional English
+G|Describe professional responsibilities, progress, obstacles and next actions in clear English.
+C|Describe what you do at work, in studies or in a personal project. What are you responsible for?
+A|I'm responsible for coordinating a small project. At the moment, we're reviewing feedback from our users. We've completed the first draft, but we're still waiting for a few details. The main challenge is staying within the deadline. I'll follow up with the team tomorrow and send a short update once we've agreed on the next steps.
+Q|What is the speaker responsible for?|Coordinating a small project.|What has been completed?|The first draft.|What is the main challenge?|Staying within the deadline.
+F|Give a short professional or study update: role, recent progress, obstacle and next step.
+T|A colleague joins your project halfway through. Explain the objective, current status, responsibilities and what you need from them.
+X|Give a two-minute handover to someone taking over a task while you are away. Explain what is done and what remains.
+K|be responsible for|Расскажите о зоне ответственности.|I'm responsible for coordinating the project.|Explain a volunteer role.|I'm responsible for organising events.
+K|work on|Сообщите, над чем работаете.|I'm working on a new report.|Describe a personal project.|I'm working on a new website.
+K|meet a deadline|Сообщите о необходимости соблюсти срок.|We need to meet the deadline.|Explain why extra help is needed.|We need help to meet the deadline.
+K|make progress|Сообщите о продвижении.|We've made good progress.|Describe progress on a study project.|I've made progress with my research.
+K|be on track|Оцените соблюдение плана.|We're on track to finish by Friday.|Give a status update on a course assignment.|I'm on track to finish the assignment.
+K|follow up with|Сообщите о последующем контакте.|I'll follow up with the team.|Explain how you will contact a supplier.|I'll follow up with the supplier tomorrow.
+K|provide an update|Пообещайте сообщить актуальное состояние.|I'll provide an update tomorrow.|Report your plan after checking a problem.|I'll provide an update once I've checked it.
+K|hand over|Сообщите о передаче задачи.|I'll hand over the task on Monday.|Explain what happens before your holiday.|I'll hand over my responsibilities before I leave.
+D|We complete the first draft.|Сообщите о готовом результате.|We've completed the first draft.|I send an update.|Пообещайте сделать это после встречи.|I'll send an update after the meeting.
+#33|Meetings and Discussions
+G|Contribute to meetings, manage turns, summarise decisions and assign actions.
+C|Imagine a short team meeting. How would you introduce a topic and suggest a next step?
+A|At today's meeting, we started by reviewing the agenda. I raised a concern about the proposed deadline, and a colleague suggested splitting the work into two stages. After a brief discussion, we agreed to finish the first stage next week. Before we wrapped up, I summarised the decisions and checked who would be responsible for each action.
+Q|What concern was raised?|The deadline.|What solution was suggested?|Splitting the work into two stages.|What happened before the meeting ended?|Decisions and responsibilities were summarised.
+F|Give a concise meeting contribution. State the issue, propose a solution and summarise the agreed action.
+T|A meeting is running late and two people disagree about priorities. Ask for a turn, clarify the issue, propose a compromise and confirm ownership.
+X|Close a meeting about an upcoming event. Summarise two decisions, identify one unresolved issue and assign a next step.
+K|go through the agenda|Предложите пройти по повестке.|Let's go through the agenda.|Open a planning meeting.|Shall we go through the agenda first?
+K|raise a concern|Сообщите о проблеме для обсуждения.|I'd like to raise a concern about the deadline.|Flag a budget issue politely.|I'd like to raise a concern about the cost.
+K|could I add something|Попросите слово.|Could I add something?|Politely enter a discussion about timing.|Could I add something about the schedule?
+K|get back on track|Верните обсуждение к теме.|Let's get back on track.|Redirect a discussion after an irrelevant detail.|Can we get back on track?
+K|reach an agreement|Сообщите о достижении согласия.|We've reached an agreement.|Explain the result of a negotiation.|We finally reached an agreement.
+K|action point|Назовите действие по итогам встречи.|The first action point is to check the budget.|Summarise an agreed task.|Our next action point is to contact the venue.
+K|be in charge of|Распределите ответственность.|Who's in charge of contacting the supplier?|Ask who manages the schedule.|Who's in charge of the schedule?
+K|wrap up|Предложите завершить встречу.|Let's wrap up the meeting.|Signal that a discussion is ending.|We should wrap up now.
+D|We agreed to check the budget.|Перескажите это как итог встречи.|The team agreed to check the budget.|I have a concern.|Вежливо попросите слово перед замечанием.|Could I add something? I have a concern.
+#34|Phone and Video Communication
+G|Manage audio problems, turn-taking, call logistics and confirmations in remote communication.
+C|What would you say if you could not hear someone clearly during an important call?
+A|I was on a video call when the sound started cutting out. I asked the other person to repeat the last sentence and suggested switching off our cameras. The connection improved, so we carried on. Before ending the call, I confirmed the next meeting time and offered to send a written summary. That way, we both knew what had been agreed.
+Q|What problem occurred?|The sound was cutting out.|What helped improve the connection?|Switching off cameras.|What did the speaker offer to send?|A written summary.
+F|Describe a difficult call and explain how you kept it productive despite technical or language difficulties.
+T|During a video meeting the audio is unstable. Explain the problem, propose a workaround, clarify a date and confirm the agreed action.
+X|Call a service desk about a missing delivery. Introduce yourself, explain the issue, ask for a reference number and confirm the promised action.
+K|you're breaking up|Сообщите, что звук прерывается.|You're breaking up a bit.|Explain intermittent audio to a caller.|Sorry, you're breaking up again.
+K|can you hear me|Проверьте слышимость.|Can you hear me clearly?|Check audio after reconnecting.|Can you hear me now?
+K|switch off|Предложите выключить камеру.|Let's switch off our cameras.|Suggest turning off a noisy device.|Could you switch off the speaker?
+K|get disconnected|Сообщите о разрыве связи.|We got disconnected.|Explain why you are calling back.|I'm calling back because we got disconnected.
+K|call back|Предложите перезвонить.|I'll call you back in five minutes.|Arrange a later call.|Could you call me back this afternoon?
+K|hold the line|Попросите подождать на линии.|Could you hold the line for a moment?|Ask a caller to wait while you check.|Please hold the line while I check.
+K|just to confirm|Проверьте согласованное время.|Just to confirm, we're meeting at ten.|Check a reference number.|Just to confirm, the number is 4821.
+K|send a summary|Предложите отправить итог.|I'll send a written summary.|Follow up after a support call.|Could you send a summary of what we agreed?
+D|I can't hear you.|Сформулируйте уточняющую просьбу.|Could you repeat that? I can't hear you clearly.|We agreed to meet at ten.|Подтвердите время вопросом.|Just to confirm, we're meeting at ten, right?
+#35|My Personal English Domain
+G|Use personally relevant professional or hobby vocabulary to explain processes and decisions.
+C|Choose a topic you know well. Explain one concept in that field to someone with no background knowledge.
+A|I enjoy repairing bicycles. When I explain a repair to a beginner, I start by describing the problem rather than using technical terms. For example, if the gears don't change smoothly, I explain how the cable moves the mechanism. Then I demonstrate the adjustment step by step. If the person is still unsure, I use an analogy. The goal is to make the idea understandable, not to show how much vocabulary I know.
+Q|What hobby does the speaker have?|Repairing bicycles.|What do they explain first?|The problem rather than technical terms.|What do they use if someone is unsure?|An analogy.
+F|Explain a process from your own field twice: first to a peer, then to someone unfamiliar with the topic.
+T|A newcomer wants your advice about choosing a tool or approach in your field. Define the important terms, compare two options and recommend a next step.
+X|Explain a new problem in your own field, its likely cause, one limitation and a possible solution. Avoid reading notes.
+K|refer to|Объясните, к чему относится термин.|This term refers to the first stage.|Define a term from your own field.|In my field, this term refers to a particular process.
+K|consist of|Опишите состав системы.|The system consists of three parts.|Explain the structure of a tool.|It consists of a handle and two moving parts.
+K|be designed to|Объясните назначение.|It's designed to save time.|Describe the purpose of a method.|It's designed to reduce errors.
+K|step by step|Предложите последовательное объяснение.|I'll explain it step by step.|Describe how you teach a beginner.|I show them the process step by step.
+K|in simple terms|Перейдите к простому объяснению.|In simple terms, it measures the distance.|Explain a difficult concept to a novice.|In simple terms, it compares two results.
+K|work by doing|Объясните принцип работы.|It works by detecting movement.|Describe how a filter functions.|It works by removing small particles.
+K|the advantage is that|Назовите преимущество подхода.|The advantage is that it's easy to maintain.|Explain why you recommend a tool.|The advantage is that it saves time.
+K|the limitation is that|Назовите ограничение метода.|The limitation is that it takes longer.|Describe the weakness of a simple solution.|The limitation is that it only works in small rooms.
+D|The device measures temperature.|Опишите назначение.|It's designed to measure temperature.|It removes small particles.|Объясните принцип.|It works by removing small particles.
+#36|Speaking Without a Script
+G|Retrieve familiar language spontaneously and develop connected speech without a prepared script.
+C|Without planning, speak about a place you would recommend to a visitor and why.
+A|A friend recently asked me why I enjoy living in my town. I hadn't prepared an answer, so I started with the simplest reason: most places are within walking distance. Then I mentioned the library and the park. I couldn't remember the name of one building, but I described it instead. By the end, I'd given a much fuller answer than I expected.
+Q|What was the first reason?|Most places are within walking distance.|What places were mentioned?|The library and the park.|What happened when a name was missing?|The speaker described the building.
+F|Draw on personal knowledge to talk about a place, an experience or a decision. Repeat the same message in a different order with no script.
+T|A visitor asks whether they should spend a day in your area. Recommend an activity, explain a limitation, and answer an unexpected question about transport.
+X|Talk for a short period about a habit you changed, why it changed and whether you would recommend the change.
+R|in my view|at first|what I remember most|the main point is|in other words|find the right words|keep going|make a difference
+D|I don't remember the name.|Продолжите мысль описанием.|I don't remember the name, but it's the building next to the station.|The place is convenient.|Добавьте контраст и причину.|It's convenient, although it can be noisy because it's near the main road.
+#37|Listen, Summarize and Respond
+G|Extract key claims from a spoken text, summarise faithfully and respond independently.
+C|Explain the difference between repeating someone's words and summarising their argument.
+A|Our local library is considering reducing the number of printed newspapers and using the savings to offer more digital subscriptions. Supporters say digital access is more flexible and reaches people who can't visit in person. Critics argue that some older readers rely on printed copies and may find digital services difficult to use. The proposal is still being discussed. One possible compromise is to keep the most popular printed titles while expanding digital access gradually.
+Q|What change is proposed?|Reduce printed newspapers and expand digital subscriptions.|What is the main concern?|Some readers rely on print and may struggle with digital access.|What compromise is suggested?|Keep popular print titles while gradually expanding digital access.
+F|Summarise the library proposal in your own words, then give your reaction. Repeat, keeping the summary separate from your opinion.
+T|A colleague argues that a company should replace in-person training with online training. Explain what their argument might be, identify a limitation and ask for evidence.
+X|Listen to the new short proposal in the final assessment and summarise the recommendation, a concern and your own response.
+R|some people argue that|others point out that|that said|as a consequence|it remains unclear|to sum up|a balanced approach|the issue is whether
+D|The speaker supports the proposal.|Добавьте нейтральное изложение аргумента.|The speaker supports the proposal because it could save money.|I disagree with the speaker.|Уточните, с какой частью аргумента согласны.|I agree with the aim, but I'm not sure the method is practical.
+#38|Extended Conversation
+G|Sustain a multi-turn exchange, ask relevant follow-ups and negotiate a shared outcome.
+C|Start a conversation about a weekend event. Ask about interests, budget and availability without planning a script.
+A|Two friends wanted to organise a small weekend gathering. One preferred an outdoor picnic, while the other was concerned about the weather. They discussed an indoor alternative and agreed to decide on Friday. When they realised a third friend could only come in the afternoon, they adjusted the time. The important thing was that both friends explained their preferences and listened to each other.
+Q|What were the two initial preferences or concerns?|An outdoor picnic and concern about the weather.|When would they decide?|Friday.|Why change the time?|A third friend was only free in the afternoon.
+F|Explain a preference, respond to a disagreement and negotiate a compromise. Repeat with a different compromise.
+T|Plan a gathering with another person. Discuss location, price, timing and one unexpected constraint; agree on a next step.
+X|Discuss a new course schedule with a partner. Respond to objections, clarify a condition, suggest an alternative and summarise what has been agreed.
+R|could you tell me|tell me more about|I can see your point|I'm not sure I agree|what do you mean|how about|agree on|wrap up
+D|I prefer Saturday.|Спросите о предпочтении собеседника.|I prefer Saturday. What about you?|We can't meet outdoors.|Предложите компромисс.|How about meeting indoors instead?
+#39|English After German
+G|Compare English production before and after a brief German task and apply recovery strategies.
+C|In English, describe how you organise an ordinary weekday. Give three actions and one reason.
+A|When I move between languages, I sometimes notice that the first word I think of is not the English one. I've found that it helps to begin with a familiar phrase and concentrate on the message. If I get stuck, I paraphrase rather than stopping completely. Later, I check the word I was looking for. This doesn't remove every difficulty, but it helps me stay in the conversation.
+Q|What sometimes comes to mind first?|A word from another language.|What strategy helps the speaker start?|A familiar phrase and focusing on the message.|What happens after a lexical block?|They paraphrase and check the word later.
+F|Tell a short English story using familiar phrases. Repeat it with another opening and observe the effort required.
+T|Follow the two English tasks and brief German task in the switching block. Record comparable samples if possible.
+X|Explain in English how you would organise a busy weekend and how you would deal with an unexpected change.
+R|switch back to|come to mind|find the right words|get started|keep going|get stuck|let me put it another way|the word I'm looking for
+D|The German word came to mind first.|Перейдите к английскому описанию понятия.|The word I'm looking for is a tool used to open bottles.|I forgot the expression.|Продолжите мысль проще.|Let me put it another way: I need more time.
+#40|Final Reactivation Assessment
+G|Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level.
+C|Introduce yourself to a new international group. Describe your current activities, interests and a goal. Record the first attempt if possible.
+A|A community centre is planning a weekend event for adults who want to learn new skills. The organisers would like to offer both practical workshops and informal discussion groups. Their main challenge is finding rooms large enough for everyone. They may ask participants to book in advance. If the event goes well, they hope to organise similar activities during the year.
+Q|Who is the event for?|Adults who want to learn new skills.|What is the main challenge?|Finding large enough rooms.|What might participants need to do?|Book in advance.
+F|Tell an unfamiliar story about a plan that changed, what caused the change and how you responded. Use the first attempt for comparison, then repeat for practice only.
+T|Complete the independent oral questions, a new problem-solving scenario and a word-recovery task. Do not use the external AI or view models before first attempts.
+X|A visitor needs to get to an event, but their transport is cancelled. Explain the situation, suggest two alternatives, ask a clarifying question and agree on a next step.
+R|live in|be interested in|get a message|take a break|there is|make a decision|used to do|if I've understood correctly|in my view|take into account|find the right words|could you
+D|We planned to leave at six.|Explain what changed and why.|We planned to leave at six, but the train was cancelled.|I don't remember the exact word.|Continue using a description.|I don't remember the exact word, but it's something you use to keep food cold.

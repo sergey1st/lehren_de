@@ -1,0 +1,21 @@
+{
+  "kind": "module",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M05",
+  "title": "Express Complex Thoughts",
+  "outcomes": [
+    "State a position, qualify it and support it with reasons and examples.",
+    "Distinguish causes, consequences, purposes and conditions in explanations.",
+    "Compare several alternatives using criteria, trade-offs and recommendations.",
+    "Discuss realistic conditions, hypothetical alternatives and past counterfactuals.",
+    "Summarise an argument, evaluate evidence and present a qualified conclusion."
+  ],
+  "lessonIds": [
+    "ER-M05-L21",
+    "ER-M05-L22",
+    "ER-M05-L23",
+    "ER-M05-L24",
+    "ER-M05-L25"
+  ]
+}

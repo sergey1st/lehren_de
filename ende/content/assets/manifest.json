@@ -1,0 +1,1497 @@
+{
+  "kind": "assets",
+  "schemaVersion": "1.1.0",
+  "revision": 184,
+  "entries": [
+    {
+      "id": "AU-L01-01",
+      "kind": "audio",
+      "path": "media/audio/M01/L01/au-l01-01.mp3",
+      "transcript": "Hi, I'm Alex. I live in a small town in Germany. I work in IT, and I'm learning German at the moment. In my free time, I enjoy reading and going for walks. I'm also interested in history. I'd like to speak English more often because I don't use it much these days.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L01-02",
+      "kind": "audio",
+      "path": "media/audio/M01/L01/au-l01-02.mp3",
+      "transcript": "Hi! Could you tell me a little about yourself?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L01-03",
+      "kind": "audio",
+      "path": "media/audio/M01/L01/au-l01-03.mp3",
+      "transcript": "What do you do?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L01-04",
+      "kind": "audio",
+      "path": "media/audio/M01/L01/au-l01-04.mp3",
+      "transcript": "What languages do you speak?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L01-05",
+      "kind": "audio",
+      "path": "media/audio/M01/L01/au-l01-05.mp3",
+      "transcript": "What do you enjoy doing in your free time?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L01-06",
+      "kind": "audio",
+      "path": "media/audio/M01/L01/au-l01-06.mp3",
+      "transcript": "Why would you like to use English more often?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "IM-L03-01",
+      "kind": "image",
+      "path": "media/images/M01/L03/im-l03-01.svg",
+      "alt": "Living room: sofa, window, plant, table, cup, rug and lamp.",
+      "rights": "Original schematic illustration created for this course."
+    },
+    {
+      "id": "IM-L26-01",
+      "kind": "image",
+      "path": "media/images/M06/L26/im-l26-01.svg",
+      "alt": "Portable rectangular battery with cable and connection ports.",
+      "rights": "Original schematic illustration created for this course."
+    },
+    {
+      "id": "IM-L40-01",
+      "kind": "image",
+      "path": "media/images/M08/L40/im-l40-01.svg",
+      "alt": "A folding umbrella with a curved handle.",
+      "rights": "Original schematic illustration created for this course."
+    },
+    {
+      "id": "AU-L02-01",
+      "kind": "audio",
+      "path": "media/audio/M01/L02/au-l02-01.mp3",
+      "transcript": "On weekdays, I usually get up at seven. I have breakfast and get ready for work. I work from home most days, so I don't have to travel to the office. I take a short break in the afternoon. After work, I go for a walk or spend some time reading. My weekends are quite different because I don't follow a fixed routine.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L02-02",
+      "kind": "audio",
+      "path": "media/audio/M01/L02/au-l02-02.mp3",
+      "transcript": "How is your evening different on a working day?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L02-03",
+      "kind": "audio",
+      "path": "media/audio/M01/L02/au-l02-03.mp3",
+      "transcript": "What do you do when you have an unexpected free hour?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L03-01",
+      "kind": "audio",
+      "path": "media/audio/M01/L03/au-l03-01.mp3",
+      "transcript": "There's a small park near my home. There are several large trees and a path around the park. In the middle, there's a little pond. I often go there after work because it's quiet and peaceful. At weekends, you can see families, people walking their dogs and children playing.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L03-02",
+      "kind": "audio",
+      "path": "media/audio/M01/L03/au-l03-02.mp3",
+      "transcript": "Where would you put a chair in a small room?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L03-03",
+      "kind": "audio",
+      "path": "media/audio/M01/L03/au-l03-03.mp3",
+      "transcript": "How would you describe an object whose name you forgot?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L04-01",
+      "kind": "audio",
+      "path": "media/audio/M01/L04/au-l04-01.mp3",
+      "transcript": "I'd like to take a few days off next month. I need to speak to my manager first because we have a lot of work at the moment. I'd rather travel by train than drive. I can't decide where to go yet, but I'd prefer to stay somewhere quiet. If I can get Friday off, I'll leave on Thursday evening.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L04-02",
+      "kind": "audio",
+      "path": "media/audio/M01/L04/au-l04-02.mp3",
+      "transcript": "We can offer Tuesday or Friday. Which would you prefer?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L04-03",
+      "kind": "audio",
+      "path": "media/audio/M01/L04/au-l04-03.mp3",
+      "transcript": "The drink you want is unavailable. What would you like instead?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L04-10",
+      "kind": "audio",
+      "path": "media/audio/M01/L04/au-l04-10.mp3",
+      "transcript": "We can move your appointment to Thursday morning. Does that suit you?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L04-11",
+      "kind": "audio",
+      "path": "media/audio/M01/L04/au-l04-11.mp3",
+      "transcript": "Great. Would you prefer nine or eleven?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L04-12",
+      "kind": "audio",
+      "path": "media/audio/M01/L04/au-l04-12.mp3",
+      "transcript": "What other day and time would suit you?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L04-13",
+      "kind": "audio",
+      "path": "media/audio/M01/L04/au-l04-13.mp3",
+      "transcript": "Before I change the booking, could you confirm why you need to move it?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-01",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-01.mp3",
+      "transcript": "Emma: Hi, I'm Emma. I don't think we've met before. Daniel: Nice to meet you. I'm Daniel. Emma: Do you live near here? Daniel: Yes, about ten minutes away. What about you? Emma: A little further away. What do you do? Daniel: I work in IT, but I'm also interested in photography. Emma: Really? What kind of photography do you enjoy? Daniel: Mostly landscapes. I spend a lot of time outdoors at weekends. Emma: That's interesting. I'd like to try that sometime.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-SoniaNeural, en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-02",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-02.mp3",
+      "transcript": "Tell me a little about your background.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-03",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-03.mp3",
+      "transcript": "What does a normal evening look like for you?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-04",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-04.mp3",
+      "transcript": "Could you describe the area where you live?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-05",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-05.mp3",
+      "transcript": "If you had a free afternoon, what would you like to do?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-06",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-06.mp3",
+      "transcript": "Is there anything you would like to ask me?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-10",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-10.mp3",
+      "transcript": "Do you work, study or do something else at the moment?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-11",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-11.mp3",
+      "transcript": "What kind of work do you do?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-12",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-12.mp3",
+      "transcript": "What are your main activities these days?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L05-13",
+      "kind": "audio",
+      "path": "media/audio/M01/L05/au-l05-13.mp3",
+      "transcript": "And what do you enjoy doing outside your usual activities? Ask me something as well.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L06-01",
+      "kind": "audio",
+      "path": "media/audio/M02/L06/au-l06-01.mp3",
+      "transcript": "I had a busy morning. I got a message from a client, made a quick phone call and did some research. Then I took a break. A colleague gave me some useful advice, so I made a list of the next steps. I got back to the client before lunch. It helped me stay organised.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L06-02",
+      "kind": "audio",
+      "path": "media/audio/M02/L06/au-l06-02.mp3",
+      "transcript": "What do you do when a client sends an unclear message?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L06-03",
+      "kind": "audio",
+      "path": "media/audio/M02/L06/au-l06-03.mp3",
+      "transcript": "How do you prepare before making an important call?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L07-01",
+      "kind": "audio",
+      "path": "media/audio/M02/L07/au-l07-01.mp3",
+      "transcript": "Before we move into the new flat, we have to sign the contract and arrange the internet connection. We don't need to buy a sofa yet because there's one we can borrow. We should check the heating before winter. We mustn't leave the keys with a stranger. I hope to get everything sorted by Friday.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L07-02",
+      "kind": "audio",
+      "path": "media/audio/M02/L07/au-l07-02.mp3",
+      "transcript": "Which preparations are essential and which can wait?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L07-03",
+      "kind": "audio",
+      "path": "media/audio/M02/L07/au-l07-03.mp3",
+      "transcript": "What advice would you give someone starting tomorrow?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L08-01",
+      "kind": "audio",
+      "path": "media/audio/M02/L08/au-l08-01.mp3",
+      "transcript": "Our printer stopped working just before a deadline. At first, I thought it had run out of paper, but that wasn't the problem. It turned out that the cable was loose. I plugged it in again, and the printer started working. Next time, I'll check the simple things first instead of spending ages looking for a complicated solution.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L08-02",
+      "kind": "audio",
+      "path": "media/audio/M02/L08/au-l08-02.mp3",
+      "transcript": "The printer still does not work. What would you check next?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L08-03",
+      "kind": "audio",
+      "path": "media/audio/M02/L08/au-l08-03.mp3",
+      "transcript": "What if your first solution fails?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L09-01",
+      "kind": "audio",
+      "path": "media/audio/M02/L09/au-l09-01.mp3",
+      "transcript": "I couldn't decide whether to rent a car or take the train. I weighed the pros and cons: the car was more flexible, but the train was cheaper. I also had to take parking costs into account. In the end, I chose the train. If the schedule changes, I might change my mind.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L09-02",
+      "kind": "audio",
+      "path": "media/audio/M02/L09/au-l09-02.mp3",
+      "transcript": "What if your preferred option becomes twice as expensive?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L09-03",
+      "kind": "audio",
+      "path": "media/audio/M02/L09/au-l09-03.mp3",
+      "transcript": "Which factor matters most to you, and why?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L10-01",
+      "kind": "audio",
+      "path": "media/audio/M02/L10/au-l10-01.mp3",
+      "transcript": "Before the workshop, I put the documents in a folder and kept a copy on my laptop. I asked Jo to bring a projector. We couldn't find the right cable at first, so I left a message with reception. Eventually, someone picked it up from another room. We set everything up ten minutes before the guests arrived.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L10-02",
+      "kind": "audio",
+      "path": "media/audio/M02/L10/au-l10-02.mp3",
+      "transcript": "Where should I leave the documents?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L10-03",
+      "kind": "audio",
+      "path": "media/audio/M02/L10/au-l10-03.mp3",
+      "transcript": "What should I do if I cannot find the key?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L11-01",
+      "kind": "audio",
+      "path": "media/audio/M03/L11/au-l11-01.mp3",
+      "transcript": "Yesterday I was walking home when I noticed a wallet on the pavement. I picked it up and looked for an ID card. While I was checking it, a woman came back looking worried. It was hers. I gave it back, and she thanked me. I carried on walking and got home a little later than usual.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L11-02",
+      "kind": "audio",
+      "path": "media/audio/M03/L11/au-l11-02.mp3",
+      "transcript": "What were you doing just before the unexpected event?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L11-03",
+      "kind": "audio",
+      "path": "media/audio/M03/L11/au-l11-03.mp3",
+      "transcript": "What happened immediately afterwards?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L12-01",
+      "kind": "audio",
+      "path": "media/audio/M03/L12/au-l12-01.mp3",
+      "transcript": "I used to commute every day, but things have changed since I moved. I've been working from home for two years. I've become more organised, and I've had more time for my family. I still miss seeing my colleagues in person, though. Last year, I started going to a shared office once a week, and that has made a real difference.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L12-02",
+      "kind": "audio",
+      "path": "media/audio/M03/L12/au-l12-02.mp3",
+      "transcript": "What do you miss about your earlier routine?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L12-03",
+      "kind": "audio",
+      "path": "media/audio/M03/L12/au-l12-03.mp3",
+      "transcript": "How long have you had your current routine?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L13-01",
+      "kind": "audio",
+      "path": "media/audio/M03/L13/au-l13-01.mp3",
+      "transcript": "I've never been to Australia, but I've travelled to several European countries. One of my favourite trips was to Scotland in 2019. I'd never seen such dramatic scenery before. We spent a week walking and staying in small villages. What I remember most is how friendly everyone was. I'd love to go back one day.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L13-02",
+      "kind": "audio",
+      "path": "media/audio/M03/L13/au-l13-02.mp3",
+      "transcript": "Have you ever tried something that surprised you?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L13-03",
+      "kind": "audio",
+      "path": "media/audio/M03/L13/au-l13-03.mp3",
+      "transcript": "When did it happen and what did you learn?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L14-01",
+      "kind": "audio",
+      "path": "media/audio/M03/L14/au-l14-01.mp3",
+      "transcript": "I'm meeting an old friend on Saturday. We're going to visit a museum if the weather is bad. I think it'll be crowded, so I'll book tickets in advance. I'm hoping to spend some time outdoors as well, but I haven't made any firm plans for Sunday. I might just stay home and rest.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L14-02",
+      "kind": "audio",
+      "path": "media/audio/M03/L14/au-l14-02.mp3",
+      "transcript": "What will you do if your plan changes?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L14-03",
+      "kind": "audio",
+      "path": "media/audio/M03/L14/au-l14-03.mp3",
+      "transcript": "Which arrangements have you already made?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L15-01",
+      "kind": "audio",
+      "path": "media/audio/M03/L15/au-l15-01.mp3",
+      "transcript": "A few months ago, I organised a small surprise party for a friend. Everything seemed fine until I realised I'd given one guest the wrong address. By the time I noticed, they were already on their way. Fortunately, I managed to call them before they got too far. In the end, everyone arrived, and my friend had no idea what had happened. Looking back, I should have checked the message twice.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L15-02",
+      "kind": "audio",
+      "path": "media/audio/M03/L15/au-l15-02.mp3",
+      "transcript": "What was the turning point in the story?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L15-03",
+      "kind": "audio",
+      "path": "media/audio/M03/L15/au-l15-03.mp3",
+      "transcript": "What would you do differently next time?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L16-01",
+      "kind": "audio",
+      "path": "media/audio/M04/L16/au-l16-01.mp3",
+      "transcript": "When I joined a new team, I didn't know who was responsible for what. I asked my colleague how the team was organised, who I should contact about technical problems and whether we had regular meetings. She explained the basics, and I asked a few follow-up questions. I felt much more comfortable after that.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L16-02",
+      "kind": "audio",
+      "path": "media/audio/M04/L16/au-l16-02.mp3",
+      "transcript": "I work flexible hours. Ask me a question about that.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L16-03",
+      "kind": "audio",
+      "path": "media/audio/M04/L16/au-l16-03.mp3",
+      "transcript": "The course starts soon. Ask me politely for the exact date.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L16-10",
+      "kind": "audio",
+      "path": "media/audio/M04/L16/au-l16-10.mp3",
+      "transcript": "We offer two different courses. What would you like to know first?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L16-11",
+      "kind": "audio",
+      "path": "media/audio/M04/L16/au-l16-11.mp3",
+      "transcript": "The evening group meets twice a week. What else would you like to know?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L16-12",
+      "kind": "audio",
+      "path": "media/audio/M04/L16/au-l16-12.mp3",
+      "transcript": "The course includes practice in small groups. What else would you like to know?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L16-13",
+      "kind": "audio",
+      "path": "media/audio/M04/L16/au-l16-13.mp3",
+      "transcript": "Is there anything else you need to check before you decide?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L17-01",
+      "kind": "audio",
+      "path": "media/audio/M04/L17/au-l17-01.mp3",
+      "transcript": "I met someone at a photography exhibition who had just returned from Iceland. Instead of asking question after question, I told her about a trip I'd taken. She asked what I liked about it, and we discovered that we both enjoyed walking in remote places. The conversation moved naturally from travel to hobbies and then to work.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L17-02",
+      "kind": "audio",
+      "path": "media/audio/M04/L17/au-l17-02.mp3",
+      "transcript": "I have just returned from a hiking trip.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L17-03",
+      "kind": "audio",
+      "path": "media/audio/M04/L17/au-l17-03.mp3",
+      "transcript": "I started a new hobby last month.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L17-10",
+      "kind": "audio",
+      "path": "media/audio/M04/L17/au-l17-10.mp3",
+      "transcript": "I have just started a new hobby. Would you like to guess what it is?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L17-11",
+      "kind": "audio",
+      "path": "media/audio/M04/L17/au-l17-11.mp3",
+      "transcript": "I have taken up pottery. What would you like to know about it?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L17-12",
+      "kind": "audio",
+      "path": "media/audio/M04/L17/au-l17-12.mp3",
+      "transcript": "That sounds interesting. How did you get into your hobby?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L17-13",
+      "kind": "audio",
+      "path": "media/audio/M04/L17/au-l17-13.mp3",
+      "transcript": "I usually practise at weekends. Tell me about your weekends and ask me a follow-up question.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L18-01",
+      "kind": "audio",
+      "path": "media/audio/M04/L18/au-l18-01.mp3",
+      "transcript": "During a call, I couldn't catch the name of the person I needed to contact. I asked the speaker to repeat it more slowly and spell the surname. Then I checked that I'd understood the email address correctly. Later, when she used an unfamiliar expression, I asked what she meant by it. We sorted everything out without switching languages.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L18-02",
+      "kind": "audio",
+      "path": "media/audio/M04/L18/au-l18-02.mp3",
+      "transcript": "The reference is B, seven, Q, nine.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L18-03",
+      "kind": "audio",
+      "path": "media/audio/M04/L18/au-l18-03.mp3",
+      "transcript": "Your booking is non-transferable.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L18-10",
+      "kind": "audio",
+      "path": "media/audio/M04/L18/au-l18-10.mp3",
+      "transcript": "Your booking can be moved, but it is non-transferable. Is that clear?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L18-11",
+      "kind": "audio",
+      "path": "media/audio/M04/L18/au-l18-11.mp3",
+      "transcript": "It means you cannot give the booking to someone else. Does that answer your question?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L18-12",
+      "kind": "audio",
+      "path": "media/audio/M04/L18/au-l18-12.mp3",
+      "transcript": "Yes, the booking must stay in your name. Would you like to check anything else?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L18-13",
+      "kind": "audio",
+      "path": "media/audio/M04/L18/au-l18-13.mp3",
+      "transcript": "The new reference is B, seven, Q, nine. Could you confirm that?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L19-01",
+      "kind": "audio",
+      "path": "media/audio/M04/L19/au-l19-01.mp3",
+      "transcript": "My colleague suggested moving our weekly meeting to Monday morning. I could see her point, because Fridays were often busy. However, I wasn't sure that Monday would work for everyone. I said I agreed with the idea of changing the time but suggested asking the team first. In the end, we chose Wednesday afternoon.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L19-02",
+      "kind": "audio",
+      "path": "media/audio/M04/L19/au-l19-02.mp3",
+      "transcript": "I think we should cancel the event altogether.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L19-03",
+      "kind": "audio",
+      "path": "media/audio/M04/L19/au-l19-03.mp3",
+      "transcript": "I have just passed my final exam.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L19-10",
+      "kind": "audio",
+      "path": "media/audio/M04/L19/au-l19-10.mp3",
+      "transcript": "I think we should move every meeting to Monday morning. What do you think?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L19-11",
+      "kind": "audio",
+      "path": "media/audio/M04/L19/au-l19-11.mp3",
+      "transcript": "Good. What benefit do you expect?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L19-12",
+      "kind": "audio",
+      "path": "media/audio/M04/L19/au-l19-12.mp3",
+      "transcript": "I see. What would work better for you?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L19-13",
+      "kind": "audio",
+      "path": "media/audio/M04/L19/au-l19-13.mp3",
+      "transcript": "How about asking the whole team before making a decision?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L20-01",
+      "kind": "audio",
+      "path": "media/audio/M04/L20/au-l20-01.mp3",
+      "transcript": "At a community meeting, someone asked me what would make our neighbourhood better. I hadn't prepared an answer, so I took a moment to think. I said we needed a safer place to cycle, then explained what I meant. Another person disagreed, and I asked why. We ended up discussing several ideas rather than arguing about one solution.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L20-02",
+      "kind": "audio",
+      "path": "media/audio/M04/L20/au-l20-02.mp3",
+      "transcript": "Why do you think your idea would help everyone?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L20-03",
+      "kind": "audio",
+      "path": "media/audio/M04/L20/au-l20-03.mp3",
+      "transcript": "What exactly do you mean by that?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L20-04",
+      "kind": "audio",
+      "path": "media/audio/M04/L20/au-l20-04.mp3",
+      "transcript": "Can we agree on something practical for next week?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L20-10",
+      "kind": "audio",
+      "path": "media/audio/M04/L20/au-l20-10.mp3",
+      "transcript": "Our neighbourhood needs an improvement. Would you prioritise transport or public spaces?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L20-11",
+      "kind": "audio",
+      "path": "media/audio/M04/L20/au-l20-11.mp3",
+      "transcript": "What transport problem should we solve first?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L20-12",
+      "kind": "audio",
+      "path": "media/audio/M04/L20/au-l20-12.mp3",
+      "transcript": "What kind of public space would you improve?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L20-13",
+      "kind": "audio",
+      "path": "media/audio/M04/L20/au-l20-13.mp3",
+      "transcript": "Some residents disagree. What could we do that would help both groups?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L21-01",
+      "kind": "audio",
+      "path": "media/audio/M05/L21/au-l21-01.mp3",
+      "transcript": "In my view, working from home can be useful, especially for tasks that require concentration. That said, I don't think it suits everyone. For instance, new employees may benefit from spending time with experienced colleagues. On the whole, I'd favour a flexible arrangement rather than a single rule for the entire company.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L21-02",
+      "kind": "audio",
+      "path": "media/audio/M05/L21/au-l21-02.mp3",
+      "transcript": "What is the strongest argument against your view?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L21-03",
+      "kind": "audio",
+      "path": "media/audio/M05/L21/au-l21-03.mp3",
+      "transcript": "Can you give a concrete example?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L22-01",
+      "kind": "audio",
+      "path": "media/audio/M05/L22/au-l22-01.mp3",
+      "transcript": "The library extended its opening hours because many visitors couldn't come during the day. As a result, more people began using the study rooms. However, the change also increased staffing costs. In order to keep the service affordable, the library introduced a booking system for evening sessions. This meant that staff could plan ahead more effectively.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L22-02",
+      "kind": "audio",
+      "path": "media/audio/M05/L22/au-l22-02.mp3",
+      "transcript": "What might be an unintended consequence?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L22-03",
+      "kind": "audio",
+      "path": "media/audio/M05/L22/au-l22-03.mp3",
+      "transcript": "What could prevent that problem?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L23-01",
+      "kind": "audio",
+      "path": "media/audio/M05/L23/au-l23-01.mp3",
+      "transcript": "The two flats are quite different. The first is closer to work and has more space, whereas the second is cheaper and better insulated. The main advantage of the second is the lower monthly cost. On the other hand, I'd spend longer commuting. For me, convenience is almost as important as price, so I'm leaning towards the first.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L23-02",
+      "kind": "audio",
+      "path": "media/audio/M05/L23/au-l23-02.mp3",
+      "transcript": "Which option would you choose if cost were not a problem?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L23-03",
+      "kind": "audio",
+      "path": "media/audio/M05/L23/au-l23-03.mp3",
+      "transcript": "Is the extra expense worth it? Why?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L24-01",
+      "kind": "audio",
+      "path": "media/audio/M05/L24/au-l24-01.mp3",
+      "transcript": "If our team gets the extra funding, we'll hire another person. If we had a larger budget, we could also improve our equipment. At the moment, neither is certain. If we'd planned the project more carefully last year, we might have avoided some of the delays. For now, we need a realistic backup plan.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L24-02",
+      "kind": "audio",
+      "path": "media/audio/M05/L24/au-l24-02.mp3",
+      "transcript": "What if the venue is unavailable tomorrow?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L24-03",
+      "kind": "audio",
+      "path": "media/audio/M05/L24/au-l24-03.mp3",
+      "transcript": "What would you change if you could start again?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L25-01",
+      "kind": "audio",
+      "path": "media/audio/M05/L25/au-l25-01.mp3",
+      "transcript": "Some people argue that restricting cars in city centres improves air quality and makes streets safer. Others point out that not everyone has access to reliable public transport. The issue is not simply whether cars are good or bad; it is how to provide realistic alternatives. A phased approach could reduce traffic while giving residents time to adjust. Whether it succeeds depends on the quality of those alternatives.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L25-02",
+      "kind": "audio",
+      "path": "media/audio/M05/L25/au-l25-02.mp3",
+      "transcript": "What evidence would change your mind?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L25-03",
+      "kind": "audio",
+      "path": "media/audio/M05/L25/au-l25-03.mp3",
+      "transcript": "What is a reasonable compromise?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L26-01",
+      "kind": "audio",
+      "path": "media/audio/M06/L26/au-l26-01.mp3",
+      "transcript": "During a conversation, I couldn't remember the word for the device that lets you connect several plugs to one socket. Instead of stopping, I described what it does. My colleague understood and suggested the word extension lead. I repeated it in a new sentence later. The important thing was that the conversation continued even before I found the exact word.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L26-02",
+      "kind": "audio",
+      "path": "media/audio/M06/L26/au-l26-02.mp3",
+      "transcript": "Describe a thing you use to carry several books. Do not name it.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L26-03",
+      "kind": "audio",
+      "path": "media/audio/M06/L26/au-l26-03.mp3",
+      "transcript": "What do you mean by a flexible schedule?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L27-01",
+      "kind": "audio",
+      "path": "media/audio/M06/L27/au-l27-01.mp3",
+      "transcript": "I have an appointment with my doctor next week. I received a message about it yesterday, but I need to check the exact time. I'm currently working on a new project, so my schedule is quite full. I hope the appointment doesn't take too long. Afterwards, I'll take a photo of the document and keep a copy for my records.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L27-02",
+      "kind": "audio",
+      "path": "media/audio/M06/L27/au-l27-02.mp3",
+      "transcript": "When is your next appointment and what do you need to bring?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L27-03",
+      "kind": "audio",
+      "path": "media/audio/M06/L27/au-l27-03.mp3",
+      "transcript": "What did you receive yesterday?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L28-01",
+      "kind": "audio",
+      "path": "media/audio/M06/L28/au-l28-01.mp3",
+      "transcript": "Yesterday I had a very busy day. In the morning, I received a call from a colleague who needed help. Because the meeting was starting soon, I sent her the documents immediately. I didn't know whether she had enough time to read them, so I asked if she wanted a summary. Fortunately, everything went well.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L28-02",
+      "kind": "audio",
+      "path": "media/audio/M06/L28/au-l28-02.mp3",
+      "transcript": "Can you tell me where the meeting takes place?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L28-03",
+      "kind": "audio",
+      "path": "media/audio/M06/L28/au-l28-03.mp3",
+      "transcript": "What did you do yesterday morning?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L29-01",
+      "kind": "audio",
+      "path": "media/audio/M06/L29/au-l29-01.mp3",
+      "transcript": "I work in a small office, but I'm working from home this week because the building is being repaired. I've been with the company since 2018. Yesterday, I sent a report to a colleague, and she's already replied. I have to finish a new version by Friday. If I have time, I'll check it again before sending it.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L29-02",
+      "kind": "audio",
+      "path": "media/audio/M06/L29/au-l29-02.mp3",
+      "transcript": "How long have you been working on this?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L29-03",
+      "kind": "audio",
+      "path": "media/audio/M06/L29/au-l29-03.mp3",
+      "transcript": "What is being done at the moment?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L30-01",
+      "kind": "audio",
+      "path": "media/audio/M06/L30/au-l30-01.mp3",
+      "transcript": "When I switch from another language back to English, I sometimes need a few moments to find the right expressions. I start with a simple sentence, then add a detail. If a word from another language comes to mind, I try to describe the idea in English instead. Once I've got started, it usually becomes easier to keep going.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L30-02",
+      "kind": "audio",
+      "path": "media/audio/M06/L30/au-l30-02.mp3",
+      "transcript": "What do you do when an English word does not come to mind?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L30-03",
+      "kind": "audio",
+      "path": "media/audio/M06/L30/au-l30-03.mp3",
+      "transcript": "Can you explain that in simpler words?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L31-01",
+      "kind": "audio",
+      "path": "media/audio/M07/L31/au-l31-01.mp3",
+      "transcript": "Our flight was delayed, and we were worried about missing our connection. At the information desk, I explained the situation and asked whether we could be put on a later flight. The agent checked our booking and offered an alternative. We had to wait for three hours, but at least we knew how we were going to get to our destination.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L31-02",
+      "kind": "audio",
+      "path": "media/audio/M07/L31/au-l31-02.mp3",
+      "transcript": "Your train is cancelled. Do you need to reach a particular place by a certain time?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L31-03",
+      "kind": "audio",
+      "path": "media/audio/M07/L31/au-l31-03.mp3",
+      "transcript": "We can offer a later connection. Does that work for you?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L31-10",
+      "kind": "audio",
+      "path": "media/audio/M07/L31/au-l31-10.mp3",
+      "transcript": "Your train has been cancelled. We can offer a bus or a later train. Which would you prefer?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L31-11",
+      "kind": "audio",
+      "path": "media/audio/M07/L31/au-l31-11.mp3",
+      "transcript": "The bus leaves in twenty minutes. What do you need to check?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L31-12",
+      "kind": "audio",
+      "path": "media/audio/M07/L31/au-l31-12.mp3",
+      "transcript": "The next train leaves in two hours. Would that cause a problem?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L31-13",
+      "kind": "audio",
+      "path": "media/audio/M07/L31/au-l31-13.mp3",
+      "transcript": "Can you confirm when you expect to reach your destination?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L32-01",
+      "kind": "audio",
+      "path": "media/audio/M07/L32/au-l32-01.mp3",
+      "transcript": "I'm responsible for coordinating a small project. At the moment, we're reviewing feedback from our users. We've completed the first draft, but we're still waiting for a few details. The main challenge is staying within the deadline. I'll follow up with the team tomorrow and send a short update once we've agreed on the next steps.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L32-02",
+      "kind": "audio",
+      "path": "media/audio/M07/L32/au-l32-02.mp3",
+      "transcript": "What is the current status of your project?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L32-03",
+      "kind": "audio",
+      "path": "media/audio/M07/L32/au-l32-03.mp3",
+      "transcript": "Who will take over when you are away?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L33-01",
+      "kind": "audio",
+      "path": "media/audio/M07/L33/au-l33-01.mp3",
+      "transcript": "At today's meeting, we started by reviewing the agenda. I raised a concern about the proposed deadline, and a colleague suggested splitting the work into two stages. After a brief discussion, we agreed to finish the first stage next week. Before we wrapped up, I summarised the decisions and checked who would be responsible for each action.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L33-02",
+      "kind": "audio",
+      "path": "media/audio/M07/L33/au-l33-02.mp3",
+      "transcript": "Could you summarise what we have agreed?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L33-03",
+      "kind": "audio",
+      "path": "media/audio/M07/L33/au-l33-03.mp3",
+      "transcript": "Who will be responsible for the next action?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L33-10",
+      "kind": "audio",
+      "path": "media/audio/M07/L33/au-l33-10.mp3",
+      "transcript": "We have five minutes left. Should we discuss the budget or the deadline first?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L33-11",
+      "kind": "audio",
+      "path": "media/audio/M07/L33/au-l33-11.mp3",
+      "transcript": "What budget question is most urgent?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L33-12",
+      "kind": "audio",
+      "path": "media/audio/M07/L33/au-l33-12.mp3",
+      "transcript": "What deadline problem should we address?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L33-13",
+      "kind": "audio",
+      "path": "media/audio/M07/L33/au-l33-13.mp3",
+      "transcript": "Could you summarise our decision and say who will take the next action?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L34-01",
+      "kind": "audio",
+      "path": "media/audio/M07/L34/au-l34-01.mp3",
+      "transcript": "I was on a video call when the sound started cutting out. I asked the other person to repeat the last sentence and suggested switching off our cameras. The connection improved, so we carried on. Before ending the call, I confirmed the next meeting time and offered to send a written summary. That way, we both knew what had been agreed.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L34-02",
+      "kind": "audio",
+      "path": "media/audio/M07/L34/au-l34-02.mp3",
+      "transcript": "Sorry, I cannot hear you clearly.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L34-03",
+      "kind": "audio",
+      "path": "media/audio/M07/L34/au-l34-03.mp3",
+      "transcript": "Your reference number is nine, four, six, two.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L34-10",
+      "kind": "audio",
+      "path": "media/audio/M07/L34/au-l34-10.mp3",
+      "transcript": "Sorry, the sound is cutting out. Shall we continue without video?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L34-11",
+      "kind": "audio",
+      "path": "media/audio/M07/L34/au-l34-11.mp3",
+      "transcript": "That sounds better. Could you repeat the last detail?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L34-12",
+      "kind": "audio",
+      "path": "media/audio/M07/L34/au-l34-12.mp3",
+      "transcript": "All right. When should we try again?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L34-13",
+      "kind": "audio",
+      "path": "media/audio/M07/L34/au-l34-13.mp3",
+      "transcript": "Before we finish, could you confirm the reference number: nine, four, six, two?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L35-01",
+      "kind": "audio",
+      "path": "media/audio/M07/L35/au-l35-01.mp3",
+      "transcript": "I enjoy repairing bicycles. When I explain a repair to a beginner, I start by describing the problem rather than using technical terms. For example, if the gears don't change smoothly, I explain how the cable moves the mechanism. Then I demonstrate the adjustment step by step. If the person is still unsure, I use an analogy. The goal is to make the idea understandable, not to show how much vocabulary I know.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L35-02",
+      "kind": "audio",
+      "path": "media/audio/M07/L35/au-l35-02.mp3",
+      "transcript": "What does that term mean to a beginner?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L35-03",
+      "kind": "audio",
+      "path": "media/audio/M07/L35/au-l35-03.mp3",
+      "transcript": "What is one limitation of your approach?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L36-01",
+      "kind": "audio",
+      "path": "media/audio/M08/L36/au-l36-01.mp3",
+      "transcript": "A friend recently asked me why I enjoy living in my town. I hadn't prepared an answer, so I started with the simplest reason: most places are within walking distance. Then I mentioned the library and the park. I couldn't remember the name of one building, but I described it instead. By the end, I'd given a much fuller answer than I expected.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L36-02",
+      "kind": "audio",
+      "path": "media/audio/M08/L36/au-l36-02.mp3",
+      "transcript": "Why would you recommend that to someone else?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L36-03",
+      "kind": "audio",
+      "path": "media/audio/M08/L36/au-l36-03.mp3",
+      "transcript": "What would you change about your recommendation in winter?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L37-01",
+      "kind": "audio",
+      "path": "media/audio/M08/L37/au-l37-01.mp3",
+      "transcript": "Our local library is considering reducing the number of printed newspapers and using the savings to offer more digital subscriptions. Supporters say digital access is more flexible and reaches people who can't visit in person. Critics argue that some older readers rely on printed copies and may find digital services difficult to use. The proposal is still being discussed. One possible compromise is to keep the most popular printed titles while expanding digital access gradually.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L37-02",
+      "kind": "audio",
+      "path": "media/audio/M08/L37/au-l37-02.mp3",
+      "transcript": "What is the main claim of the speaker?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L37-03",
+      "kind": "audio",
+      "path": "media/audio/M08/L37/au-l37-03.mp3",
+      "transcript": "What do you think about the proposed compromise?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L37-20",
+      "kind": "audio",
+      "path": "media/audio/M08/L37/au-l37-20.mp3",
+      "transcript": "A community centre wants to introduce morning classes for adults. Supporters say the rooms are empty in the mornings. Others worry that working people will be excluded. The centre is considering a trial with both morning and evening sessions.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L38-01",
+      "kind": "audio",
+      "path": "media/audio/M08/L38/au-l38-01.mp3",
+      "transcript": "Two friends wanted to organise a small weekend gathering. One preferred an outdoor picnic, while the other was concerned about the weather. They discussed an indoor alternative and agreed to decide on Friday. When they realised a third friend could only come in the afternoon, they adjusted the time. The important thing was that both friends explained their preferences and listened to each other.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L38-02",
+      "kind": "audio",
+      "path": "media/audio/M08/L38/au-l38-02.mp3",
+      "transcript": "I can only attend after three. What could we change?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L38-03",
+      "kind": "audio",
+      "path": "media/audio/M08/L38/au-l38-03.mp3",
+      "transcript": "Are we agreed on the next step?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L38-10",
+      "kind": "audio",
+      "path": "media/audio/M08/L38/au-l38-10.mp3",
+      "transcript": "We could hold the gathering outside or book a small room. What would you prefer?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L38-11",
+      "kind": "audio",
+      "path": "media/audio/M08/L38/au-l38-11.mp3",
+      "transcript": "What should we do if it rains?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L38-12",
+      "kind": "audio",
+      "path": "media/audio/M08/L38/au-l38-12.mp3",
+      "transcript": "The room costs more than we expected. How could we manage that?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L38-13",
+      "kind": "audio",
+      "path": "media/audio/M08/L38/au-l38-13.mp3",
+      "transcript": "One guest can only arrive after three. How should we adjust the plan?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L39-01",
+      "kind": "audio",
+      "path": "media/audio/M08/L39/au-l39-01.mp3",
+      "transcript": "When I move between languages, I sometimes notice that the first word I think of is not the English one. I've found that it helps to begin with a familiar phrase and concentrate on the message. If I get stuck, I paraphrase rather than stopping completely. Later, I check the word I was looking for. This doesn't remove every difficulty, but it helps me stay in the conversation.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L39-02",
+      "kind": "audio",
+      "path": "media/audio/M08/L39/au-l39-02.mp3",
+      "transcript": "What helps you return to English after using German?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L39-03",
+      "kind": "audio",
+      "path": "media/audio/M08/L39/au-l39-03.mp3",
+      "transcript": "Can you explain your last idea another way?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L40-01",
+      "kind": "audio",
+      "path": "media/audio/M08/L40/au-l40-01.mp3",
+      "transcript": "A community centre is planning a weekend event for adults who want to learn new skills. The organisers would like to offer both practical workshops and informal discussion groups. Their main challenge is finding rooms large enough for everyone. They may ask participants to book in advance. If the event goes well, they hope to organise similar activities during the year.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L40-02",
+      "kind": "audio",
+      "path": "media/audio/M08/L40/au-l40-02.mp3",
+      "transcript": "Could you tell me what you are working on these days?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L40-03",
+      "kind": "audio",
+      "path": "media/audio/M08/L40/au-l40-03.mp3",
+      "transcript": "How has your daily life changed over the last few years?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L40-04",
+      "kind": "audio",
+      "path": "media/audio/M08/L40/au-l40-04.mp3",
+      "transcript": "What would you do if a planned visit had to be postponed?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L40-05",
+      "kind": "audio",
+      "path": "media/audio/M08/L40/au-l40-05.mp3",
+      "transcript": "Could you explain one advantage and one drawback of studying online?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L40-06",
+      "kind": "audio",
+      "path": "media/audio/M08/L40/au-l40-06.mp3",
+      "transcript": "What would you like to ask me about the event?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L00-01",
+      "kind": "audio",
+      "path": "media/audio/M00/L00/au-l00-01.mp3",
+      "transcript": "A small local museum is starting a new evening programme for adults. Visitors will be able to join short guided tours and take part in practical activities. The museum wants to reach people who cannot come during normal opening hours. Places are limited, so the organisers ask visitors to reserve a place in advance. If the programme is popular, it may continue next year.",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L00-02",
+      "kind": "audio",
+      "path": "media/audio/M00/L00/au-l00-02.mp3",
+      "transcript": "What do you do in your free time?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L00-03",
+      "kind": "audio",
+      "path": "media/audio/M00/L00/au-l00-03.mp3",
+      "transcript": "What has changed in your life recently?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L00-04",
+      "kind": "audio",
+      "path": "media/audio/M00/L00/au-l00-04.mp3",
+      "transcript": "What would you do if you missed an appointment?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L00-05",
+      "kind": "audio",
+      "path": "media/audio/M00/L00/au-l00-05.mp3",
+      "transcript": "What are the advantages and disadvantages of learning in a group?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "AU-L00-06",
+      "kind": "audio",
+      "path": "media/audio/M00/L00/au-l00-06.mp3",
+      "transcript": "Is there anything you would like to ask me?",
+      "locale": "en-GB",
+      "rights": "Original course script; synthetic speech via Microsoft Edge Neural TTS (en-GB-RyanNeural, rate -7%). Verify service terms before publication."
+    },
+    {
+      "id": "IM-L02-01",
+      "kind": "image",
+      "path": "media/images/M01/L02/im-l02-01.svg",
+      "alt": "Three panels: morning breakfast and coffee; afternoon laptop; evening reading on a sofa.",
+      "rights": "Original schematic illustration created for this course."
+    },
+    {
+      "id": "IM-L03-02",
+      "kind": "image",
+      "path": "media/images/M01/L03/im-l03-02.svg",
+      "alt": "A small library with two bookshelves, a reading chair, a round table, a lamp and a window.",
+      "rights": "Original schematic illustration created for this course."
+    },
+    {
+      "id": "IM-L05-01",
+      "kind": "image",
+      "path": "media/images/M01/L05/im-l05-01.svg",
+      "alt": "A metal key with a round head and notched shaft.",
+      "rights": "Original schematic illustration created for this course."
+    }
+  ]
+}

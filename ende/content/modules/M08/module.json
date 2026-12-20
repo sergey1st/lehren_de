@@ -1,0 +1,21 @@
+{
+  "kind": "module",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M08",
+  "title": "Restore Spontaneous Speech",
+  "outcomes": [
+    "Retrieve familiar language spontaneously and develop connected speech without a prepared script.",
+    "Extract key claims from a spoken text, summarise faithfully and respond independently.",
+    "Sustain a multi-turn exchange, ask relevant follow-ups and negotiate a shared outcome.",
+    "Compare English production before and after a brief German task and apply recovery strategies.",
+    "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+  ],
+  "lessonIds": [
+    "ER-M08-L36",
+    "ER-M08-L37",
+    "ER-M08-L38",
+    "ER-M08-L39",
+    "ER-M08-L40"
+  ]
+}

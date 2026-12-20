@@ -1,0 +1,11 @@
+Selected: 10; to generate: 10; default voice: en-GB-RyanNeural; rate: -7%
+AU-L05-01 Emma: Hi, I'm Emma. I don't think we've met before. Daniel: Nice to meet you. I'm Daniel. Emma: Do you live near here? Daniel: Yes, about ten minutes away. What about you? Emma: A little further away. What do you do? Daniel: I work in IT, but I'm also interested in photography. Emma: Really? What kind of photography do you enjoy? Daniel: Mostly landscapes. I spend a lot of time outdoors at weekends. Emma: That's interesting. I'd like to try that sometime.
+AU-L05-02 Tell me a little about your background.
+AU-L05-03 What does a normal evening look like for you?
+AU-L05-04 Could you describe the area where you live?
+AU-L05-05 If you had a free afternoon, what would you like to do?
+AU-L05-06 Is there anything you would like to ask me?
+AU-L05-10 Do you work, study or do something else at the moment?
+AU-L05-11 What kind of work do you do?
+AU-L05-12 What are your main activities these days?
+AU-L05-13 And what do you enjoy doing outside your usual activities? Ask me something as well.

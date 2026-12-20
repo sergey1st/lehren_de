@@ -1,0 +1,21 @@
+{
+  "kind": "module",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M06",
+  "title": "Regain Language Control",
+  "outcomes": [
+    "Use paraphrase, description and examples to maintain speech during lexical blocks.",
+    "Retrieve English equivalents of common German-triggered false friends and collocations.",
+    "Recover English declarative, question and subordinate-clause word order.",
+    "Restore tense, aspect, articles and modal constructions through productive contrast.",
+    "Re-enter English after a brief German task and use repair strategies without judging all errors as interference."
+  ],
+  "lessonIds": [
+    "ER-M06-L26",
+    "ER-M06-L27",
+    "ER-M06-L28",
+    "ER-M06-L29",
+    "ER-M06-L30"
+  ]
+}

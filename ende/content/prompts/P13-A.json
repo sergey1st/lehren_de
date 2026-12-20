@@ -1,0 +1,20 @@
+{
+  "kind": "prompt",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "P13-A",
+  "title": "Experiences and Memories — optional conversation",
+  "coversExerciseIds": [
+    "ER-M03-L13-S07-E01",
+    "ER-M03-L13-S07-E02"
+  ],
+  "fallbackExerciseIds": [
+    "ER-M03-L13-S07-E01",
+    "ER-M03-L13-S07-E02"
+  ],
+  "returnExerciseIds": [
+    "ER-M03-L13-S08-E01"
+  ],
+  "durationMinutes": 6,
+  "text": "English Reactivation — Lesson 13: Experiences and Memories\nTasks: ER-M03-L13-S07-E01, ER-M03-L13-S07-E02. Return to ER-M03-L13-S08-E01.\nI previously learned English but have lost much of my speaking ability after intensive German language learning. I may understand much more than I can speak. Be my English-speaking practice partner. Use English, simplify if necessary, and let me use fictional personal information.\nObjective: Discuss life experiences and distinguish unspecified experience from a finished event.\nScenario: You are talking to someone who wants to try a hobby you have experience with. Describe your first attempt and what you learned.\nStart by asking one question appropriate to the scenario. Then ask three or four follow-up questions based on what I actually say. Include one unexpected but realistic change or objection appropriate to the scenario. Wait for each complete answer. Encourage me to ask a question or clarify a detail if the scenario requires it. Do not reveal example responses before I try.\nStart with these oral question themes, adapting them to my answers: Have you ever tried something that surprised you? / When did it happen and what did you learn?\nIn the scenario, respond naturally to my answers before introducing the change.\nUseful language (use naturally, not as a mandatory checklist): have you ever, I've never, one of my favourite, the first time, what I remember most, before that, learn from an experience, one day.\nWhen I get stuck, give time, then a semantic cue, then a partial English cue, and only then a full model. Encourage paraphrase. Do not interrupt for minor errors. At the end, give feedback on no more than three priority difficulties from my actual answers; distinguish possible German interference from ordinary errors. Ask me to use one or two corrected expressions in a new situation. If this is text-only, do not claim to evaluate pronunciation, pauses or speaking speed. Finish after feedback and the transfer attempt, normally within six to eight minutes. Ask me to return to the book for self-assessment and to complete its independent exit check without you."
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#151B27">
+  <meta name="description" content="Персональная практика для восстановления разговорного английского. Слушайте, говорите и возвращайте уверенность в своём темпе.">
+  <title>English Reactivation · Speaking Studio</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <a class="skiplink" href="#main">К содержанию</a>
+  <header class="top">
+    <a class="brand" href="#/home" aria-label="English Reactivation — главная">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 13v6m5-12v18m5-21v24m5-19v14m5-10v6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+      <span>English <b>Reactivation</b><small>SPEAKING STUDIO</small></span>
+    </a>
+    <span class="mode-label" id="mode-label">Ваша персональная практика</span>
+    <div class="topright">
+      <select id="ui-language" class="language-picker" aria-label="Язык интерфейса" title="Язык интерфейса" data-i18n-ignore>
+        <option value="ru" lang="ru">RU</option>
+        <option value="en" lang="en">EN</option>
+        <option value="uk" lang="uk">UK</option>
+      </select>
+      <span class="local" id="storage-status"><i></i> Локальный прогресс</span>
+      <button type="button" id="menu" class="menu-btn" aria-label="Оглавление" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Оглавление</span></button>
+      <button type="button" class="icon-btn" id="settings" aria-label="Настройки" title="Настройки"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9.5 4 .6-2h3.8l.6 2 2 .9 2.1-.4 1.9 3.3-1.4 1.6v2.3l1.4 1.6-1.9 3.3-2.1-.4-2 .9-.6 2h-3.8l-.6-2-2-.9-2.1.4-1.9-3.3L5 11.7V9.4L3.6 7.8l1.9-3.3 2.1.4 1.9-.9Z" transform="translate(0 1)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="11.5" r="3" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    </div>
+  </header>
+  <div id="course-l10n-warning" class="localization-warning" role="status" hidden></div>
+  <div class="layout">
+    <aside id="sidebar" aria-label="Навигация по курсу"></aside>
+    <main id="main" tabindex="-1"><div class="loading">Открываем вашу студию…</div></main>
+  </div>
+  <button type="button" id="nav-scrim" class="nav-scrim" aria-label="Закрыть оглавление" tabindex="-1" hidden></button>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="src/i18n.js"></script>
+  <script src="src/content-data.js"></script>
+  <script src="src/engine.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

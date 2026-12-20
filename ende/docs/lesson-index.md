@@ -1,0 +1,43 @@
+# English Reactivation — 40 lessons + M00
+
+- L00 · Diagnostic & Orientation — 50 мин; 10 блоков упражнений
+- L01 · Finding My English Voice — 40 мин; 21 блоков упражнений
+- L02 · My Everyday Life — 40 мин; 22 блоков упражнений
+- L03 · People, Places and Things — 40 мин; 21 блоков упражнений
+- L04 · What I Want and Need — 40 мин; 23 блоков упражнений
+- L05 · My First Conversation — 40 мин; 23 блоков упражнений
+- L06 · The Words I Use Every Day — 40 мин; 19 блоков упражнений
+- L07 · Things I Need to Do — 40 мин; 18 блоков упражнений
+- L08 · Problems and Solutions — 40 мин; 19 блоков упражнений
+- L09 · Making Decisions — 40 мин; 19 блоков упражнений
+- L10 · Getting Things Done — 40 мин; 18 блоков упражнений
+- L11 · What Happened Yesterday — 40 мин; 19 блоков упражнений
+- L12 · How My Life Has Changed — 40 мин; 19 блоков упражнений
+- L13 · Experiences and Memories — 40 мин; 19 блоков упражнений
+- L14 · My Plans and Expectations — 40 мин; 18 блоков упражнений
+- L15 · Telling a Complete Story — 40 мин; 19 блоков упражнений
+- L16 · Asking the Right Questions — 40 мин; 21 блоков упражнений
+- L17 · Keeping the Conversation Going — 40 мин; 20 блоков упражнений
+- L18 · When I Don't Understand — 40 мин; 20 блоков упражнений
+- L19 · Reacting to Other People — 40 мин; 20 блоков упражнений
+- L20 · A Conversation Without Preparation — 40 мин; 20 блоков упражнений
+- L21 · Giving My Opinion — 40 мин; 19 блоков упражнений
+- L22 · Explaining Reasons and Results — 40 мин; 18 блоков упражнений
+- L23 · Comparing Alternatives — 40 мин; 19 блоков упражнений
+- L24 · What Would Happen If… — 40 мин; 18 блоков упражнений
+- L25 · Discussing a Complex Topic — 40 мин; 19 блоков упражнений
+- L26 · Recovering English Words — 40 мин; 20 блоков упражнений
+- L27 · False Friends and Collocations — 40 мин; 20 блоков упражнений
+- L28 · Restoring English Word Order — 40 мин; 19 блоков упражнений
+- L29 · Restoring English Grammar — 40 мин; 19 блоков упражнений
+- L30 · Switching Back to English — 40 мин; 19 блоков упражнений
+- L31 · Travel and Unexpected Problems — 40 мин; 20 блоков упражнений
+- L32 · Professional English — 40 мин; 19 блоков упражнений
+- L33 · Meetings and Discussions — 40 мин; 20 блоков упражнений
+- L34 · Phone and Video Communication — 40 мин; 20 блоков упражнений
+- L35 · My Personal English Domain — 40 мин; 19 блоков упражнений
+- L36 · Speaking Without a Script — 40 мин; 18 блоков упражнений
+- L37 · Listen, Summarize and Respond — 40 мин; 19 блоков упражнений
+- L38 · Extended Conversation — 40 мин; 20 блоков упражнений
+- L39 · English After German — 40 мин; 18 блоков упражнений
+- L40 · Final Reactivation Assessment — 40 мин; 11 блоков упражнений

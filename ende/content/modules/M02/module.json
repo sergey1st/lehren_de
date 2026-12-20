@@ -1,0 +1,21 @@
+{
+  "kind": "module",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M02",
+  "title": "Restore Your Core English",
+  "outcomes": [
+    "Recover high-frequency verbs as meaningful chunks rather than isolated translations.",
+    "Distinguish necessity, obligation, advice and absence of obligation.",
+    "Describe a problem, identify a cause and propose a practical solution.",
+    "Compare options, explain decision criteria and change a decision when new information appears.",
+    "Explain practical tasks, instructions and follow-up actions using common verb chunks."
+  ],
+  "lessonIds": [
+    "ER-M02-L06",
+    "ER-M02-L07",
+    "ER-M02-L08",
+    "ER-M02-L09",
+    "ER-M02-L10"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "prompt",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "P33-A",
+  "title": "Meetings and Discussions — optional conversation",
+  "coversExerciseIds": [
+    "ER-M07-L33-S07-E01",
+    "ER-M07-L33-S07-E02",
+    "ER-M07-L33-S07-E03"
+  ],
+  "fallbackExerciseIds": [
+    "ER-M07-L33-S07-E01",
+    "ER-M07-L33-S07-E02",
+    "ER-M07-L33-S07-E03"
+  ],
+  "returnExerciseIds": [
+    "ER-M07-L33-S08-E01"
+  ],
+  "durationMinutes": 6,
+  "text": "English Reactivation — Lesson 33: Meetings and Discussions\nTasks: ER-M07-L33-S07-E01, ER-M07-L33-S07-E02, ER-M07-L33-S07-E03. Return to ER-M07-L33-S08-E01.\nI previously learned English but have lost much of my speaking ability after intensive German language learning. I may understand much more than I can speak. Be my English-speaking practice partner. Use English, simplify if necessary, and let me use fictional personal information.\nObjective: Contribute to meetings, manage turns, summarise decisions and assign actions.\nScenario: A meeting is running late and two people disagree about priorities. Ask for a turn, clarify the issue, propose a compromise and confirm ownership.\nStart by asking one question appropriate to the scenario. Then ask three or four follow-up questions based on what I actually say. Include one unexpected but realistic change or objection appropriate to the scenario. Wait for each complete answer. Encourage me to ask a question or clarify a detail if the scenario requires it. Do not reveal example responses before I try.\nStart with these oral question themes, adapting them to my answers: Could you summarise what we have agreed? / Who will be responsible for the next action?\nFor the dialogue, use this opening: We have five minutes left. Should we discuss the budget or the deadline first?\nUseful language (use naturally, not as a mandatory checklist): go through the agenda, raise a concern, could I add something, get back on track, reach an agreement, action point, be in charge of, wrap up.\nWhen I get stuck, give time, then a semantic cue, then a partial English cue, and only then a full model. Encourage paraphrase. Do not interrupt for minor errors. At the end, give feedback on no more than three priority difficulties from my actual answers; distinguish possible German interference from ordinary errors. Ask me to use one or two corrected expressions in a new situation. If this is text-only, do not claim to evaluate pronunciation, pauses or speaking speed. Finish after feedback and the transfer attempt, normally within six to eight minutes. Ask me to return to the book for self-assessment and to complete its independent exit check without you."
+}

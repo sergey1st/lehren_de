@@ -1,0 +1,14 @@
+{
+  "kind": "module",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M00",
+  "title": "Diagnostic & Orientation",
+  "outcomes": [
+    "Collect initial speech samples and distinguish retrieval difficulty from comprehension difficulty.",
+    "Choose a flexible route without assigning a certified CEFR level."
+  ],
+  "lessonIds": [
+    "ER-M00-L00"
+  ]
+}

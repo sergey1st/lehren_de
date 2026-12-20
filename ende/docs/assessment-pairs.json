@@ -1,0 +1,67 @@
+{
+  "description": "Compare these 12 matched target IDs, initial production only, A/B different contexts. Additional 18 baseline items are descriptive only. No CEFR score.",
+  "initialExerciseId": "ER-M00-L00-S03-E01",
+  "finalExerciseId": "ER-M08-L40-S02-E01",
+  "pairs": [
+    {
+      "targetId": "LEX-LIVE-IN",
+      "initialItemId": "I01",
+      "finalItemId": "I01"
+    },
+    {
+      "targetId": "LEX-INTERESTED-IN",
+      "initialItemId": "I02",
+      "finalItemId": "I02"
+    },
+    {
+      "targetId": "LEX-GET-A-MESSAGE",
+      "initialItemId": "I03",
+      "finalItemId": "I03"
+    },
+    {
+      "targetId": "LEX-TAKE-A-BREAK",
+      "initialItemId": "I04",
+      "finalItemId": "I04"
+    },
+    {
+      "targetId": "LEX-THERE-IS",
+      "initialItemId": "I05",
+      "finalItemId": "I05"
+    },
+    {
+      "targetId": "LEX-MAKE-A-DECISION",
+      "initialItemId": "I06",
+      "finalItemId": "I06"
+    },
+    {
+      "targetId": "LEX-USED-TO-DO",
+      "initialItemId": "I07",
+      "finalItemId": "I07"
+    },
+    {
+      "targetId": "LEX-IF-I-VE-UNDERSTOOD-CORRECTLY",
+      "initialItemId": "I08",
+      "finalItemId": "I08"
+    },
+    {
+      "targetId": "LEX-IN-MY-VIEW",
+      "initialItemId": "I09",
+      "finalItemId": "I09"
+    },
+    {
+      "targetId": "LEX-TAKE-INTO-ACCOUNT",
+      "initialItemId": "I10",
+      "finalItemId": "I10"
+    },
+    {
+      "targetId": "LEX-FIND-THE-RIGHT-WORDS",
+      "initialItemId": "I11",
+      "finalItemId": "I11"
+    },
+    {
+      "targetId": "LEX-COULD-YOU",
+      "initialItemId": "I12",
+      "finalItemId": "I12"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "module",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M03",
+  "title": "Connect Your Thoughts",
+  "outcomes": [
+    "Tell a past event in sequence using Past Simple and Past Continuous.",
+    "Describe changes and connect past situations with the present.",
+    "Discuss life experiences and distinguish unspecified experience from a finished event.",
+    "Discuss intentions, arrangements, predictions and uncertain plans.",
+    "Organise a story with a setting, complication, resolution and reflection."
+  ],
+  "lessonIds": [
+    "ER-M03-L11",
+    "ER-M03-L12",
+    "ER-M03-L13",
+    "ER-M03-L14",
+    "ER-M03-L15"
+  ]
+}

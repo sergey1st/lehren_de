@@ -1,0 +1,1375 @@
+{
+  "kind": "lesson",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "ER-M08-L40",
+  "moduleId": "ER-M08",
+  "title": "Final Reactivation Assessment",
+  "durationMinutes": 40,
+  "outcomes": [
+    "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level.",
+    {
+      "ru": "Описал проблему и две альтернативы.",
+      "en": "Described the problem and two alternatives.",
+      "uk": "Описав проблему та дві альтернативи."
+    },
+    {
+      "ru": "Задал уточняющий вопрос.",
+      "en": "Asked a clarifying question.",
+      "uk": "Поставив уточнювальне запитання."
+    },
+    {
+      "ru": "Предложил следующий шаг без готового ответа.",
+      "en": "Suggested a next step without a prepared answer.",
+      "uk": "Запропонував наступний крок без готової відповіді."
+    }
+  ],
+  "targetIds": [
+    "LEX-LIVE-IN",
+    "LEX-INTERESTED-IN",
+    "LEX-GET-A-MESSAGE",
+    "LEX-TAKE-A-BREAK",
+    "LEX-THERE-IS",
+    "LEX-MAKE-A-DECISION",
+    "LEX-USED-TO-DO",
+    "LEX-IF-I-VE-UNDERSTOOD-CORRECTLY",
+    "LEX-IN-MY-VIEW",
+    "LEX-TAKE-INTO-ACCOUNT",
+    "LEX-FIND-THE-RIGHT-WORDS",
+    "LEX-COULD-YOU"
+  ],
+  "sections": [
+    {
+      "id": "ER-M08-L40-S01",
+      "role": "cold_recall",
+      "title": "Cold recall",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M08-L40-S01-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "First speaking attempt",
+          "instruction": {
+            "ru": "Выполните задание вслух. Не пишите монолог заранее. После ответа отметьте выполненные критерии.",
+            "en": "Complete the task aloud. Do not write a monologue beforehand. After speaking, assess the criteria you met.",
+            "uk": "Виконайте завдання вголос. Не пишіть монолог заздалегідь. Після відповіді позначте виконані критерії."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "task": "Introduce yourself to a new international group. Describe your current activities, interests and a goal. Record the first attempt if possible.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Попробовал выразить мысль самостоятельно.",
+                    "en": "Tried to express an idea independently.",
+                    "uk": "Спробував висловити думку самостійно."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Не читал готовый ответ.",
+                    "en": "Did not read a prepared answer.",
+                    "uk": "Не читав готової відповіді."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Отметил, где возникло затруднение.",
+                    "en": "Noted where I got stuck.",
+                    "uk": "Позначив, де виникла трудність."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M08-L40-S02",
+      "role": "spaced_review",
+      "title": "Spaced review",
+      "durationMinutes": 6,
+      "exercises": [
+        {
+          "id": "ER-M08-L40-S02-E01",
+          "revision": 1,
+          "component": "EX01",
+          "title": "Parallel lexical sample B",
+          "instruction": {
+            "ru": "Вспоминайте вслух до открытия ответа. Контроль: не используйте подсказки; оцените первую попытку. Эталоны после завершения всего набора, не после каждой карточки.",
+            "en": "Recall aloud before revealing answers. Assessment: do not use hints; assess your first attempt. Models appear after the whole set, not after each card.",
+            "uk": "Пригадуйте вголос до відкриття відповіді. Контроль: не використовуйте підказок; оцініть першу спробу. Зразки відкриваються після всього набору, а не після кожної картки."
+          },
+          "competencies": [
+            "C1",
+            "C3"
+          ],
+          "targetIds": [
+            "LEX-LIVE-IN",
+            "LEX-INTERESTED-IN",
+            "LEX-GET-A-MESSAGE",
+            "LEX-TAKE-A-BREAK",
+            "LEX-THERE-IS",
+            "LEX-MAKE-A-DECISION",
+            "LEX-USED-TO-DO",
+            "LEX-IF-I-VE-UNDERSTOOD-CORRECTLY",
+            "LEX-IN-MY-VIEW",
+            "LEX-TAKE-INTO-ACCOUNT",
+            "LEX-FIND-THE-RIGHT-WORDS",
+            "LEX-COULD-YOU"
+          ],
+          "mode": "assessment",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell a visitor which town is your home."
+                },
+                "targetIds": [
+                  "LEX-LIVE-IN"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I live in Bristol.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell a new colleague which subject you enjoy learning about."
+                },
+                "targetIds": [
+                  "LEX-INTERESTED-IN"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I’m interested in astronomy.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Say that a friend sent you news this morning."
+                },
+                "targetIds": [
+                  "LEX-GET-A-MESSAGE"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I got a message from a friend this morning.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I04",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Suggest stopping briefly during a long journey."
+                },
+                "targetIds": [
+                  "LEX-TAKE-A-BREAK"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "Let’s take a break.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I05",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Describe one facility in a small station."
+                },
+                "targetIds": [
+                  "LEX-THERE-IS"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "There is a café in the station.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I06",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Say that you must choose a date today."
+                },
+                "targetIds": [
+                  "LEX-MAKE-A-DECISION"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "We need to make a decision about the date today.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I07",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Describe an activity you did regularly years ago but not now."
+                },
+                "targetIds": [
+                  "LEX-USED-TO-DO"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I used to play chess every evening.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I08",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Check whether you understood that the room is on the second floor."
+                },
+                "targetIds": [
+                  "LEX-IF-I-VE-UNDERSTOOD-CORRECTLY"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "If I’ve understood correctly, the room is on the second floor.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I09",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Express your view about the best way to learn a skill."
+                },
+                "targetIds": [
+                  "LEX-IN-MY-VIEW"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "In my view, regular practice helps.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I10",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Say that travel time should influence the decision."
+                },
+                "targetIds": [
+                  "LEX-TAKE-INTO-ACCOUNT"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "We should take travel time into account.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I11",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Tell someone you need a moment to formulate an answer."
+                },
+                "targetIds": [
+                  "LEX-FIND-THE-RIGHT-WORDS"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "I need a moment to find the right words.",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I12",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Politely ask a person to repeat a street name."
+                },
+                "targetIds": [
+                  "LEX-COULD-YOU"
+                ],
+                "hints": [],
+                "answer": {
+                  "model": "Could you repeat the street name?",
+                  "alternatives": [],
+                  "note": {
+                    "ru": "Оцените исходную попытку, не прочитанный эталон.",
+                    "en": "Assess the original attempt, not the model you read.",
+                    "uk": "Оцініть початкову спробу, а не прочитаний зразок."
+                  }
+                },
+                "reviewable": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M08-L40-S03",
+      "role": "language_exposure",
+      "title": "Listen and retell",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M08-L40-S03-E01",
+          "revision": 1,
+          "component": "EX07",
+          "title": "Listen and retell",
+          "instruction": {
+            "ru": "Прослушайте новый текст и ответьте на вопросы, затем перескажите и прокомментируйте. Не открывайте транскрипцию и эталоны до завершения первой серии. Повторное прослушивание фиксируется отдельно.",
+            "en": "Listen to the new recording, answer the questions, then retell and comment. Do not reveal the transcript or models before completing the first series. Repeated listening is recorded separately.",
+            "uk": "Прослухайте новий текст і дайте відповіді, потім перекажіть і прокоментуйте. Не відкривайте транскрипції та зразків до завершення першої серії. Повторне прослуховування фіксується окремо."
+          },
+          "competencies": [
+            "C4",
+            "C6"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "optional",
+          "payload": {
+            "audioId": "AU-L40-01",
+            "questions": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "Who is the event for?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "Adults who want to learn new skills.",
+                  "alternatives": []
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "What is the main challenge?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "Finding large enough rooms.",
+                  "alternatives": []
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I03",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "What might participants need to do?"
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "Book in advance.",
+                  "alternatives": []
+                },
+                "reviewable": false
+              }
+            ],
+            "retellTask": "Retell the main message in your own words, including the key facts from the questions.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Передал ключевой факт 1: Who is the event for?",
+                    "en": "Conveyed key fact 1: Who is the event for?",
+                    "uk": "Передав ключовий факт 1: Who is the event for?"
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Передал ключевой факт 2: What is the main challenge?",
+                    "en": "Conveyed key fact 2: What is the main challenge?",
+                    "uk": "Передав ключовий факт 2: What is the main challenge?"
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Передал ключевой факт 3: What might participants need to do?",
+                    "en": "Conveyed key fact 3: What might participants need to do?",
+                    "uk": "Передав ключовий факт 3: What might participants need to do?"
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Пересказал своими словами.",
+                    "en": "Retold it in my own words.",
+                    "uk": "Переказав своїми словами."
+                  }
+                }
+              ]
+            },
+            "transfer": "Relate the speaker’s situation or argument to a different example from your own experience."
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": {
+                "ru": "Передать главную мысль услышанного.",
+                "en": "Convey the main idea of what was heard.",
+                "uk": "Передати головну думку почутого."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": {
+                "ru": "Передать главную мысль услышанного.",
+                "en": "Convey the main idea of what was heard.",
+                "uk": "Передати головну думку почутого."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": {
+                "ru": "Передать главную мысль услышанного.",
+                "en": "Convey the main idea of what was heard.",
+                "uk": "Передати головну думку почутого."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M08-L40-S04",
+      "role": "active_reactivation",
+      "title": "Active reactivation",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M08-L40-S04-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "Independent narrative sample",
+          "instruction": {
+            "ru": "Выполните задание вслух. Не пишите монолог заранее. После ответа отметьте выполненные критерии.",
+            "en": "Complete the task aloud. Do not write a monologue beforehand. After speaking, assess the criteria you met.",
+            "uk": "Виконайте завдання вголос. Не пишіть монолог заздалегідь. Після відповіді позначте виконані критерії."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "task": "Tell a story about a missed delivery or a change to an event. Describe the setting, complication, response and outcome. Use a real or fictional example.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Указал фон и последовательность событий.",
+                    "en": "Gave the background and sequence of events.",
+                    "uk": "Указав тло й послідовність подій."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Назвал результат и объяснил причину.",
+                    "en": "Gave the outcome and explained its cause.",
+                    "uk": "Назвав результат і пояснив причину."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Говорил без готового текста.",
+                    "en": "Spoke without a prepared text.",
+                    "uk": "Говорив без готового тексту."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M08-L40-S05",
+      "role": "guided_speaking",
+      "title": "Guided speaking",
+      "durationMinutes": 3,
+      "exercises": [
+        {
+          "id": "ER-M08-L40-S05-E01",
+          "revision": 1,
+          "component": "EX05",
+          "title": "Transform the sentence",
+          "instruction": {
+            "ru": "Ответьте без подсказок и запишите самооценку первой попытки. Эталоны доступны только в блоке обратной связи.",
+            "en": "Answer without hints and assess your first attempt. Models are available only in the feedback section.",
+            "uk": "Відповідайте без підказок і запишіть самооцінку першої спроби. Зразки доступні лише в блоці зворотного зв’язку."
+          },
+          "competencies": [
+            "C2",
+            "C3"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "optional",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "We planned to leave at six. — Explain what changed and why."
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "We planned to leave at six, but the train was cancelled.",
+                  "alternatives": []
+                },
+                "reviewable": false
+              },
+              {
+                "id": "I02",
+                "stimulus": {
+                  "kind": "text",
+                  "text": "I don't remember the exact word. — Continue using a description."
+                },
+                "targetIds": [],
+                "hints": [],
+                "answer": {
+                  "model": "I don't remember the exact word, but it's something you use to keep food cold.",
+                  "alternatives": []
+                },
+                "reviewable": false
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Произнесите короткую фразу. Если нужно, запросите подсказку.",
+                "en": "Say a short phrase. Request a hint if needed.",
+                "uk": "Промовте коротку фразу. За потреби попросіть підказку."
+              },
+              "goal": {
+                "ru": "Восстановить построение предложений.",
+                "en": "Recover sentence building.",
+                "uk": "Відновити побудову речень."
+              }
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Произнесите полное предложение и добавьте одну подробность.",
+                "en": "Say a complete sentence and add one detail.",
+                "uk": "Промовте повне речення й додайте одну подробицю."
+              },
+              "goal": {
+                "ru": "Восстановить построение предложений.",
+                "en": "Recover sentence building.",
+                "uk": "Відновити побудову речень."
+              }
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте без подготовки, добавьте причину или уточнение. Подсказка только при затруднении.",
+                "en": "Answer without preparation, adding a reason or clarification. Request a hint only if you get stuck.",
+                "uk": "Відповідайте без підготовки, додайте причину або уточнення. Підказка — лише в разі труднощів."
+              },
+              "goal": {
+                "ru": "Восстановить построение предложений.",
+                "en": "Recover sentence building.",
+                "uk": "Відновити побудову речень."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M08-L40-S06",
+      "role": "fluency_practice",
+      "title": "Fluency practice",
+      "durationMinutes": 4,
+      "exercises": [
+        {
+          "id": "ER-M08-L40-S06-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "Independent extended speech",
+          "instruction": {
+            "ru": "Выполните задание вслух. Не пишите монолог заранее. После ответа отметьте выполненные критерии.",
+            "en": "Complete the task aloud. Do not write a monologue beforehand. After speaking, assess the criteria you met.",
+            "uk": "Виконайте завдання вголос. Не пишіть монолог заздалегідь. Після відповіді позначте виконані критерії."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "task": "A friend is deciding whether to study in a group or alone. Compare both options, explain your preference and say what might change your mind.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Сопоставил два варианта.",
+                    "en": "Compared two options.",
+                    "uk": "Зіставив два варіанти."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Обосновал предпочтение.",
+                    "en": "Justified the preference.",
+                    "uk": "Обґрунтував уподобання."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Указал условие изменения выбора.",
+                    "en": "Specified a condition that would change the choice.",
+                    "uk": "Указав умову зміни вибору."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M08-L40-S07",
+      "role": "communicative_task",
+      "title": "Communicative task",
+      "durationMinutes": 9,
+      "exercises": [
+        {
+          "id": "ER-M08-L40-S07-E01",
+          "revision": 1,
+          "component": "EX03",
+          "title": "Respond to spoken questions",
+          "instruction": {
+            "ru": "Слушайте каждую реплику отдельно и отвечайте вслух. Транскрипцию открывайте после ответа или по необходимости с отметкой о поддержке.",
+            "en": "Listen to each line separately and answer aloud. Reveal the transcript after answering, or when necessary, marking it as support.",
+            "uk": "Слухайте кожну репліку окремо й відповідайте вголос. Відкривайте транскрипцію після відповіді або за потреби, позначаючи допомогу."
+          },
+          "competencies": [
+            "C2",
+            "C6",
+            "C7"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "items": [
+              {
+                "id": "I01",
+                "audioId": "AU-L40-02",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Рассказал о текущем занятии.",
+                        "en": "Described a current activity.",
+                        "uk": "Розповів про поточне заняття."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил потребность в помощи.",
+                        "en": "Answered independently or noted the need for support.",
+                        "uk": "Відповів самостійно або позначив потребу в допомозі."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I02",
+                "audioId": "AU-L40-03",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Связал прошлое и настоящее.",
+                        "en": "Linked past and present.",
+                        "uk": "Пов’язав минуле й теперішнє."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил потребность в помощи.",
+                        "en": "Answered independently or noted the need for support.",
+                        "uk": "Відповів самостійно або позначив потребу в допомозі."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I03",
+                "audioId": "AU-L40-04",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Предложил решение.",
+                        "en": "Suggested a solution.",
+                        "uk": "Запропонував рішення."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил потребность в помощи.",
+                        "en": "Answered independently or noted the need for support.",
+                        "uk": "Відповів самостійно або позначив потребу в допомозі."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I04",
+                "audioId": "AU-L40-05",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Сопоставил аргументы.",
+                        "en": "Compared the arguments.",
+                        "uk": "Зіставив аргументи."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил потребность в помощи.",
+                        "en": "Answered independently or noted the need for support.",
+                        "uk": "Відповів самостійно або позначив потребу в допомозі."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "I05",
+                "audioId": "AU-L40-06",
+                "targetIds": [],
+                "rubric": {
+                  "scale": "checklist",
+                  "criteria": [
+                    {
+                      "id": "K01",
+                      "text": {
+                        "ru": "Задал вопрос.",
+                        "en": "Asked a question.",
+                        "uk": "Поставив запитання."
+                      }
+                    },
+                    {
+                      "id": "K02",
+                      "text": {
+                        "ru": "Ответил самостоятельно либо отметил потребность в помощи.",
+                        "en": "Answered independently or noted the need for support.",
+                        "uk": "Відповів самостійно або позначив потребу в допомозі."
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            }
+          }
+        },
+        {
+          "id": "ER-M08-L40-S07-E02",
+          "revision": 1,
+          "component": "EX10",
+          "title": "New situation",
+          "instruction": {
+            "ru": "Выполните задание вслух. Не пишите монолог заранее. После ответа отметьте выполненные критерии.",
+            "en": "Complete the task aloud. Do not write a monologue beforehand. After speaking, assess the criteria you met.",
+            "uk": "Виконайте завдання вголос. Не пишіть монолог заздалегідь. Після відповіді позначте виконані критерії."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-LIVE-IN",
+            "LEX-INTERESTED-IN",
+            "LEX-GET-A-MESSAGE",
+            "LEX-TAKE-A-BREAK",
+            "LEX-THERE-IS",
+            "LEX-MAKE-A-DECISION",
+            "LEX-USED-TO-DO",
+            "LEX-IF-I-VE-UNDERSTOOD-CORRECTLY",
+            "LEX-IN-MY-VIEW",
+            "LEX-TAKE-INTO-ACCOUNT",
+            "LEX-FIND-THE-RIGHT-WORDS",
+            "LEX-COULD-YOU"
+          ],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "task": "You are organising a small workshop and the booked room is suddenly unavailable. Explain the problem, propose two realistic alternatives, give reasons and ask one question. Use no prepared script, model or external AI.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Описал проблему и две альтернативы.",
+                    "en": "Described the problem and two alternatives.",
+                    "uk": "Описав проблему та дві альтернативи."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Задал уточняющий вопрос.",
+                    "en": "Asked a clarifying question.",
+                    "uk": "Поставив уточнювальне запитання."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Предложил следующий шаг без готового ответа.",
+                    "en": "Suggested a next step without a prepared answer.",
+                    "uk": "Запропонував наступний крок без готової відповіді."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            }
+          }
+        },
+        {
+          "id": "ER-M08-L40-S07-E04",
+          "revision": 1,
+          "component": "EX06",
+          "title": "Word-recovery sample",
+          "instruction": {
+            "ru": "Опишите предмет, не называя его. Не открывайте текстовую альтернативу до первой попытки, если она не нужна для доступности.",
+            "en": "Describe the object without naming it. Do not reveal the text alternative before your first attempt unless it is needed for accessibility.",
+            "uk": "Опишіть предмет, не називаючи його. Не відкривайте текстової альтернативи до першої спроби, якщо вона не потрібна для доступності."
+          },
+          "competencies": [
+            "C7",
+            "C4"
+          ],
+          "targetIds": [],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "imageId": "IM-L40-01",
+            "task": "Explain the purpose and appearance of this object to someone who cannot see it. Do not say its name.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Описал функцию.",
+                    "en": "Described the function.",
+                    "uk": "Описав функцію."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Описал внешний вид.",
+                    "en": "Described its appearance.",
+                    "uk": "Описав зовнішній вигляд."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Передал смысл без названия.",
+                    "en": "Conveyed the meaning without naming it.",
+                    "uk": "Передав зміст без назви."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M08-L40-S08",
+      "role": "feedback",
+      "title": "Feedback and correction",
+      "durationMinutes": 3,
+      "exercises": [
+        {
+          "id": "ER-M08-L40-S08-E01",
+          "revision": 1,
+          "component": "EX12",
+          "title": "Reflect and correct",
+          "instruction": {
+            "ru": "Оцените каждое качество: 0 — не удалось; 1 — значительная помощь; 2 — частично или с трудом; 3 — самостоятельно с отдельными затруднениями; 4 — уверенно и самостоятельно. Нет данных — оставьте без оценки. Выберите до трёх затруднений для повторения; не считайте каждый сбой немецкой интерференцией. Откройте эталоны только после записи всех контрольных ответов S01–S07. Сравните с начальной диагностикой, если она проведена. S09 — дополнительная независимая задача, не повторяющая предыдущую.",
+            "en": "Assess each quality: 0 — unsuccessful; 1 — substantial help; 2 — partial or difficult; 3 — independent with some difficulty; 4 — confident and independent. Leave it unassessed if there is no evidence. Choose up to three difficulties to review; do not attribute every slip to German interference. Reveal models only after recording all assessment answers S01–S07. Compare with the initial diagnostic session if completed. S09 is an additional independent task, not a repeat of an earlier one.",
+            "uk": "Оцініть кожну якість: 0 — не вдалося; 1 — значна допомога; 2 — частково або із труднощами; 3 — самостійно з окремими труднощами; 4 — упевнено й самостійно. Якщо даних немає, залиште без оцінки. Виберіть до трьох труднощів для повторення; не вважайте кожен збій німецькою інтерференцією. Відкрийте зразки лише після запису всіх контрольних відповідей S01–S07. Порівняйте з початковою діагностикою, якщо її проведено. S09 — додаткове незалежне завдання, яке не повторює попереднього."
+          },
+          "competencies": [
+            "C1",
+            "C2",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8"
+          ],
+          "targetIds": [],
+          "mode": "training",
+          "recording": "none",
+          "payload": {
+            "assessedExerciseIds": [
+              "ER-M08-L40-S01-E01",
+              "ER-M08-L40-S02-E01",
+              "ER-M08-L40-S03-E01",
+              "ER-M08-L40-S04-E01",
+              "ER-M08-L40-S05-E01",
+              "ER-M08-L40-S06-E01",
+              "ER-M08-L40-S07-E01",
+              "ER-M08-L40-S07-E02",
+              "ER-M08-L40-S07-E04"
+            ],
+            "rubric": {
+              "scale": "0-4",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Доступность слов и выражений.",
+                    "en": "Availability of words and expressions.",
+                    "uk": "Доступність слів і виразів."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Построение предложений.",
+                    "en": "Sentence building.",
+                    "uk": "Побудова речень."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Связность высказывания.",
+                    "en": "Coherence of the message.",
+                    "uk": "Зв’язність висловлювання."
+                  }
+                },
+                {
+                  "id": "K04",
+                  "text": {
+                    "ru": "Устойчивость речи при паузах.",
+                    "en": "Speaking stability during pauses.",
+                    "uk": "Стійкість мовлення під час пауз."
+                  }
+                },
+                {
+                  "id": "K05",
+                  "text": {
+                    "ru": "Реакция на собеседника.",
+                    "en": "Responding to a partner.",
+                    "uk": "Реакція на співрозмовника."
+                  }
+                },
+                {
+                  "id": "K06",
+                  "text": {
+                    "ru": "Восстановление после затруднения.",
+                    "en": "Recovery after difficulty.",
+                    "uk": "Відновлення після труднощів."
+                  }
+                },
+                {
+                  "id": "K07",
+                  "text": {
+                    "ru": "Контроль переключения языков (если наблюдалось).",
+                    "en": "Control of language switching, if observed.",
+                    "uk": "Контроль перемикання мов, якщо спостерігалося."
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ER-M08-L40-S09",
+      "role": "exit_check",
+      "title": "Independent exit check",
+      "durationMinutes": 3,
+      "exercises": [
+        {
+          "id": "ER-M08-L40-S09-E01",
+          "revision": 1,
+          "component": "EX10",
+          "title": "Module exit check",
+          "instruction": {
+            "ru": "Выполните задание вслух. Не пишите монолог заранее. После ответа отметьте выполненные критерии. Сравните запись с L01 и, при наличии, M00. Не сравнивайте только длительность. Отметьте понятность, количество выраженных мыслей, помощь и способы восстановления. Это самооценка, не сертификация CEFR. После финального контрольного блока курс завершён.",
+            "en": "Complete the task aloud without writing a monologue first. Assess the criteria afterwards. Compare your recording with L01 and, if available, M00. Do not compare duration alone. Consider clarity, ideas conveyed, support and recovery strategies. This is self-assessment, not CEFR certification. The course ends after the final assessment block.",
+            "uk": "Виконайте завдання вголос, не пишучи монолог заздалегідь. Потім позначте виконані критерії. Порівняйте запис із L01 та, за наявності, M00. Не порівнюйте лише тривалість. Оцініть зрозумілість, кількість висловлених думок, допомогу та способи відновлення. Це самооцінка, а не сертифікація CEFR. Після підсумкового контрольного блоку курс завершено."
+          },
+          "competencies": [
+            "C2",
+            "C4",
+            "C5",
+            "C7"
+          ],
+          "targetIds": [
+            "LEX-LIVE-IN",
+            "LEX-INTERESTED-IN",
+            "LEX-GET-A-MESSAGE",
+            "LEX-TAKE-A-BREAK",
+            "LEX-THERE-IS",
+            "LEX-MAKE-A-DECISION",
+            "LEX-USED-TO-DO",
+            "LEX-IF-I-VE-UNDERSTOOD-CORRECTLY",
+            "LEX-IN-MY-VIEW",
+            "LEX-TAKE-INTO-ACCOUNT",
+            "LEX-FIND-THE-RIGHT-WORDS",
+            "LEX-COULD-YOU"
+          ],
+          "mode": "assessment",
+          "recording": "recommended",
+          "payload": {
+            "task": "A visitor needs to get to an event, but their transport is cancelled. Explain the situation, suggest two alternatives, ask a clarifying question and agree on a next step.",
+            "rubric": {
+              "scale": "checklist",
+              "criteria": [
+                {
+                  "id": "K01",
+                  "text": {
+                    "ru": "Описал проблему и две альтернативы.",
+                    "en": "Described the problem and two alternatives.",
+                    "uk": "Описав проблему та дві альтернативи."
+                  }
+                },
+                {
+                  "id": "K02",
+                  "text": {
+                    "ru": "Задал уточняющий вопрос.",
+                    "en": "Asked a clarifying question.",
+                    "uk": "Поставив уточнювальне запитання."
+                  }
+                },
+                {
+                  "id": "K03",
+                  "text": {
+                    "ru": "Предложил следующий шаг без готового ответа.",
+                    "en": "Suggested a next step without a prepared answer.",
+                    "uk": "Запропонував наступний крок без готової відповіді."
+                  }
+                }
+              ]
+            }
+          },
+          "routes": {
+            "R1": {
+              "instruction": {
+                "ru": "Ответьте простыми фразами, без ограничения времени.",
+                "en": "Answer in simple phrases, without a time limit.",
+                "uk": "Відповідайте простими фразами, без обмеження часу."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R2": {
+              "instruction": {
+                "ru": "Дайте связный ответ, добавьте причины и подробности.",
+                "en": "Give a connected answer with reasons and details.",
+                "uk": "Дайте зв’язну відповідь із причинами та подробицями."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            },
+            "R3": {
+              "instruction": {
+                "ru": "Ответьте спонтанно, уточните ограничения и последствия, где это уместно.",
+                "en": "Respond spontaneously, clarifying limitations and consequences where appropriate.",
+                "uk": "Відповідайте спонтанно, уточнюйте обмеження та наслідки, де це доречно."
+              },
+              "goal": "Compare independent spoken production, lexical retrieval, interaction and language control with earlier samples without claiming a certified CEFR level."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

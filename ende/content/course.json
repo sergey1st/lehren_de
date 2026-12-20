@@ -1,0 +1,21 @@
+{
+  "kind": "course",
+  "schemaVersion": "1.1.0",
+  "revision": 3,
+  "id": "ER",
+  "title": "English Reactivation",
+  "moduleIds": [
+    "ER-M00",
+    "ER-M01",
+    "ER-M02",
+    "ER-M03",
+    "ER-M04",
+    "ER-M05",
+    "ER-M06",
+    "ER-M07",
+    "ER-M08"
+  ],
+  "defaultRoute": "R1",
+  "instructionLocale": "ru",
+  "contentVersion": "1.2.0"
+}

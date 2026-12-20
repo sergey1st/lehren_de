@@ -1,0 +1,12 @@
+test_resume_and_preserve (test_regeneration.AudioTest.test_resume_and_preserve) ... Selected: 1; to generate: 1; default voice: en-GB-RyanNeural; rate: -7%
+[1/1] AU-L01-01
+SUCCESS. All selected files generated or already present. Run validate.py --release before publication.
+Selected: 1; to generate: 0; default voice: en-GB-RyanNeural; rate: -7%
+Selected: 1; to generate: 1; default voice: en-GB-RyanNeural; rate: -7%
+[1/1] AU-L01-01
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.082s
+
+OK

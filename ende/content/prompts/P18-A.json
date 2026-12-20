@@ -1,0 +1,22 @@
+{
+  "kind": "prompt",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "P18-A",
+  "title": "When I Don't Understand — optional conversation",
+  "coversExerciseIds": [
+    "ER-M04-L18-S07-E01",
+    "ER-M04-L18-S07-E02",
+    "ER-M04-L18-S07-E03"
+  ],
+  "fallbackExerciseIds": [
+    "ER-M04-L18-S07-E01",
+    "ER-M04-L18-S07-E02",
+    "ER-M04-L18-S07-E03"
+  ],
+  "returnExerciseIds": [
+    "ER-M04-L18-S08-E01"
+  ],
+  "durationMinutes": 6,
+  "text": "English Reactivation — Lesson 18: When I Don't Understand\nTasks: ER-M04-L18-S07-E01, ER-M04-L18-S07-E02, ER-M04-L18-S07-E03. Return to ER-M04-L18-S08-E01.\nI previously learned English but have lost much of my speaking ability after intensive German language learning. I may understand much more than I can speak. Be my English-speaking practice partner. Use English, simplify if necessary, and let me use fictional personal information.\nObjective: Ask for repetition, clarification, examples and confirmation without stopping communication.\nScenario: You receive complicated instructions by phone. Ask for slower speech, clarify one term and confirm the main instruction.\nStart by asking one question appropriate to the scenario. Then ask three or four follow-up questions based on what I actually say. Include one unexpected but realistic change or objection appropriate to the scenario. Wait for each complete answer. Encourage me to ask a question or clarify a detail if the scenario requires it. Do not reveal example responses before I try.\nStart with these oral question themes, adapting them to my answers: The reference is B, seven, Q, nine. / Your booking is non-transferable.\nFor the dialogue, use this opening: Your booking can be moved, but it is non-transferable. Is that clear?\nUseful language (use naturally, not as a mandatory checklist): I didn't catch, a bit more slowly, how do you spell, what does ... mean, do you mean that, if I've understood correctly, could you give me an example, let me check.\nWhen I get stuck, give time, then a semantic cue, then a partial English cue, and only then a full model. Encourage paraphrase. Do not interrupt for minor errors. At the end, give feedback on no more than three priority difficulties from my actual answers; distinguish possible German interference from ordinary errors. Ask me to use one or two corrected expressions in a new situation. If this is text-only, do not claim to evaluate pronunciation, pauses or speaking speed. Finish after feedback and the transfer attempt, normally within six to eight minutes. Ask me to return to the book for self-assessment and to complete its independent exit check without you."
+}

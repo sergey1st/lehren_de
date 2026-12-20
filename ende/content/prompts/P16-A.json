@@ -1,0 +1,22 @@
+{
+  "kind": "prompt",
+  "schemaVersion": "1.1.0",
+  "revision": 1,
+  "id": "P16-A",
+  "title": "Asking the Right Questions — optional conversation",
+  "coversExerciseIds": [
+    "ER-M04-L16-S07-E01",
+    "ER-M04-L16-S07-E02",
+    "ER-M04-L16-S07-E03"
+  ],
+  "fallbackExerciseIds": [
+    "ER-M04-L16-S07-E01",
+    "ER-M04-L16-S07-E02",
+    "ER-M04-L16-S07-E03"
+  ],
+  "returnExerciseIds": [
+    "ER-M04-L16-S08-E01"
+  ],
+  "durationMinutes": 6,
+  "text": "English Reactivation — Lesson 16: Asking the Right Questions\nTasks: ER-M04-L16-S07-E01, ER-M04-L16-S07-E02, ER-M04-L16-S07-E03. Return to ER-M04-L16-S08-E01.\nI previously learned English but have lost much of my speaking ability after intensive German language learning. I may understand much more than I can speak. Be my English-speaking practice partner. Use English, simplify if necessary, and let me use fictional personal information.\nObjective: Form yes/no, wh- and follow-up questions that suit the information needed.\nScenario: You are considering a short course. Ask the organiser about schedule, cost, prerequisites and what happens if you miss a lesson.\nStart by asking one question appropriate to the scenario. Then ask three or four follow-up questions based on what I actually say. Include one unexpected but realistic change or objection appropriate to the scenario. Wait for each complete answer. Encourage me to ask a question or clarify a detail if the scenario requires it. Do not reveal example responses before I try.\nStart with these oral question themes, adapting them to my answers: I work flexible hours. Ask me a question about that. / The course starts soon. Ask me politely for the exact date.\nFor the dialogue, use this opening: We offer two different courses. What would you like to know first?\nUseful language (use naturally, not as a mandatory checklist): what kind of, how often, how long, who is responsible for, could you tell me, do you know if, what happened next, what made you.\nWhen I get stuck, give time, then a semantic cue, then a partial English cue, and only then a full model. Encourage paraphrase. Do not interrupt for minor errors. At the end, give feedback on no more than three priority difficulties from my actual answers; distinguish possible German interference from ordinary errors. Ask me to use one or two corrected expressions in a new situation. If this is text-only, do not claim to evaluate pronunciation, pauses or speaking speed. Finish after feedback and the transfer attempt, normally within six to eight minutes. Ask me to return to the book for self-assessment and to complete its independent exit check without you."
+}
